@@ -1,0 +1,9 @@
+ville,culture,modele,n_moins5,n_base,n_plus5,ecart_plus5_moins5
+Bouaké,mais,MRI-AGCM3-2-S,277,293,305,28
+Bouaké,mais,EC-Earth3P-HR,342,360,370,28
+Korhogo,mais,MRI-AGCM3-2-S,154,160,165,11
+Korhogo,mais,EC-Earth3P-HR,232,238,244,12
+Bouaké,riz,MRI-AGCM3-2-S,121,127,135,14
+Bouaké,riz,EC-Earth3P-HR,163,171,179,16
+Korhogo,riz,MRI-AGCM3-2-S,62,70,75,13
+Korhogo,riz,EC-Earth3P-HR,106,120,124,18

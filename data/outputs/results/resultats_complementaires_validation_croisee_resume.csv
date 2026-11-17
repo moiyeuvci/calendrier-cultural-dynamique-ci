@@ -1,0 +1,5 @@
+ville,culture,f1_moyen_sans_intervalle,f1_ecart_type_sans_intervalle,exactitude_moyenne,exactitude_ecart_type,mcc_moyen,f1_moyen_intervalle_30j,ecart_f1_intervalle_30j,f1_test_reference,f1_test_embargo_30j,f1_test_reference_sans_30_premiers_jours,f1_test_embargo_des_deux_cotes
+Bouaké,mais,0.635,0.02,0.877,0.007,0.562,0.631,-0.004,0.611,0.605,0.611,0.605
+Bouaké,riz,0.554,0.015,0.908,0.009,0.504,0.551,-0.003,0.535,0.533,0.535,0.533
+Korhogo,mais,0.647,0.039,0.905,0.005,0.599,0.645,-0.001,0.658,0.654,0.658,0.654
+Korhogo,riz,0.576,0.054,0.929,0.004,0.543,0.575,-0.001,0.538,0.544,0.538,0.544

@@ -1,0 +1,4 @@
+HTTP 200
+URL https://climate-api.open-meteo.com/v1/climate?latitude=9.45&longitude=-5.63&start_date=2026-01-01&end_date=2030-12-31&models=EC_Earth3P_HR&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Cet0_fao_evapotranspiration%2Csoil_moisture_0_to_7cm_mean
+
+Unexpected error while streaming data: generic(message: "Could not read reference weight file derived(App.Cmip6VariableDerivedBiasCorrected.soil_moisture_0_to_7cm_mean) for domain EC_Earth3P_HR")

@@ -1,0 +1,5521 @@
+{
+  "source": {
+    "racine": ".",
+    "donnees": "data/processed/data_features.csv",
+    "modeles": "models/rf_*.pkl",
+    "seuils_F05": {
+      "('Bouaké', 'mais')": 0.67,
+      "('Bouaké', 'riz')": 0.68,
+      "('Korhogo', 'mais')": 0.75,
+      "('Korhogo', 'riz')": 0.8
+    }
+  },
+  "classifieur_test": {
+    "methode": "modèles enregistrés, test 2015-2025, seuil 0,5 (predict) ; IC du F1 : bootstrap sur les 11 années de test, 500 tirages avec remise, graine 0",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "n_jours_apprentissage": 12755,
+        "n_jours_test": 4018,
+        "part_apprentissage_pct": 76.0,
+        "prevalence_pct": 13.4,
+        "exactitude_modele_nul_pct": 86.6,
+        "exactitude_rf_pct": 89.6,
+        "gain_exactitude_points": 3.1,
+        "gain_exactitude_points_valeurs_arrondies": 3.0,
+        "precision": 0.616,
+        "rappel": 0.607,
+        "f1": 0.611,
+        "mcc": 0.552,
+        "pr_auc": 0.689,
+        "pr_auc_sur_prevalence": 5.1,
+        "roc_auc": 0.919,
+        "ic95_f1_bas": 0.57,
+        "ic95_f1_haut": 0.653,
+        "vrais_negatifs": 3275,
+        "faux_positifs": 204,
+        "faux_negatifs": 212,
+        "vrais_positifs": 327,
+        "fpr_pct": 5.9,
+        "fdr_pct": 38.4,
+        "fnr_pct": 39.3,
+        "jours_favorables_test": 539,
+        "episodes_test": 163,
+        "duree_moyenne_episode_test_j": 3.3,
+        "jours_favorables_apprentissage": 2135,
+        "episodes_apprentissage": 665
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "n_jours_apprentissage": 12755,
+        "n_jours_test": 4018,
+        "part_apprentissage_pct": 76.0,
+        "prevalence_pct": 8.0,
+        "exactitude_modele_nul_pct": 92.0,
+        "exactitude_rf_pct": 92.8,
+        "gain_exactitude_points": 0.8,
+        "gain_exactitude_points_valeurs_arrondies": 0.8,
+        "precision": 0.551,
+        "rappel": 0.519,
+        "f1": 0.535,
+        "mcc": 0.496,
+        "pr_auc": 0.586,
+        "pr_auc_sur_prevalence": 7.4,
+        "roc_auc": 0.916,
+        "ic95_f1_bas": 0.457,
+        "ic95_f1_haut": 0.61,
+        "vrais_negatifs": 3563,
+        "faux_positifs": 135,
+        "faux_negatifs": 154,
+        "vrais_positifs": 166,
+        "fpr_pct": 3.7,
+        "fdr_pct": 44.9,
+        "fnr_pct": 48.1,
+        "jours_favorables_test": 320,
+        "episodes_test": 110,
+        "duree_moyenne_episode_test_j": 2.9,
+        "jours_favorables_apprentissage": 1265,
+        "episodes_apprentissage": 453
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "n_jours_apprentissage": 12755,
+        "n_jours_test": 4018,
+        "part_apprentissage_pct": 76.0,
+        "prevalence_pct": 10.8,
+        "exactitude_modele_nul_pct": 89.2,
+        "exactitude_rf_pct": 92.3,
+        "gain_exactitude_points": 3.1,
+        "gain_exactitude_points_valeurs_arrondies": 3.1,
+        "precision": 0.633,
+        "rappel": 0.685,
+        "f1": 0.658,
+        "mcc": 0.615,
+        "pr_auc": 0.729,
+        "pr_auc_sur_prevalence": 6.7,
+        "roc_auc": 0.953,
+        "ic95_f1_bas": 0.633,
+        "ic95_f1_haut": 0.678,
+        "vrais_negatifs": 3410,
+        "faux_positifs": 173,
+        "faux_negatifs": 137,
+        "vrais_positifs": 298,
+        "fpr_pct": 4.8,
+        "fdr_pct": 36.7,
+        "fnr_pct": 31.5,
+        "jours_favorables_test": 435,
+        "episodes_test": 125,
+        "duree_moyenne_episode_test_j": 3.5,
+        "jours_favorables_apprentissage": 1564,
+        "episodes_apprentissage": 492
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "n_jours_apprentissage": 12755,
+        "n_jours_test": 4018,
+        "part_apprentissage_pct": 76.0,
+        "prevalence_pct": 7.0,
+        "exactitude_modele_nul_pct": 93.0,
+        "exactitude_rf_pct": 93.7,
+        "gain_exactitude_points": 0.7,
+        "gain_exactitude_points_valeurs_arrondies": 0.7,
+        "precision": 0.557,
+        "rappel": 0.521,
+        "f1": 0.538,
+        "mcc": 0.505,
+        "pr_auc": 0.616,
+        "pr_auc_sur_prevalence": 8.8,
+        "roc_auc": 0.952,
+        "ic95_f1_bas": 0.468,
+        "ic95_f1_haut": 0.596,
+        "vrais_negatifs": 3619,
+        "faux_positifs": 117,
+        "faux_negatifs": 135,
+        "vrais_positifs": 147,
+        "fpr_pct": 3.1,
+        "fdr_pct": 44.3,
+        "fnr_pct": 47.9,
+        "jours_favorables_test": 282,
+        "episodes_test": 101,
+        "duree_moyenne_episode_test_j": 2.8,
+        "jours_favorables_apprentissage": 974,
+        "episodes_apprentissage": 343
+      }
+    ],
+    "moyennes_4_series": {
+      "f1": 0.586,
+      "mcc": 0.542,
+      "pr_auc": 0.655
+    },
+    "plages": {
+      "prevalence_pct": [
+        7.0,
+        13.4
+      ],
+      "precision": [
+        0.551,
+        0.633
+      ],
+      "rappel": [
+        0.519,
+        0.685
+      ],
+      "f1": [
+        0.535,
+        0.658
+      ],
+      "mcc": [
+        0.496,
+        0.615
+      ],
+      "pr_auc": [
+        0.586,
+        0.729
+      ],
+      "roc_auc": [
+        0.916,
+        0.953
+      ],
+      "pr_auc_sur_prevalence": [
+        5.1,
+        8.8
+      ],
+      "ic95_f1_bas": [
+        0.457,
+        0.633
+      ],
+      "ic95_f1_haut": [
+        0.596,
+        0.678
+      ],
+      "fdr_pct": [
+        36.7,
+        44.9
+      ],
+      "fpr_pct": [
+        3.1,
+        5.9
+      ],
+      "fnr_pct": [
+        31.5,
+        48.1
+      ],
+      "duree_moyenne_episode_test_j": [
+        2.8,
+        3.5
+      ]
+    },
+    "duree_moyenne_episode_toutes_series_j": 3.2
+  },
+  "ablations": {
+    "methode": "réentraînement sur 1980-2014 avec les hyperparamètres du modèle enregistré, graine 42, classes pondérées ; F1 et MCC sur 2015-2025",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "complet",
+        "f1": 0.611,
+        "mcc": 0.552
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "sans_pluie_du_jour",
+        "f1": 0.534,
+        "mcc": 0.46
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "sans_date",
+        "f1": 0.584,
+        "mcc": 0.522
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "sans_pluie_ni_date",
+        "f1": 0.45,
+        "mcc": 0.365
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "date_seule",
+        "f1": 0.368,
+        "mcc": 0.27
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "pluie_du_jour_seule",
+        "f1": 0.486,
+        "mcc": 0.401
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "variables_de_la_cible",
+        "f1": 0.941,
+        "mcc": 0.933
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "complet",
+        "f1": 0.535,
+        "mcc": 0.496
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "sans_pluie_du_jour",
+        "f1": 0.429,
+        "mcc": 0.379
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "sans_date",
+        "f1": 0.503,
+        "mcc": 0.465
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "sans_pluie_ni_date",
+        "f1": 0.357,
+        "mcc": 0.315
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "date_seule",
+        "f1": 0.271,
+        "mcc": 0.238
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "pluie_du_jour_seule",
+        "f1": 0.352,
+        "mcc": 0.306
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "variables_de_la_cible",
+        "f1": 0.893,
+        "mcc": 0.888
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "complet",
+        "f1": 0.658,
+        "mcc": 0.615
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "sans_pluie_du_jour",
+        "f1": 0.616,
+        "mcc": 0.567
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "sans_date",
+        "f1": 0.614,
+        "mcc": 0.566
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "sans_pluie_ni_date",
+        "f1": 0.555,
+        "mcc": 0.5
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "date_seule",
+        "f1": 0.484,
+        "mcc": 0.465
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "pluie_du_jour_seule",
+        "f1": 0.438,
+        "mcc": 0.382
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "variables_de_la_cible",
+        "f1": 0.94,
+        "mcc": 0.934
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "complet",
+        "f1": 0.538,
+        "mcc": 0.505
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "sans_pluie_du_jour",
+        "f1": 0.521,
+        "mcc": 0.486
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "sans_date",
+        "f1": 0.533,
+        "mcc": 0.5
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "sans_pluie_ni_date",
+        "f1": 0.482,
+        "mcc": 0.453
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "date_seule",
+        "f1": 0.407,
+        "mcc": 0.416
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "pluie_du_jour_seule",
+        "f1": 0.353,
+        "mcc": 0.331
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "variables_de_la_cible",
+        "f1": 0.911,
+        "mcc": 0.908
+      }
+    ],
+    "perte_f1_sans_pluie_du_jour": [
+      0.017,
+      0.106
+    ],
+    "f1_sans_pluie_ni_date_plage": [
+      0.357,
+      0.555
+    ]
+  },
+  "references": {
+    "methode": "climatologie : fréquence de la cible par jour de l'année sur 1980-2014, lissée sur 15 jours (fenêtre centrée, circulaire), jour favorable si elle atteint 0,3 ; version non lissée au seuil de 0,3 et au meilleur seuil choisi sur le test (grille 0,01 à 0,99, pas de 0,01) ; régressions logistiques max_iter=1000, graine 42, classes pondérées ou non ; persistance : cible de la veille ; bootstrap apparié sur les 11 années de test, 2 000 tirages, graine 0",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "rf",
+        "seuil": null,
+        "exactitude": 0.896,
+        "precision": 0.616,
+        "rappel": 0.607,
+        "f1": 0.611,
+        "mcc": 0.552,
+        "exactitude_pct": 89.6
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "rf_reduit_h1",
+        "seuil": null,
+        "exactitude": 0.853,
+        "precision": 0.453,
+        "rappel": 0.447,
+        "f1": 0.45,
+        "mcc": 0.365,
+        "exactitude_pct": 85.3
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "climatologie_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.842,
+        "precision": 0.419,
+        "rappel": 0.462,
+        "f1": 0.44,
+        "mcc": 0.348,
+        "exactitude_pct": 84.2
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "climatologie_non_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.82,
+        "precision": 0.368,
+        "rappel": 0.481,
+        "f1": 0.417,
+        "mcc": 0.316,
+        "exactitude_pct": 82.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "climatologie_non_lissee_seuil_optimal",
+        "seuil": 0.32,
+        "exactitude": 0.839,
+        "precision": 0.409,
+        "rappel": 0.451,
+        "f1": 0.429,
+        "mcc": 0.336,
+        "exactitude_pct": 83.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "regression_logistique_9_variables",
+        "seuil": null,
+        "exactitude": 0.855,
+        "precision": 0.473,
+        "rappel": 0.737,
+        "f1": 0.576,
+        "mcc": 0.511,
+        "exactitude_pct": 85.5
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "regression_logistique_9_variables_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.902,
+        "precision": 0.738,
+        "rappel": 0.417,
+        "f1": 0.533,
+        "mcc": 0.508,
+        "exactitude_pct": 90.2
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "regression_logistique_pluie_seule",
+        "seuil": null,
+        "exactitude": 0.833,
+        "precision": 0.417,
+        "rappel": 0.623,
+        "f1": 0.5,
+        "mcc": 0.416,
+        "exactitude_pct": 83.3
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "regression_logistique_pluie_seule_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.89,
+        "precision": 0.658,
+        "rappel": 0.371,
+        "f1": 0.474,
+        "mcc": 0.44,
+        "exactitude_pct": 89.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "persistance",
+        "seuil": null,
+        "exactitude": 0.919,
+        "precision": 0.698,
+        "rappel": 0.698,
+        "f1": 0.698,
+        "mcc": 0.651,
+        "exactitude_pct": 91.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "rf",
+        "seuil": null,
+        "exactitude": 0.928,
+        "precision": 0.551,
+        "rappel": 0.519,
+        "f1": 0.535,
+        "mcc": 0.496,
+        "exactitude_pct": 92.8
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "rf_reduit_h1",
+        "seuil": null,
+        "exactitude": 0.911,
+        "precision": 0.423,
+        "rappel": 0.309,
+        "f1": 0.357,
+        "mcc": 0.315,
+        "exactitude_pct": 91.1
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "climatologie_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.887,
+        "precision": 0.321,
+        "rappel": 0.375,
+        "f1": 0.346,
+        "mcc": 0.285,
+        "exactitude_pct": 88.7
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "climatologie_non_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.887,
+        "precision": 0.31,
+        "rappel": 0.341,
+        "f1": 0.324,
+        "mcc": 0.263,
+        "exactitude_pct": 88.7
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "climatologie_non_lissee_seuil_optimal",
+        "seuil": 0.23,
+        "exactitude": 0.871,
+        "precision": 0.295,
+        "rappel": 0.447,
+        "f1": 0.356,
+        "mcc": 0.295,
+        "exactitude_pct": 87.1
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "regression_logistique_9_variables",
+        "seuil": null,
+        "exactitude": 0.866,
+        "precision": 0.342,
+        "rappel": 0.738,
+        "f1": 0.467,
+        "mcc": 0.441,
+        "exactitude_pct": 86.6
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "regression_logistique_9_variables_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.936,
+        "precision": 0.725,
+        "rappel": 0.322,
+        "f1": 0.446,
+        "mcc": 0.457,
+        "exactitude_pct": 93.6
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "regression_logistique_pluie_seule",
+        "seuil": null,
+        "exactitude": 0.844,
+        "precision": 0.278,
+        "rappel": 0.597,
+        "f1": 0.379,
+        "mcc": 0.333,
+        "exactitude_pct": 84.4
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "regression_logistique_pluie_seule_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.932,
+        "precision": 0.674,
+        "rappel": 0.291,
+        "f1": 0.406,
+        "mcc": 0.414,
+        "exactitude_pct": 93.2
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "persistance",
+        "seuil": null,
+        "exactitude": 0.945,
+        "precision": 0.656,
+        "rappel": 0.656,
+        "f1": 0.656,
+        "mcc": 0.627,
+        "exactitude_pct": 94.5
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "rf",
+        "seuil": null,
+        "exactitude": 0.923,
+        "precision": 0.633,
+        "rappel": 0.685,
+        "f1": 0.658,
+        "mcc": 0.615,
+        "exactitude_pct": 92.3
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "rf_reduit_h1",
+        "seuil": null,
+        "exactitude": 0.901,
+        "precision": 0.543,
+        "rappel": 0.568,
+        "f1": 0.555,
+        "mcc": 0.5,
+        "exactitude_pct": 90.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "climatologie_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.866,
+        "precision": 0.436,
+        "rappel": 0.816,
+        "f1": 0.568,
+        "mcc": 0.532,
+        "exactitude_pct": 86.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "climatologie_non_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.867,
+        "precision": 0.435,
+        "rappel": 0.782,
+        "f1": 0.559,
+        "mcc": 0.517,
+        "exactitude_pct": 86.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "climatologie_non_lissee_seuil_optimal",
+        "seuil": 0.38,
+        "exactitude": 0.888,
+        "precision": 0.488,
+        "rappel": 0.667,
+        "f1": 0.564,
+        "mcc": 0.509,
+        "exactitude_pct": 88.8
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "regression_logistique_9_variables",
+        "seuil": null,
+        "exactitude": 0.882,
+        "precision": 0.476,
+        "rappel": 0.853,
+        "f1": 0.611,
+        "mcc": 0.58,
+        "exactitude_pct": 88.2
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "regression_logistique_9_variables_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.917,
+        "precision": 0.694,
+        "rappel": 0.411,
+        "f1": 0.517,
+        "mcc": 0.494,
+        "exactitude_pct": 91.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "regression_logistique_pluie_seule",
+        "seuil": null,
+        "exactitude": 0.849,
+        "precision": 0.386,
+        "rappel": 0.667,
+        "f1": 0.489,
+        "mcc": 0.428,
+        "exactitude_pct": 84.9
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "regression_logistique_pluie_seule_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.913,
+        "precision": 0.698,
+        "rappel": 0.345,
+        "f1": 0.462,
+        "mcc": 0.451,
+        "exactitude_pct": 91.3
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "persistance",
+        "seuil": null,
+        "exactitude": 0.938,
+        "precision": 0.713,
+        "rappel": 0.713,
+        "f1": 0.713,
+        "mcc": 0.678,
+        "exactitude_pct": 93.8
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "rf",
+        "seuil": null,
+        "exactitude": 0.937,
+        "precision": 0.557,
+        "rappel": 0.521,
+        "f1": 0.538,
+        "mcc": 0.505,
+        "exactitude_pct": 93.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "rf_reduit_h1",
+        "seuil": null,
+        "exactitude": 0.936,
+        "precision": 0.556,
+        "rappel": 0.426,
+        "f1": 0.482,
+        "mcc": 0.453,
+        "exactitude_pct": 93.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "climatologie_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.903,
+        "precision": 0.371,
+        "rappel": 0.55,
+        "f1": 0.443,
+        "mcc": 0.401,
+        "exactitude_pct": 90.3
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "climatologie_non_lissee_0.3",
+        "seuil": null,
+        "exactitude": 0.901,
+        "precision": 0.364,
+        "rappel": 0.539,
+        "f1": 0.434,
+        "mcc": 0.391,
+        "exactitude_pct": 90.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "climatologie_non_lissee_seuil_optimal",
+        "seuil": 0.29,
+        "exactitude": 0.901,
+        "precision": 0.364,
+        "rappel": 0.539,
+        "f1": 0.434,
+        "mcc": 0.391,
+        "exactitude_pct": 90.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "regression_logistique_9_variables",
+        "seuil": null,
+        "exactitude": 0.889,
+        "precision": 0.37,
+        "rappel": 0.833,
+        "f1": 0.513,
+        "mcc": 0.509,
+        "exactitude_pct": 88.9
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "regression_logistique_9_variables_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.94,
+        "precision": 0.661,
+        "rappel": 0.298,
+        "f1": 0.411,
+        "mcc": 0.418,
+        "exactitude_pct": 94.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "regression_logistique_pluie_seule",
+        "seuil": null,
+        "exactitude": 0.852,
+        "precision": 0.269,
+        "rappel": 0.645,
+        "f1": 0.38,
+        "mcc": 0.35,
+        "exactitude_pct": 85.2
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "regression_logistique_pluie_seule_non_ponderee",
+        "seuil": null,
+        "exactitude": 0.936,
+        "precision": 0.598,
+        "rappel": 0.259,
+        "f1": 0.361,
+        "mcc": 0.366,
+        "exactitude_pct": 93.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "persistance",
+        "seuil": null,
+        "exactitude": 0.95,
+        "precision": 0.642,
+        "rappel": 0.642,
+        "f1": 0.642,
+        "mcc": 0.615,
+        "exactitude_pct": 95.0
+      }
+    ],
+    "ecarts_bootstrap": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "rf_moins_climatologie",
+        "valeur_f1": 0.172,
+        "ecart_des_f1_arrondis": 0.171,
+        "ic95_bas": 0.137,
+        "ic95_haut": 0.202,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "rf_moins_regression_9_variables",
+        "valeur_f1": 0.035,
+        "ecart_des_f1_arrondis": 0.035,
+        "ic95_bas": 0.013,
+        "ic95_haut": 0.059,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "rf_moins_regression_pluie_seule",
+        "valeur_f1": 0.111,
+        "ecart_des_f1_arrondis": 0.111,
+        "ic95_bas": 0.071,
+        "ic95_haut": 0.154,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "reduit_moins_climatologie",
+        "valeur_f1": 0.011,
+        "ecart_des_f1_arrondis": 0.01,
+        "ic95_bas": -0.056,
+        "ic95_haut": 0.075,
+        "significatif_95": false
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.126,
+        "ecart_des_f1_arrondis": -0.126,
+        "ic95_bas": -0.195,
+        "ic95_haut": -0.059,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": -0.05,
+        "ecart_des_f1_arrondis": -0.05,
+        "ic95_bas": -0.135,
+        "ic95_haut": 0.026,
+        "significatif_95": false
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "rf_moins_climatologie",
+        "valeur_f1": 0.189,
+        "ecart_des_f1_arrondis": 0.189,
+        "ic95_bas": 0.13,
+        "ic95_haut": 0.234,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "rf_moins_regression_9_variables",
+        "valeur_f1": 0.067,
+        "ecart_des_f1_arrondis": 0.068,
+        "ic95_bas": -0.003,
+        "ic95_haut": 0.119,
+        "significatif_95": false
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "rf_moins_regression_pluie_seule",
+        "valeur_f1": 0.155,
+        "ecart_des_f1_arrondis": 0.156,
+        "ic95_bas": 0.073,
+        "ic95_haut": 0.218,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "reduit_moins_climatologie",
+        "valeur_f1": 0.012,
+        "ecart_des_f1_arrondis": 0.011,
+        "ic95_bas": -0.06,
+        "ic95_haut": 0.076,
+        "significatif_95": false
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.11,
+        "ecart_des_f1_arrondis": -0.11,
+        "ic95_bas": -0.202,
+        "ic95_haut": -0.036,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": -0.022,
+        "ecart_des_f1_arrondis": -0.022,
+        "ic95_bas": -0.123,
+        "ic95_haut": 0.054,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "rf_moins_climatologie",
+        "valeur_f1": 0.089,
+        "ecart_des_f1_arrondis": 0.09,
+        "ic95_bas": 0.044,
+        "ic95_haut": 0.125,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "rf_moins_regression_9_variables",
+        "valeur_f1": 0.047,
+        "ecart_des_f1_arrondis": 0.047,
+        "ic95_bas": 0.026,
+        "ic95_haut": 0.064,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "rf_moins_regression_pluie_seule",
+        "valeur_f1": 0.169,
+        "ecart_des_f1_arrondis": 0.169,
+        "ic95_bas": 0.132,
+        "ic95_haut": 0.202,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "reduit_moins_climatologie",
+        "valeur_f1": -0.013,
+        "ecart_des_f1_arrondis": -0.013,
+        "ic95_bas": -0.098,
+        "ic95_haut": 0.051,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.056,
+        "ecart_des_f1_arrondis": -0.056,
+        "ic95_bas": -0.122,
+        "ic95_haut": -0.009,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": 0.066,
+        "ecart_des_f1_arrondis": 0.066,
+        "ic95_bas": -0.006,
+        "ic95_haut": 0.12,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "rf_moins_climatologie",
+        "valeur_f1": 0.096,
+        "ecart_des_f1_arrondis": 0.095,
+        "ic95_bas": 0.014,
+        "ic95_haut": 0.165,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "rf_moins_regression_9_variables",
+        "valeur_f1": 0.026,
+        "ecart_des_f1_arrondis": 0.025,
+        "ic95_bas": -0.035,
+        "ic95_haut": 0.072,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "rf_moins_regression_pluie_seule",
+        "valeur_f1": 0.159,
+        "ecart_des_f1_arrondis": 0.158,
+        "ic95_bas": 0.1,
+        "ic95_haut": 0.206,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "reduit_moins_climatologie",
+        "valeur_f1": 0.039,
+        "ecart_des_f1_arrondis": 0.039,
+        "ic95_bas": -0.085,
+        "ic95_haut": 0.132,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.031,
+        "ecart_des_f1_arrondis": -0.031,
+        "ic95_bas": -0.14,
+        "ic95_haut": 0.051,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": 0.102,
+        "ecart_des_f1_arrondis": 0.102,
+        "ic95_bas": -0.004,
+        "ic95_haut": 0.186,
+        "significatif_95": false
+      }
+    ],
+    "synthese": {
+      "f1_climatologie_lissee_plage": [
+        0.346,
+        0.568
+      ],
+      "f1_climatologie_non_lissee_seuil_optimal_plage": [
+        0.356,
+        0.564
+      ],
+      "f1_persistance_plage": [
+        0.642,
+        0.713
+      ],
+      "ecarts_rf_significatifs": "10 sur 12",
+      "borne_inferieure_ecarts_rf_plage": [
+        -0.035,
+        0.137
+      ],
+      "avance_rf_sur_regression_9_variables_plage": [
+        0.026,
+        0.067
+      ],
+      "avance_rf_sur_regression_pluie_seule_plage": [
+        0.111,
+        0.169
+      ]
+    }
+  },
+  "hypothese_h1": {
+    "methode": "modèle réduit : RF sans pluie du jour, mois ni jour de l'année (mêmes réglages) ; écart de F1 à la climatologie lissée, bootstrap apparié (bloc références)",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "f1_reduit": 0.45,
+        "f1_climatologie": 0.44,
+        "f1_regression_9_variables": 0.576,
+        "f1_regression_pluie_seule": 0.5,
+        "valeur_f1": 0.011,
+        "ic95_bas": -0.056,
+        "ic95_haut": 0.075,
+        "significatif_95": false
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "f1_reduit": 0.357,
+        "f1_climatologie": 0.346,
+        "f1_regression_9_variables": 0.467,
+        "f1_regression_pluie_seule": 0.379,
+        "valeur_f1": 0.012,
+        "ic95_bas": -0.06,
+        "ic95_haut": 0.076,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "f1_reduit": 0.555,
+        "f1_climatologie": 0.568,
+        "f1_regression_9_variables": 0.611,
+        "f1_regression_pluie_seule": 0.489,
+        "valeur_f1": -0.013,
+        "ic95_bas": -0.098,
+        "ic95_haut": 0.051,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "f1_reduit": 0.482,
+        "f1_climatologie": 0.443,
+        "f1_regression_9_variables": 0.513,
+        "f1_regression_pluie_seule": 0.38,
+        "valeur_f1": 0.039,
+        "ic95_bas": -0.085,
+        "ic95_haut": 0.132,
+        "significatif_95": false
+      }
+    ],
+    "series_au_dessus_de_la_climatologie": 3,
+    "ecarts_significatifs": 0,
+    "ecart_reduit_moins_climatologie_plage": [
+      -0.013,
+      0.039
+    ],
+    "series_au_dessus_de_la_regression_9_variables": 0,
+    "series_au_dessus_de_la_regression_pluie_seule": 2,
+    "ecarts_aux_regressions_logistiques": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.126,
+        "ecart_des_f1_arrondis": -0.126,
+        "ic95_bas": -0.195,
+        "ic95_haut": -0.059,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": -0.05,
+        "ecart_des_f1_arrondis": -0.05,
+        "ic95_bas": -0.135,
+        "ic95_haut": 0.026,
+        "significatif_95": false
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.11,
+        "ecart_des_f1_arrondis": -0.11,
+        "ic95_bas": -0.202,
+        "ic95_haut": -0.036,
+        "significatif_95": true
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": -0.022,
+        "ecart_des_f1_arrondis": -0.022,
+        "ic95_bas": -0.123,
+        "ic95_haut": 0.054,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.056,
+        "ecart_des_f1_arrondis": -0.056,
+        "ic95_bas": -0.122,
+        "ic95_haut": -0.009,
+        "significatif_95": true
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": 0.066,
+        "ecart_des_f1_arrondis": 0.066,
+        "ic95_bas": -0.006,
+        "ic95_haut": 0.12,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_9_variables",
+        "valeur_f1": -0.031,
+        "ecart_des_f1_arrondis": -0.031,
+        "ic95_bas": -0.14,
+        "ic95_haut": 0.051,
+        "significatif_95": false
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart": "reduit_moins_regression_pluie_seule",
+        "valeur_f1": 0.102,
+        "ecart_des_f1_arrondis": 0.102,
+        "ic95_bas": -0.004,
+        "ic95_haut": 0.186,
+        "significatif_95": false
+      }
+    ]
+  },
+  "annee_par_annee": {
+    "methode": "prédictions du modèle enregistré au seuil de 0,5, regroupées par année",
+    "resume": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "exactitude_moyenne": 0.897,
+        "exactitude_min": 0.855,
+        "annee_exactitude_min": 2019,
+        "exactitude_max": 0.926,
+        "annee_exactitude_max": 2021,
+        "amplitude_exactitude_points": 7.1,
+        "f1_moyen": 0.599,
+        "f1_min": 0.5,
+        "annee_f1_min": 2025,
+        "jours_favorables_annee_f1_min": 27,
+        "f1_max": 0.727,
+        "annee_f1_max": 2021
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "exactitude_moyenne": 0.928,
+        "exactitude_min": 0.896,
+        "annee_exactitude_min": 2018,
+        "exactitude_max": 0.959,
+        "annee_exactitude_max": 2024,
+        "amplitude_exactitude_points": 6.3,
+        "f1_moyen": 0.507,
+        "f1_min": 0.324,
+        "annee_f1_min": 2017,
+        "jours_favorables_annee_f1_min": 20,
+        "f1_max": 0.706,
+        "annee_f1_max": 2021
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "exactitude_moyenne": 0.923,
+        "exactitude_min": 0.901,
+        "annee_exactitude_min": 2018,
+        "exactitude_max": 0.94,
+        "annee_exactitude_max": 2015,
+        "amplitude_exactitude_points": 3.9,
+        "f1_moyen": 0.653,
+        "f1_min": 0.519,
+        "annee_f1_min": 2023,
+        "jours_favorables_annee_f1_min": 34,
+        "f1_max": 0.707,
+        "annee_f1_max": 2021
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "exactitude_moyenne": 0.937,
+        "exactitude_min": 0.912,
+        "annee_exactitude_min": 2017,
+        "exactitude_max": 0.959,
+        "annee_exactitude_max": 2015,
+        "amplitude_exactitude_points": 4.7,
+        "f1_moyen": 0.52,
+        "f1_min": 0.333,
+        "annee_f1_min": 2017,
+        "jours_favorables_annee_f1_min": 23,
+        "f1_max": 0.667,
+        "annee_f1_max": 2020
+      }
+    ],
+    "detail": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2015,
+        "exactitude": 0.907,
+        "exactitude_modele_nul": 0.912,
+        "f1": 0.514,
+        "jours_favorables": 32,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -8.4
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2016,
+        "exactitude": 0.899,
+        "exactitude_modele_nul": 0.852,
+        "f1": 0.626,
+        "jours_favorables": 54,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -6.7
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2017,
+        "exactitude": 0.899,
+        "exactitude_modele_nul": 0.877,
+        "f1": 0.575,
+        "jours_favorables": 45,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -13.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2018,
+        "exactitude": 0.874,
+        "exactitude_modele_nul": 0.789,
+        "f1": 0.705,
+        "jours_favorables": 77,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 19.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2019,
+        "exactitude": 0.855,
+        "exactitude_modele_nul": 0.827,
+        "f1": 0.576,
+        "jours_favorables": 63,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 11.8
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2020,
+        "exactitude": 0.91,
+        "exactitude_modele_nul": 0.899,
+        "f1": 0.612,
+        "jours_favorables": 37,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -22.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2021,
+        "exactitude": 0.926,
+        "exactitude_modele_nul": 0.852,
+        "f1": 0.727,
+        "jours_favorables": 54,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -10.4
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2022,
+        "exactitude": 0.888,
+        "exactitude_modele_nul": 0.863,
+        "f1": 0.594,
+        "jours_favorables": 50,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -8.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2023,
+        "exactitude": 0.877,
+        "exactitude_modele_nul": 0.819,
+        "f1": 0.615,
+        "jours_favorables": 66,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -0.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2024,
+        "exactitude": 0.921,
+        "exactitude_modele_nul": 0.907,
+        "f1": 0.54,
+        "jours_favorables": 34,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -19.3
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annee": 2025,
+        "exactitude": 0.907,
+        "exactitude_modele_nul": 0.926,
+        "f1": 0.5,
+        "jours_favorables": 27,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -28.6
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2015,
+        "exactitude": 0.926,
+        "exactitude_modele_nul": 0.94,
+        "f1": 0.372,
+        "jours_favorables": 22,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -8.4
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2016,
+        "exactitude": 0.937,
+        "exactitude_modele_nul": 0.902,
+        "f1": 0.635,
+        "jours_favorables": 36,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -6.7
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2017,
+        "exactitude": 0.932,
+        "exactitude_modele_nul": 0.945,
+        "f1": 0.324,
+        "jours_favorables": 20,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -13.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2018,
+        "exactitude": 0.896,
+        "exactitude_modele_nul": 0.847,
+        "f1": 0.655,
+        "jours_favorables": 56,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 19.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2019,
+        "exactitude": 0.929,
+        "exactitude_modele_nul": 0.912,
+        "f1": 0.552,
+        "jours_favorables": 32,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 11.8
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2020,
+        "exactitude": 0.937,
+        "exactitude_modele_nul": 0.962,
+        "f1": 0.465,
+        "jours_favorables": 14,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -22.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2021,
+        "exactitude": 0.945,
+        "exactitude_modele_nul": 0.901,
+        "f1": 0.706,
+        "jours_favorables": 36,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -10.4
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2022,
+        "exactitude": 0.929,
+        "exactitude_modele_nul": 0.937,
+        "f1": 0.536,
+        "jours_favorables": 23,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -8.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2023,
+        "exactitude": 0.899,
+        "exactitude_modele_nul": 0.879,
+        "f1": 0.431,
+        "jours_favorables": 44,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -0.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2024,
+        "exactitude": 0.959,
+        "exactitude_modele_nul": 0.945,
+        "f1": 0.571,
+        "jours_favorables": 20,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -19.3
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annee": 2025,
+        "exactitude": 0.921,
+        "exactitude_modele_nul": 0.953,
+        "f1": 0.326,
+        "jours_favorables": 17,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -28.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2015,
+        "exactitude": 0.94,
+        "exactitude_modele_nul": 0.912,
+        "f1": 0.656,
+        "jours_favorables": 32,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -1.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2016,
+        "exactitude": 0.934,
+        "exactitude_modele_nul": 0.899,
+        "f1": 0.676,
+        "jours_favorables": 37,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -12.4
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2017,
+        "exactitude": 0.923,
+        "exactitude_modele_nul": 0.879,
+        "f1": 0.667,
+        "jours_favorables": 44,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -4.5
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2018,
+        "exactitude": 0.901,
+        "exactitude_modele_nul": 0.874,
+        "f1": 0.667,
+        "jours_favorables": 46,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 7.4
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2019,
+        "exactitude": 0.918,
+        "exactitude_modele_nul": 0.89,
+        "f1": 0.634,
+        "jours_favorables": 40,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -3.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2020,
+        "exactitude": 0.929,
+        "exactitude_modele_nul": 0.899,
+        "f1": 0.705,
+        "jours_favorables": 37,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -12.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2021,
+        "exactitude": 0.934,
+        "exactitude_modele_nul": 0.896,
+        "f1": 0.707,
+        "jours_favorables": 38,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -4.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2022,
+        "exactitude": 0.904,
+        "exactitude_modele_nul": 0.893,
+        "f1": 0.624,
+        "jours_favorables": 39,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 7.9
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2023,
+        "exactitude": 0.929,
+        "exactitude_modele_nul": 0.907,
+        "f1": 0.519,
+        "jours_favorables": 34,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -18.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2024,
+        "exactitude": 0.923,
+        "exactitude_modele_nul": 0.874,
+        "f1": 0.641,
+        "jours_favorables": 46,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -11.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annee": 2025,
+        "exactitude": 0.915,
+        "exactitude_modele_nul": 0.885,
+        "f1": 0.687,
+        "jours_favorables": 42,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -8.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2015,
+        "exactitude": 0.959,
+        "exactitude_modele_nul": 0.945,
+        "f1": 0.571,
+        "jours_favorables": 20,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -1.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2016,
+        "exactitude": 0.932,
+        "exactitude_modele_nul": 0.94,
+        "f1": 0.39,
+        "jours_favorables": 22,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -12.4
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2017,
+        "exactitude": 0.912,
+        "exactitude_modele_nul": 0.937,
+        "f1": 0.333,
+        "jours_favorables": 23,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -4.5
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2018,
+        "exactitude": 0.923,
+        "exactitude_modele_nul": 0.91,
+        "f1": 0.6,
+        "jours_favorables": 33,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 7.4
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2019,
+        "exactitude": 0.937,
+        "exactitude_modele_nul": 0.932,
+        "f1": 0.511,
+        "jours_favorables": 25,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -3.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2020,
+        "exactitude": 0.948,
+        "exactitude_modele_nul": 0.932,
+        "f1": 0.667,
+        "jours_favorables": 25,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -12.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2021,
+        "exactitude": 0.948,
+        "exactitude_modele_nul": 0.934,
+        "f1": 0.612,
+        "jours_favorables": 24,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -4.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2022,
+        "exactitude": 0.937,
+        "exactitude_modele_nul": 0.915,
+        "f1": 0.646,
+        "jours_favorables": 31,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": 7.9
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2023,
+        "exactitude": 0.959,
+        "exactitude_modele_nul": 0.956,
+        "f1": 0.348,
+        "jours_favorables": 16,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -18.7
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2024,
+        "exactitude": 0.932,
+        "exactitude_modele_nul": 0.915,
+        "f1": 0.49,
+        "jours_favorables": 31,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -11.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annee": 2025,
+        "exactitude": 0.923,
+        "exactitude_modele_nul": 0.912,
+        "f1": 0.548,
+        "jours_favorables": 32,
+        "ecart_pluie_annuelle_a_la_moyenne_1980_2025_pct": -8.1
+      }
+    ],
+    "f1_annuel_plage": [
+      0.324,
+      0.727
+    ]
+  },
+  "importance": {
+    "methode": "MDI : feature_importances_ du modèle enregistré ; permutation : baisse du F1 sur 2015-2025, 10 répétitions, graine 0 ; même calcul sur chaque année de test",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "temperature_2m",
+        "mdi_pct": 11.1,
+        "permutation_baisse_f1": 0.027,
+        "permutation_ecart_type": 0.005
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "precipitation",
+        "mdi_pct": 31.2,
+        "permutation_baisse_f1": 0.332,
+        "permutation_ecart_type": 0.017
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "soil_temperature_0_to_7cm",
+        "mdi_pct": 14.0,
+        "permutation_baisse_f1": 0.119,
+        "permutation_ecart_type": 0.012
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "et0_fao_evapotranspiration",
+        "mdi_pct": 5.3,
+        "permutation_baisse_f1": -0.003,
+        "permutation_ecart_type": 0.005
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "gradient_air_sol",
+        "mdi_pct": 9.4,
+        "permutation_baisse_f1": 0.06,
+        "permutation_ecart_type": 0.008
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "djc_mais",
+        "mdi_pct": 6.0,
+        "permutation_baisse_f1": -0.001,
+        "permutation_ecart_type": 0.005
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "djc_riz",
+        "mdi_pct": 6.2,
+        "permutation_baisse_f1": 0.002,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "mois",
+        "mdi_pct": 4.5,
+        "permutation_baisse_f1": 0.01,
+        "permutation_ecart_type": 0.005
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "variable": "jour_annee",
+        "mdi_pct": 12.3,
+        "permutation_baisse_f1": 0.077,
+        "permutation_ecart_type": 0.01
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "temperature_2m",
+        "mdi_pct": 13.9,
+        "permutation_baisse_f1": 0.059,
+        "permutation_ecart_type": 0.011
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "precipitation",
+        "mdi_pct": 29.2,
+        "permutation_baisse_f1": 0.335,
+        "permutation_ecart_type": 0.019
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "soil_temperature_0_to_7cm",
+        "mdi_pct": 14.2,
+        "permutation_baisse_f1": 0.101,
+        "permutation_ecart_type": 0.011
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "et0_fao_evapotranspiration",
+        "mdi_pct": 5.6,
+        "permutation_baisse_f1": 0.01,
+        "permutation_ecart_type": 0.009
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "gradient_air_sol",
+        "mdi_pct": 9.2,
+        "permutation_baisse_f1": 0.036,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "djc_mais",
+        "mdi_pct": 6.5,
+        "permutation_baisse_f1": -0.003,
+        "permutation_ecart_type": 0.008
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "djc_riz",
+        "mdi_pct": 6.8,
+        "permutation_baisse_f1": -0.003,
+        "permutation_ecart_type": 0.009
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "mois",
+        "mdi_pct": 3.7,
+        "permutation_baisse_f1": 0.014,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "variable": "jour_annee",
+        "mdi_pct": 10.9,
+        "permutation_baisse_f1": 0.096,
+        "permutation_ecart_type": 0.019
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "temperature_2m",
+        "mdi_pct": 21.0,
+        "permutation_baisse_f1": 0.13,
+        "permutation_ecart_type": 0.017
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "precipitation",
+        "mdi_pct": 14.7,
+        "permutation_baisse_f1": 0.176,
+        "permutation_ecart_type": 0.015
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "soil_temperature_0_to_7cm",
+        "mdi_pct": 21.7,
+        "permutation_baisse_f1": 0.176,
+        "permutation_ecart_type": 0.014
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "et0_fao_evapotranspiration",
+        "mdi_pct": 16.1,
+        "permutation_baisse_f1": 0.042,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "gradient_air_sol",
+        "mdi_pct": 5.1,
+        "permutation_baisse_f1": 0.03,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "djc_mais",
+        "mdi_pct": 4.0,
+        "permutation_baisse_f1": 0.0,
+        "permutation_ecart_type": 0.002
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "djc_riz",
+        "mdi_pct": 5.1,
+        "permutation_baisse_f1": 0.002,
+        "permutation_ecart_type": 0.003
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "mois",
+        "mdi_pct": 3.9,
+        "permutation_baisse_f1": 0.028,
+        "permutation_ecart_type": 0.004
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "variable": "jour_annee",
+        "mdi_pct": 8.4,
+        "permutation_baisse_f1": 0.094,
+        "permutation_ecart_type": 0.011
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "temperature_2m",
+        "mdi_pct": 21.3,
+        "permutation_baisse_f1": 0.265,
+        "permutation_ecart_type": 0.023
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "precipitation",
+        "mdi_pct": 13.3,
+        "permutation_baisse_f1": 0.248,
+        "permutation_ecart_type": 0.014
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "soil_temperature_0_to_7cm",
+        "mdi_pct": 25.3,
+        "permutation_baisse_f1": 0.293,
+        "permutation_ecart_type": 0.022
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "et0_fao_evapotranspiration",
+        "mdi_pct": 14.4,
+        "permutation_baisse_f1": 0.018,
+        "permutation_ecart_type": 0.009
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "gradient_air_sol",
+        "mdi_pct": 4.3,
+        "permutation_baisse_f1": 0.035,
+        "permutation_ecart_type": 0.005
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "djc_mais",
+        "mdi_pct": 4.7,
+        "permutation_baisse_f1": -0.001,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "djc_riz",
+        "mdi_pct": 4.9,
+        "permutation_baisse_f1": -0.004,
+        "permutation_ecart_type": 0.006
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "mois",
+        "mdi_pct": 3.5,
+        "permutation_baisse_f1": 0.043,
+        "permutation_ecart_type": 0.014
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "variable": "jour_annee",
+        "mdi_pct": 8.4,
+        "permutation_baisse_f1": 0.129,
+        "permutation_ecart_type": 0.017
+      }
+    ],
+    "classement_par_annee": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "annees": 11,
+        "variable_en_tete_nb_annees": {
+          "precipitation": 11
+        },
+        "annees_ou_la_pluie_n_est_pas_en_tete": [],
+        "presence_dans_les_3_premieres_nb_annees": {
+          "precipitation": 11,
+          "soil_temperature_0_to_7cm": 11,
+          "jour_annee": 7,
+          "gradient_air_sol": 4
+        }
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "annees": 11,
+        "variable_en_tete_nb_annees": {
+          "precipitation": 11
+        },
+        "annees_ou_la_pluie_n_est_pas_en_tete": [],
+        "presence_dans_les_3_premieres_nb_annees": {
+          "precipitation": 11,
+          "soil_temperature_0_to_7cm": 8,
+          "jour_annee": 7,
+          "temperature_2m": 4,
+          "gradient_air_sol": 2,
+          "et0_fao_evapotranspiration": 1
+        }
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "annees": 11,
+        "variable_en_tete_nb_annees": {
+          "precipitation": 6,
+          "soil_temperature_0_to_7cm": 5
+        },
+        "annees_ou_la_pluie_n_est_pas_en_tete": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2025
+        ],
+        "presence_dans_les_3_premieres_nb_annees": {
+          "soil_temperature_0_to_7cm": 11,
+          "precipitation": 10,
+          "temperature_2m": 9,
+          "jour_annee": 3
+        }
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "annees": 11,
+        "variable_en_tete_nb_annees": {
+          "soil_temperature_0_to_7cm": 7,
+          "temperature_2m": 3,
+          "precipitation": 1
+        },
+        "annees_ou_la_pluie_n_est_pas_en_tete": [
+          2015,
+          2016,
+          2017,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "presence_dans_les_3_premieres_nb_annees": {
+          "soil_temperature_0_to_7cm": 11,
+          "temperature_2m": 11,
+          "precipitation": 11
+        }
+      }
+    ],
+    "permutation_degres_jours_et_mois_plage": [
+      -0.001,
+      0.028
+    ]
+  },
+  "mode_degrade": {
+    "methode": "température du sol du test remplacée par sa médiane mensuelle 1980-2014, gradient air-sol recalculé, modèle enregistré, seuil 0,5",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "f1_reference": 0.611,
+        "f1_degrade": 0.398,
+        "perte_f1": -0.213,
+        "mcc_reference": 0.552,
+        "mcc_degrade": 0.304,
+        "precision_degradee": 0.276,
+        "rappel_degrade": 0.716
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "f1_reference": 0.535,
+        "f1_degrade": 0.337,
+        "perte_f1": -0.198,
+        "mcc_reference": 0.496,
+        "mcc_degrade": 0.291,
+        "precision_degradee": 0.232,
+        "rappel_degrade": 0.616
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "f1_reference": 0.658,
+        "f1_degrade": 0.603,
+        "perte_f1": -0.055,
+        "mcc_reference": 0.615,
+        "mcc_degrade": 0.553,
+        "precision_degradee": 0.542,
+        "rappel_degrade": 0.678
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "f1_reference": 0.538,
+        "f1_degrade": 0.508,
+        "perte_f1": -0.03,
+        "mcc_reference": 0.505,
+        "mcc_degrade": 0.471,
+        "precision_degradee": 0.509,
+        "rappel_degrade": 0.507
+      }
+    ]
+  },
+  "validation_croisee": {
+    "methode": "TimeSeriesSplit à 5 partitions sur 1980-2014, sans intervalle puis avec 30 jours (paramètre gap), modèle aux hyperparamètres retenus ; embargo : réentraînement sans les 30 derniers jours de 2014, test complet puis test sans ses 30 premiers jours",
+    "resume": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "f1_moyen_sans_intervalle": 0.635,
+        "f1_ecart_type_sans_intervalle": 0.02,
+        "exactitude_moyenne": 0.877,
+        "exactitude_ecart_type": 0.007,
+        "mcc_moyen": 0.562,
+        "f1_moyen_intervalle_30j": 0.631,
+        "ecart_f1_intervalle_30j": -0.004,
+        "f1_test_reference": 0.611,
+        "f1_test_embargo_30j": 0.605,
+        "f1_test_reference_sans_30_premiers_jours": 0.611,
+        "f1_test_embargo_des_deux_cotes": 0.605
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "f1_moyen_sans_intervalle": 0.554,
+        "f1_ecart_type_sans_intervalle": 0.015,
+        "exactitude_moyenne": 0.908,
+        "exactitude_ecart_type": 0.009,
+        "mcc_moyen": 0.504,
+        "f1_moyen_intervalle_30j": 0.551,
+        "ecart_f1_intervalle_30j": -0.003,
+        "f1_test_reference": 0.535,
+        "f1_test_embargo_30j": 0.533,
+        "f1_test_reference_sans_30_premiers_jours": 0.535,
+        "f1_test_embargo_des_deux_cotes": 0.533
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "f1_moyen_sans_intervalle": 0.647,
+        "f1_ecart_type_sans_intervalle": 0.039,
+        "exactitude_moyenne": 0.905,
+        "exactitude_ecart_type": 0.005,
+        "mcc_moyen": 0.599,
+        "f1_moyen_intervalle_30j": 0.645,
+        "ecart_f1_intervalle_30j": -0.001,
+        "f1_test_reference": 0.658,
+        "f1_test_embargo_30j": 0.654,
+        "f1_test_reference_sans_30_premiers_jours": 0.658,
+        "f1_test_embargo_des_deux_cotes": 0.654
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "f1_moyen_sans_intervalle": 0.576,
+        "f1_ecart_type_sans_intervalle": 0.054,
+        "exactitude_moyenne": 0.929,
+        "exactitude_ecart_type": 0.004,
+        "mcc_moyen": 0.543,
+        "f1_moyen_intervalle_30j": 0.575,
+        "ecart_f1_intervalle_30j": -0.001,
+        "f1_test_reference": 0.538,
+        "f1_test_embargo_30j": 0.544,
+        "f1_test_reference_sans_30_premiers_jours": 0.538,
+        "f1_test_embargo_des_deux_cotes": 0.544
+      }
+    ],
+    "par_partition": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 1,
+        "exactitude": 0.867,
+        "precision": 0.714,
+        "rappel": 0.607,
+        "f1": 0.656,
+        "mcc": 0.577,
+        "exactitude_modele_nul": 0.791
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 2,
+        "exactitude": 0.872,
+        "precision": 0.613,
+        "rappel": 0.661,
+        "f1": 0.636,
+        "mcc": 0.559,
+        "exactitude_modele_nul": 0.831
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 3,
+        "exactitude": 0.884,
+        "precision": 0.607,
+        "rappel": 0.62,
+        "f1": 0.613,
+        "mcc": 0.545,
+        "exactitude_modele_nul": 0.851
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 4,
+        "exactitude": 0.883,
+        "precision": 0.647,
+        "rappel": 0.658,
+        "f1": 0.653,
+        "mcc": 0.583,
+        "exactitude_modele_nul": 0.833
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 5,
+        "exactitude": 0.88,
+        "precision": 0.607,
+        "rappel": 0.625,
+        "f1": 0.616,
+        "mcc": 0.544,
+        "exactitude_modele_nul": 0.846
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 1,
+        "exactitude": 0.864,
+        "precision": 0.712,
+        "rappel": 0.593,
+        "f1": 0.647,
+        "mcc": 0.568,
+        "exactitude_modele_nul": 0.791
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 2,
+        "exactitude": 0.871,
+        "precision": 0.606,
+        "rappel": 0.675,
+        "f1": 0.639,
+        "mcc": 0.561,
+        "exactitude_modele_nul": 0.831
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 3,
+        "exactitude": 0.883,
+        "precision": 0.604,
+        "rappel": 0.617,
+        "f1": 0.61,
+        "mcc": 0.541,
+        "exactitude_modele_nul": 0.851
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 4,
+        "exactitude": 0.88,
+        "precision": 0.633,
+        "rappel": 0.658,
+        "f1": 0.645,
+        "mcc": 0.573,
+        "exactitude_modele_nul": 0.833
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 5,
+        "exactitude": 0.878,
+        "precision": 0.599,
+        "rappel": 0.628,
+        "f1": 0.613,
+        "mcc": 0.541,
+        "exactitude_modele_nul": 0.846
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 1,
+        "exactitude": 0.896,
+        "precision": 0.597,
+        "rappel": 0.526,
+        "f1": 0.56,
+        "mcc": 0.502,
+        "exactitude_modele_nul": 0.874
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 2,
+        "exactitude": 0.904,
+        "precision": 0.529,
+        "rappel": 0.58,
+        "f1": 0.553,
+        "mcc": 0.5,
+        "exactitude_modele_nul": 0.897
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 3,
+        "exactitude": 0.914,
+        "precision": 0.502,
+        "rappel": 0.576,
+        "f1": 0.537,
+        "mcc": 0.491,
+        "exactitude_modele_nul": 0.913
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 4,
+        "exactitude": 0.908,
+        "precision": 0.548,
+        "rappel": 0.606,
+        "f1": 0.575,
+        "mcc": 0.525,
+        "exactitude_modele_nul": 0.897
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 5,
+        "exactitude": 0.92,
+        "precision": 0.513,
+        "rappel": 0.577,
+        "f1": 0.543,
+        "mcc": 0.5,
+        "exactitude_modele_nul": 0.918
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 1,
+        "exactitude": 0.898,
+        "precision": 0.61,
+        "rappel": 0.526,
+        "f1": 0.565,
+        "mcc": 0.509,
+        "exactitude_modele_nul": 0.874
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 2,
+        "exactitude": 0.903,
+        "precision": 0.527,
+        "rappel": 0.584,
+        "f1": 0.554,
+        "mcc": 0.501,
+        "exactitude_modele_nul": 0.897
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 3,
+        "exactitude": 0.913,
+        "precision": 0.498,
+        "rappel": 0.565,
+        "f1": 0.529,
+        "mcc": 0.483,
+        "exactitude_modele_nul": 0.913
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 4,
+        "exactitude": 0.907,
+        "precision": 0.541,
+        "rappel": 0.61,
+        "f1": 0.573,
+        "mcc": 0.522,
+        "exactitude_modele_nul": 0.897
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 5,
+        "exactitude": 0.917,
+        "precision": 0.498,
+        "rappel": 0.571,
+        "f1": 0.532,
+        "mcc": 0.488,
+        "exactitude_modele_nul": 0.918
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 1,
+        "exactitude": 0.905,
+        "precision": 0.659,
+        "rappel": 0.666,
+        "f1": 0.662,
+        "mcc": 0.607,
+        "exactitude_modele_nul": 0.861
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 2,
+        "exactitude": 0.909,
+        "precision": 0.657,
+        "rappel": 0.66,
+        "f1": 0.658,
+        "mcc": 0.606,
+        "exactitude_modele_nul": 0.867
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 3,
+        "exactitude": 0.901,
+        "precision": 0.57,
+        "rappel": 0.744,
+        "f1": 0.645,
+        "mcc": 0.596,
+        "exactitude_modele_nul": 0.879
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 4,
+        "exactitude": 0.911,
+        "precision": 0.594,
+        "rappel": 0.811,
+        "f1": 0.686,
+        "mcc": 0.646,
+        "exactitude_modele_nul": 0.88
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 0,
+        "partition": 5,
+        "exactitude": 0.899,
+        "precision": 0.485,
+        "rappel": 0.728,
+        "f1": 0.583,
+        "mcc": 0.542,
+        "exactitude_modele_nul": 0.903
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 1,
+        "exactitude": 0.905,
+        "precision": 0.658,
+        "rappel": 0.669,
+        "f1": 0.663,
+        "mcc": 0.608,
+        "exactitude_modele_nul": 0.861
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 2,
+        "exactitude": 0.904,
+        "precision": 0.631,
+        "rappel": 0.667,
+        "f1": 0.648,
+        "mcc": 0.593,
+        "exactitude_modele_nul": 0.867
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 3,
+        "exactitude": 0.901,
+        "precision": 0.571,
+        "rappel": 0.752,
+        "f1": 0.649,
+        "mcc": 0.6,
+        "exactitude_modele_nul": 0.879
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 4,
+        "exactitude": 0.912,
+        "precision": 0.598,
+        "rappel": 0.807,
+        "f1": 0.687,
+        "mcc": 0.647,
+        "exactitude_modele_nul": 0.88
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "intervalle_jours": 30,
+        "partition": 5,
+        "exactitude": 0.9,
+        "precision": 0.488,
+        "rappel": 0.714,
+        "f1": 0.58,
+        "mcc": 0.537,
+        "exactitude_modele_nul": 0.903
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 1,
+        "exactitude": 0.928,
+        "precision": 0.585,
+        "rappel": 0.629,
+        "f1": 0.606,
+        "mcc": 0.567,
+        "exactitude_modele_nul": 0.912
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 2,
+        "exactitude": 0.932,
+        "precision": 0.6,
+        "rappel": 0.613,
+        "f1": 0.607,
+        "mcc": 0.57,
+        "exactitude_modele_nul": 0.915
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 3,
+        "exactitude": 0.922,
+        "precision": 0.488,
+        "rappel": 0.609,
+        "f1": 0.541,
+        "mcc": 0.503,
+        "exactitude_modele_nul": 0.924
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 4,
+        "exactitude": 0.933,
+        "precision": 0.563,
+        "rappel": 0.706,
+        "f1": 0.627,
+        "mcc": 0.595,
+        "exactitude_modele_nul": 0.92
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 0,
+        "partition": 5,
+        "exactitude": 0.929,
+        "precision": 0.405,
+        "rappel": 0.652,
+        "f1": 0.5,
+        "mcc": 0.479,
+        "exactitude_modele_nul": 0.946
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 1,
+        "exactitude": 0.928,
+        "precision": 0.586,
+        "rappel": 0.624,
+        "f1": 0.604,
+        "mcc": 0.565,
+        "exactitude_modele_nul": 0.912
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 2,
+        "exactitude": 0.932,
+        "precision": 0.602,
+        "rappel": 0.586,
+        "f1": 0.594,
+        "mcc": 0.557,
+        "exactitude_modele_nul": 0.915
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 3,
+        "exactitude": 0.921,
+        "precision": 0.483,
+        "rappel": 0.602,
+        "f1": 0.536,
+        "mcc": 0.497,
+        "exactitude_modele_nul": 0.924
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 4,
+        "exactitude": 0.935,
+        "precision": 0.573,
+        "rappel": 0.712,
+        "f1": 0.635,
+        "mcc": 0.604,
+        "exactitude_modele_nul": 0.92
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "intervalle_jours": 30,
+        "partition": 5,
+        "exactitude": 0.93,
+        "precision": 0.409,
+        "rappel": 0.661,
+        "f1": 0.505,
+        "mcc": 0.485,
+        "exactitude_modele_nul": 0.946
+      }
+    ],
+    "ecart_f1_maximal_intervalle_ou_embargo": 0.006
+  },
+  "cible": {
+    "methode": "règle du notebook 02 recalculée ; variantes réentraînées avec les réglages du modèle enregistré ; délai : écart entre la fin d'un épisode favorable et le jour favorable suivant, de l'ouverture de la saison admissible à 30 jours après sa clôture, 1980-2025",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "part_jours_favorables_1980_2025_pct": 15.9,
+        "regle_deux_conditions_f1_test": 0.941,
+        "regle_deux_conditions_precision_test": 0.888,
+        "regle_deux_conditions_rappel_test": 1.0,
+        "part_ecartee_par_la_poche_seche_test_pct": 11.2,
+        "part_ecartee_par_la_poche_seche_1980_2025_pct": 8.3,
+        "seuil_humidite_limite": 0.21,
+        "jours_favorables_perdus_1980_2025_pct": 0.4,
+        "f1_test_reference": 0.611,
+        "f1_test_seuil_limite": 0.616,
+        "part_riz_cumul_5_jours_1980_2025_pct": null
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "part_jours_favorables_1980_2025_pct": 9.4,
+        "regle_deux_conditions_f1_test": 0.893,
+        "regle_deux_conditions_precision_test": 0.806,
+        "regle_deux_conditions_rappel_test": 1.0,
+        "part_ecartee_par_la_poche_seche_test_pct": 19.4,
+        "part_ecartee_par_la_poche_seche_1980_2025_pct": 15.8,
+        "seuil_humidite_limite": 0.25,
+        "jours_favorables_perdus_1980_2025_pct": 2.1,
+        "f1_test_reference": 0.535,
+        "f1_test_seuil_limite": 0.538,
+        "part_riz_cumul_5_jours_1980_2025_pct": 22.4
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "part_jours_favorables_1980_2025_pct": 11.9,
+        "regle_deux_conditions_f1_test": 0.94,
+        "regle_deux_conditions_precision_test": 0.886,
+        "regle_deux_conditions_rappel_test": 1.0,
+        "part_ecartee_par_la_poche_seche_test_pct": 11.4,
+        "part_ecartee_par_la_poche_seche_1980_2025_pct": 9.1,
+        "seuil_humidite_limite": 0.21,
+        "jours_favorables_perdus_1980_2025_pct": 2.8,
+        "f1_test_reference": 0.658,
+        "f1_test_seuil_limite": 0.648,
+        "part_riz_cumul_5_jours_1980_2025_pct": null
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "part_jours_favorables_1980_2025_pct": 7.5,
+        "regle_deux_conditions_f1_test": 0.911,
+        "regle_deux_conditions_precision_test": 0.837,
+        "regle_deux_conditions_rappel_test": 1.0,
+        "part_ecartee_par_la_poche_seche_test_pct": 16.3,
+        "part_ecartee_par_la_poche_seche_1980_2025_pct": 12.5,
+        "seuil_humidite_limite": 0.25,
+        "jours_favorables_perdus_1980_2025_pct": 11.9,
+        "f1_test_reference": 0.538,
+        "f1_test_seuil_limite": 0.534,
+        "part_riz_cumul_5_jours_1980_2025_pct": 15.3
+      }
+    ],
+    "delai_jour_favorable_suivant": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "nb_intervalles": 312,
+        "delai_median_jours": 7.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "nb_intervalles": 83,
+        "delai_median_jours": 12.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "nb_intervalles": 226,
+        "delai_median_jours": 6.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "nb_intervalles": 108,
+        "delai_median_jours": 6.0
+      }
+    ],
+    "djc_mais_base_8": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "predictions_differentes_test": 0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "predictions_differentes_test": 0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "predictions_differentes_test": 0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "predictions_differentes_test": 0
+      }
+    ],
+    "plages_de_valeurs": {
+      "Bouaké": {
+        "pluie_max_mm": 161.5,
+        "humidite_min": 0.056,
+        "humidite_max": 0.362,
+        "humidite_moyenne": 0.214,
+        "humidite_q999_1980_2016": 0.348,
+        "humidite_q999_1980_2025": 0.348,
+        "temperature_min": 20.9,
+        "temperature_max": 32.1,
+        "tmin_min": 14.7,
+        "tmax_max": 39.5,
+        "etp_max": 7.7,
+        "temperature_sol_min": 21.9,
+        "temperature_sol_max": 32.7,
+        "temperature_moyenne_min_journaliere": 20.9,
+        "ecart_moyen_tmax_tmin_moins_moyenne_c": 0.72,
+        "dates_manquantes": 0,
+        "valeurs_manquantes": 0
+      },
+      "Korhogo": {
+        "pluie_max_mm": 110.1,
+        "humidite_min": 0.025,
+        "humidite_max": 0.357,
+        "humidite_moyenne": 0.134,
+        "humidite_q999_1980_2016": 0.347,
+        "humidite_q999_1980_2025": 0.347,
+        "temperature_min": 19.6,
+        "temperature_max": 33.9,
+        "tmin_min": 11.7,
+        "tmax_max": 41.0,
+        "etp_max": 8.3,
+        "temperature_sol_min": 21.0,
+        "temperature_sol_max": 37.6,
+        "temperature_moyenne_min_journaliere": 19.6,
+        "ecart_moyen_tmax_tmin_moins_moyenne_c": 0.3,
+        "dates_manquantes": 0,
+        "valeurs_manquantes": 0
+      }
+    }
+  },
+  "climat": {
+    "methode": "série data/raw/data_era5_complet.csv ; tendances par moindres carrés et test de Mann-Kendall ; mois comparés entre 1980-2009 et 2010-2025 par le test de Mann-Whitney bilatéral, p ajustées par la méthode de Holm sur les 12 mois de chaque site",
+    "par_site": {
+      "Bouaké": {
+        "pluie_annuelle": {
+          "moyenne_mm": 1282.0,
+          "ecart_type_pct_moyenne": 13.7,
+          "ecart_type_moyenne_5_ans_pct": 6.1,
+          "pente_mm_par_an": -5.3,
+          "p_regression": 0.0053,
+          "p_mann_kendall": 0.0025,
+          "significative_apres_bonferroni_2_tests": true,
+          "autocorrelation_residus_rang_1": 0.064,
+          "variation_sur_45_ans_mm": -238.0,
+          "variation_sur_45_ans_pct_moyenne": -18.6,
+          "minimum_mm": 915.0,
+          "annee_minimum": 2025,
+          "maximum_mm": 1638.0,
+          "annee_maximum": 1987
+        },
+        "temperature": {
+          "pente_c_par_decennie": 0.277,
+          "hausse_1980_2025_c": 1.25,
+          "p": 7.621999609941419e-14
+        },
+        "humidite_annuelle": {
+          "pente_m3_par_an": -0.0007,
+          "p": 2.0339172533935171e-07,
+          "moyenne_1980_2025": 0.214
+        },
+        "etp_annuelle": {
+          "pente_mm_par_an_1980_2025": 2.7,
+          "p_1980_2025": 2.0411460192286307e-08,
+          "hausse_sur_la_droite_1980_2025_pct": 8.7,
+          "pente_mm_par_an_1980_2016": 2.29,
+          "p_1980_2016": 9.93795294146063e-05,
+          "hausse_sur_la_droite_1980_2016_pct": 5.9
+        },
+        "jours_de_stress_avril_septembre": {
+          "pente_jours_par_an": 0.209,
+          "p": 0.005681233081276887
+        },
+        "jours_sous_0_15_jours_60_a_330": {
+          "2014": 7,
+          "2019": 6,
+          "2025": 14
+        },
+        "cumul_annuel_mm": {
+          "2014": 1321.0,
+          "2019": 1433.0,
+          "2025": 915.0
+        },
+        "mois": {
+          "variation_avril_mai_pct": -19.2,
+          "nb_mois_significatifs_apres_holm": 2,
+          "mois_au_dessus_de_100_mm_1980_2025": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "mois_sous_40_mm_1980_2025": [
+            1,
+            12
+          ],
+          "mois_le_plus_arrose_1980_2025": 9,
+          "cumul_du_mois_le_plus_arrose_mm": 220.0,
+          "cumul_mars_a_juillet_min_max_mm": [
+            102.0,
+            140.0
+          ]
+        },
+        "correlations": {
+          "pluie_humidite_pearson": 0.446,
+          "pluie_humidite_spearman": 0.715,
+          "pluie_cumulee_humidite_pearson": {
+            "3_jours": 0.64,
+            "7_jours": 0.74,
+            "30_jours": 0.81
+          },
+          "autocorrelation_humidite_rang_1": 0.97,
+          "temperature_sol_humidite": -0.68,
+          "temperature_sol_cumul_3_jours": -0.45,
+          "pluie_du_jour_cumul_3_jours": 0.67,
+          "pluie_du_jour_cible_mais": 0.49
+        }
+      },
+      "Korhogo": {
+        "pluie_annuelle": {
+          "moyenne_mm": 1060.0,
+          "ecart_type_pct_moyenne": 11.6,
+          "ecart_type_moyenne_5_ans_pct": 5.2,
+          "pente_mm_par_an": -3.71,
+          "p_regression": 0.005,
+          "p_mann_kendall": 0.007,
+          "significative_apres_bonferroni_2_tests": true,
+          "autocorrelation_residus_rang_1": 0.21,
+          "variation_sur_45_ans_mm": -167.0,
+          "variation_sur_45_ans_pct_moyenne": -15.8,
+          "minimum_mm": 862.0,
+          "annee_minimum": 2023,
+          "maximum_mm": 1356.0,
+          "annee_maximum": 1995
+        },
+        "temperature": {
+          "pente_c_par_decennie": 0.248,
+          "hausse_1980_2025_c": 1.11,
+          "p": 4.3666084917846974e-10
+        },
+        "humidite_annuelle": {
+          "pente_m3_par_an": -0.00044,
+          "p": 3.8443791008943274e-05,
+          "moyenne_1980_2025": 0.134
+        },
+        "etp_annuelle": {
+          "pente_mm_par_an_1980_2025": 2.44,
+          "p_1980_2025": 3.3105390011633895e-08,
+          "hausse_sur_la_droite_1980_2025_pct": 6.5,
+          "pente_mm_par_an_1980_2016": 2.5,
+          "p_1980_2016": 4.3082099103025704e-05,
+          "hausse_sur_la_droite_1980_2016_pct": 5.3
+        },
+        "jours_de_stress_avril_septembre": {
+          "pente_jours_par_an": 0.781,
+          "p": 6.623009572822829e-07
+        },
+        "jours_sous_0_15_jours_60_a_330": {
+          "2014": 160,
+          "2019": 126,
+          "2025": 146
+        },
+        "cumul_annuel_mm": {
+          "2014": 900.0,
+          "2019": 1022.0,
+          "2025": 975.0
+        },
+        "mois": {
+          "variation_avril_mai_pct": -26.0,
+          "nb_mois_significatifs_apres_holm": 1,
+          "mois_au_dessus_de_100_mm_1980_2025": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "mois_sous_40_mm_1980_2025": [
+            1,
+            2,
+            3,
+            11,
+            12
+          ],
+          "mois_le_plus_arrose_1980_2025": 8,
+          "cumul_du_mois_le_plus_arrose_mm": 244.0,
+          "cumul_mars_a_juillet_min_max_mm": [
+            38.0,
+            189.0
+          ]
+        },
+        "correlations": {
+          "pluie_humidite_pearson": 0.543,
+          "pluie_humidite_spearman": 0.763,
+          "pluie_cumulee_humidite_pearson": {
+            "3_jours": 0.77,
+            "7_jours": 0.86,
+            "30_jours": 0.89
+          },
+          "autocorrelation_humidite_rang_1": 0.95,
+          "temperature_sol_humidite": -0.68,
+          "temperature_sol_cumul_3_jours": -0.49,
+          "pluie_du_jour_cumul_3_jours": 0.68,
+          "pluie_du_jour_cible_mais": 0.5
+        }
+      }
+    },
+    "mois": [
+      {
+        "ville": "Bouaké",
+        "mois": 1,
+        "moyenne_1980_2009_mm": 21.5,
+        "moyenne_2010_2025_mm": 6.2,
+        "variation_pct": -71.1,
+        "p_mann_whitney": 0.0159,
+        "p_holm": 0.159,
+        "moyenne_1980_2025_mm": 16.1,
+        "moyenne_1980_2016_mm": 18.9
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 2,
+        "moyenne_1980_2009_mm": 45.0,
+        "moyenne_2010_2025_mm": 39.9,
+        "variation_pct": -11.4,
+        "p_mann_whitney": 0.572,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 43.2,
+        "moyenne_1980_2016_mm": 47.3
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 3,
+        "moyenne_1980_2009_mm": 103.2,
+        "moyenne_2010_2025_mm": 98.5,
+        "variation_pct": -4.6,
+        "p_mann_whitney": 0.6696,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 101.5,
+        "moyenne_1980_2016_mm": 101.1
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 4,
+        "moyenne_1980_2009_mm": 131.5,
+        "moyenne_2010_2025_mm": 92.7,
+        "variation_pct": -29.5,
+        "p_mann_whitney": 0.0035,
+        "p_holm": 0.0388,
+        "moyenne_1980_2025_mm": 118.0,
+        "moyenne_1980_2016_mm": 126.2
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 5,
+        "moyenne_1980_2009_mm": 127.3,
+        "moyenne_2010_2025_mm": 116.5,
+        "variation_pct": -8.5,
+        "p_mann_whitney": 0.511,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 123.6,
+        "moyenne_1980_2016_mm": 126.9
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 6,
+        "moyenne_1980_2009_mm": 137.1,
+        "moyenne_2010_2025_mm": 121.5,
+        "variation_pct": -11.4,
+        "p_mann_whitney": 0.3935,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 131.7,
+        "moyenne_1980_2016_mm": 135.9
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 7,
+        "moyenne_1980_2009_mm": 157.3,
+        "moyenne_2010_2025_mm": 107.9,
+        "variation_pct": -31.4,
+        "p_mann_whitney": 0.0007,
+        "p_holm": 0.008,
+        "moyenne_1980_2025_mm": 140.1,
+        "moyenne_1980_2016_mm": 145.9
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 8,
+        "moyenne_1980_2009_mm": 184.5,
+        "moyenne_2010_2025_mm": 178.4,
+        "variation_pct": -3.3,
+        "p_mann_whitney": 0.8899,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 182.4,
+        "moyenne_1980_2016_mm": 183.6
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 9,
+        "moyenne_1980_2009_mm": 219.9,
+        "moyenne_2010_2025_mm": 219.7,
+        "variation_pct": -0.1,
+        "p_mann_whitney": 0.6865,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 219.9,
+        "moyenne_1980_2016_mm": 217.1
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 10,
+        "moyenne_1980_2009_mm": 127.1,
+        "moyenne_2010_2025_mm": 153.1,
+        "variation_pct": 20.5,
+        "p_mann_whitney": 0.1251,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 136.1,
+        "moyenne_1980_2016_mm": 131.7
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 11,
+        "moyenne_1980_2009_mm": 53.1,
+        "moyenne_2010_2025_mm": 47.9,
+        "variation_pct": -9.8,
+        "p_mann_whitney": 0.7555,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 51.3,
+        "moyenne_1980_2016_mm": 53.4
+      },
+      {
+        "ville": "Bouaké",
+        "mois": 12,
+        "moyenne_1980_2009_mm": 21.6,
+        "moyenne_2010_2025_mm": 10.4,
+        "variation_pct": -51.9,
+        "p_mann_whitney": 0.0284,
+        "p_holm": 0.2559,
+        "moyenne_1980_2025_mm": 17.7,
+        "moyenne_1980_2016_mm": 18.6
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 1,
+        "moyenne_1980_2009_mm": 6.7,
+        "moyenne_2010_2025_mm": 1.0,
+        "variation_pct": -84.7,
+        "p_mann_whitney": 0.1207,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 4.8,
+        "moyenne_1980_2016_mm": 5.8
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 2,
+        "moyenne_1980_2009_mm": 11.5,
+        "moyenne_2010_2025_mm": 9.3,
+        "variation_pct": -18.8,
+        "p_mann_whitney": 0.8535,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 10.7,
+        "moyenne_1980_2016_mm": 12.4
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 3,
+        "moyenne_1980_2009_mm": 39.2,
+        "moyenne_2010_2025_mm": 34.6,
+        "variation_pct": -11.8,
+        "p_mann_whitney": 0.511,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 37.6,
+        "moyenne_1980_2016_mm": 38.2
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 4,
+        "moyenne_1980_2009_mm": 80.6,
+        "moyenne_2010_2025_mm": 54.7,
+        "variation_pct": -32.1,
+        "p_mann_whitney": 0.0035,
+        "p_holm": 0.0423,
+        "moyenne_1980_2025_mm": 71.6,
+        "moyenne_1980_2016_mm": 76.7
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 5,
+        "moyenne_1980_2009_mm": 105.9,
+        "moyenne_2010_2025_mm": 83.4,
+        "variation_pct": -21.3,
+        "p_mann_whitney": 0.0739,
+        "p_holm": 0.7387,
+        "moyenne_1980_2025_mm": 98.1,
+        "moyenne_1980_2016_mm": 105.4
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 6,
+        "moyenne_1980_2009_mm": 115.6,
+        "moyenne_2010_2025_mm": 92.3,
+        "variation_pct": -20.1,
+        "p_mann_whitney": 0.0348,
+        "p_holm": 0.3832,
+        "moyenne_1980_2025_mm": 107.5,
+        "moyenne_1980_2016_mm": 109.3
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 7,
+        "moyenne_1980_2009_mm": 194.1,
+        "moyenne_2010_2025_mm": 179.2,
+        "variation_pct": -7.7,
+        "p_mann_whitney": 0.2835,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 188.9,
+        "moyenne_1980_2016_mm": 186.3
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 8,
+        "moyenne_1980_2009_mm": 247.4,
+        "moyenne_2010_2025_mm": 236.7,
+        "variation_pct": -4.3,
+        "p_mann_whitney": 0.6529,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 243.7,
+        "moyenne_1980_2016_mm": 243.6
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 9,
+        "moyenne_1980_2009_mm": 191.3,
+        "moyenne_2010_2025_mm": 189.3,
+        "variation_pct": -1.0,
+        "p_mann_whitney": 1.0,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 190.6,
+        "moyenne_1980_2016_mm": 187.9
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 10,
+        "moyenne_1980_2009_mm": 79.9,
+        "moyenne_2010_2025_mm": 93.4,
+        "variation_pct": 16.9,
+        "p_mann_whitney": 0.327,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 84.6,
+        "moyenne_1980_2016_mm": 84.0
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 11,
+        "moyenne_1980_2009_mm": 18.4,
+        "moyenne_2010_2025_mm": 13.5,
+        "variation_pct": -26.3,
+        "p_mann_whitney": 0.3999,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 16.7,
+        "moyenne_1980_2016_mm": 18.4
+      },
+      {
+        "ville": "Korhogo",
+        "mois": 12,
+        "moyenne_1980_2009_mm": 6.9,
+        "moyenne_2010_2025_mm": 2.8,
+        "variation_pct": -59.3,
+        "p_mann_whitney": 0.3855,
+        "p_holm": 1.0,
+        "moyenne_1980_2025_mm": 5.5,
+        "moyenne_1980_2016_mm": 5.9
+      }
+    ]
+  },
+  "debut_saison": {
+    "methode": "dates du notebook 02 ; Mann-Whitney bilatéral, Welch ; intervalle du décalage par bootstrap des deux périodes (10 000 tirages, graine 0) ; variantes recalculées sur la pluie journalière",
+    "par_site": {
+      "Bouaké": {
+        "reproduit_le_fichier_du_notebook_02": true,
+        "moyenne_1980_2009_jour": 68.3,
+        "date_1980_2009": "9 mars",
+        "moyenne_2010_2025_jour": 79.1,
+        "date_2010_2025": "20 mars",
+        "decalage_j": 10.8,
+        "ecart_type_1980_2009_j": 17.2,
+        "ecart_type_2010_2025_j": 26.5,
+        "p_mann_whitney": 0.362,
+        "p_welch": 0.154,
+        "ic95_bootstrap_decalage_j": [
+          -2.5,
+          25.1
+        ],
+        "annees_apres_le_1er_mars": 32,
+        "annees_des_le_1er_mars": 33,
+        "annees": 46,
+        "date_mediane_1980_2025": "9 mars",
+        "debut_le_plus_precoce": "1996-02-05",
+        "variantes": {
+          "recherche_des_le_1er_mars": {
+            "decalage_j": 7.3,
+            "p_mann_whitney": 0.686
+          },
+          "recherche_des_le_1er_mars_poche_10_jours": {
+            "decalage_j": 5.8,
+            "p_mann_whitney": 0.644
+          },
+          "recherche_des_le_1er_mars_seuil_25_mm": {
+            "decalage_j": 6.4,
+            "p_mann_whitney": 0.636
+          },
+          "recherche_des_le_1er_mars_poche_5_jours": {
+            "decalage_j": 16.3,
+            "p_mann_whitney": 0.122
+          },
+          "seuil_15_mm": {
+            "decalage_j": 3.8,
+            "p_mann_whitney": 0.817
+          },
+          "seuil_25_mm": {
+            "decalage_j": 8.6,
+            "p_mann_whitney": 0.474
+          },
+          "seuil_30_mm": {
+            "decalage_j": 6.6,
+            "p_mann_whitney": 0.729
+          },
+          "poche_5_jours": {
+            "decalage_j": 18.7,
+            "p_mann_whitney": 0.07
+          },
+          "poche_10_jours": {
+            "decalage_j": 12.4,
+            "p_mann_whitney": 0.244
+          }
+        },
+        "plage_decalages_variantes_j": [
+          3.8,
+          18.7
+        ],
+        "p_min_variantes": 0.07
+      },
+      "Korhogo": {
+        "reproduit_le_fichier_du_notebook_02": true,
+        "moyenne_1980_2009_jour": 107.8,
+        "date_1980_2009": "18 avril",
+        "moyenne_2010_2025_jour": 119.2,
+        "date_2010_2025": "29 avril",
+        "decalage_j": 11.4,
+        "ecart_type_1980_2009_j": 23.1,
+        "ecart_type_2010_2025_j": 27.7,
+        "p_mann_whitney": 0.294,
+        "p_welch": 0.172,
+        "ic95_bootstrap_decalage_j": [
+          -3.8,
+          26.8
+        ],
+        "annees_apres_le_1er_mars": 46,
+        "annees_des_le_1er_mars": 46,
+        "annees": 46,
+        "date_mediane_1980_2025": "17 avril",
+        "debut_le_plus_precoce": "1981-03-06",
+        "variantes": {
+          "recherche_des_le_1er_mars": {
+            "decalage_j": 11.4,
+            "p_mann_whitney": 0.294
+          },
+          "recherche_des_le_1er_mars_poche_10_jours": {
+            "decalage_j": 13.4,
+            "p_mann_whitney": 0.23
+          },
+          "recherche_des_le_1er_mars_seuil_25_mm": {
+            "decalage_j": 6.9,
+            "p_mann_whitney": 0.541
+          },
+          "recherche_des_le_1er_mars_poche_5_jours": {
+            "decalage_j": 23.9,
+            "p_mann_whitney": 0.01
+          },
+          "seuil_15_mm": {
+            "decalage_j": 8.9,
+            "p_mann_whitney": 0.791
+          },
+          "seuil_25_mm": {
+            "decalage_j": 6.9,
+            "p_mann_whitney": 0.541
+          },
+          "seuil_30_mm": {
+            "decalage_j": 13.3,
+            "p_mann_whitney": 0.235
+          },
+          "poche_5_jours": {
+            "decalage_j": 23.9,
+            "p_mann_whitney": 0.01
+          },
+          "poche_10_jours": {
+            "decalage_j": 13.4,
+            "p_mann_whitney": 0.23
+          }
+        },
+        "plage_decalages_variantes_j": [
+          6.9,
+          23.9
+        ],
+        "p_min_variantes": 0.01
+      }
+    }
+  },
+  "fin_saison": {
+    "methode": "bilan d'une réserve de 70 mm pleine au 30 septembre, alimentée par la pluie et vidée par l'ETP ; fin au premier jour dès le 1er octobre où elle vaut 0,05 mm au plus ; maturité comptée si elle survient au plus tard à cette date",
+    "par_site": {
+      "Bouaké": {
+        "annees": 46,
+        "annees_sans_epuisement": 0,
+        "date_mediane": "26 novembre",
+        "date_depassee_37_annees_sur_46": "11 novembre",
+        "date_la_plus_precoce": "2 novembre",
+        "controles": {
+          "mais_105_j_seme_31_mai_annees_matures": 46,
+          "riz_110_j_seme_5_juillet_annees_matures": 46,
+          "riz_100_j_seme_5_juillet_annees_matures": 46,
+          "derniere_date_mais_105_j": "29 juillet",
+          "derniere_date_riz_110_j": "24 juillet"
+        }
+      },
+      "Korhogo": {
+        "annees": 46,
+        "annees_sans_epuisement": 0,
+        "date_mediane": "31 octobre",
+        "date_depassee_37_annees_sur_46": "25 octobre",
+        "date_la_plus_precoce": "16 octobre",
+        "controles": {
+          "derniere_date_mais_105_j": "12 juillet",
+          "derniere_date_mais_95_j": "22 juillet",
+          "derniere_date_mais_90_j": "27 juillet",
+          "mais_90_j_seme_31_juillet_annees_matures": 29,
+          "derniere_date_riz_110_j": "7 juillet",
+          "riz_100_j_seme_4_juillet_annees_matures": 46,
+          "derniere_date_riz_120_j": "27 juin"
+        }
+      }
+    },
+    "parts_mensuelles_favorables_pct": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "periode": "1980-2025",
+        "janvier": 0.0,
+        "février": 3.0,
+        "mars": 14.0,
+        "avril": 18.0,
+        "mai": 18.0,
+        "juin": 18.0,
+        "juillet": 19.0,
+        "août": 32.0,
+        "septembre": 49.0,
+        "octobre": 18.0,
+        "novembre": 1.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "periode": "2015-2025",
+        "janvier": 0.0,
+        "février": 1.0,
+        "mars": 10.0,
+        "avril": 9.0,
+        "mai": 14.0,
+        "juin": 17.0,
+        "juillet": 14.0,
+        "août": 28.0,
+        "septembre": 47.0,
+        "octobre": 18.0,
+        "novembre": 1.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "periode": "1980-2025",
+        "janvier": 0.0,
+        "février": 1.0,
+        "mars": 6.0,
+        "avril": 9.0,
+        "mai": 9.0,
+        "juin": 11.0,
+        "juillet": 12.0,
+        "août": 22.0,
+        "septembre": 34.0,
+        "octobre": 9.0,
+        "novembre": 0.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "periode": "2015-2025",
+        "janvier": 0.0,
+        "février": 1.0,
+        "mars": 3.0,
+        "avril": 2.0,
+        "mai": 7.0,
+        "juin": 11.0,
+        "juillet": 9.0,
+        "août": 20.0,
+        "septembre": 31.0,
+        "octobre": 11.0,
+        "novembre": 0.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "periode": "1980-2025",
+        "janvier": 0.0,
+        "février": 0.0,
+        "mars": 1.0,
+        "avril": 3.0,
+        "mai": 8.0,
+        "juin": 9.0,
+        "juillet": 31.0,
+        "août": 50.0,
+        "septembre": 37.0,
+        "octobre": 3.0,
+        "novembre": 0.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "periode": "2015-2025",
+        "janvier": 0.0,
+        "février": 0.0,
+        "mars": 0.0,
+        "avril": 2.0,
+        "mai": 3.0,
+        "juin": 6.0,
+        "juillet": 27.0,
+        "août": 53.0,
+        "septembre": 35.0,
+        "octobre": 3.0,
+        "novembre": 0.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "periode": "1980-2025",
+        "janvier": 0.0,
+        "février": 0.0,
+        "mars": 0.0,
+        "avril": 1.0,
+        "mai": 3.0,
+        "juin": 5.0,
+        "juillet": 20.0,
+        "août": 36.0,
+        "septembre": 22.0,
+        "octobre": 1.0,
+        "novembre": 0.0,
+        "décembre": 0.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "periode": "2015-2025",
+        "janvier": 0.0,
+        "février": 0.0,
+        "mars": 0.0,
+        "avril": 0.0,
+        "mai": 1.0,
+        "juin": 4.0,
+        "juillet": 20.0,
+        "août": 35.0,
+        "septembre": 22.0,
+        "octobre": 2.0,
+        "novembre": 0.0,
+        "décembre": 0.0
+      }
+    ]
+  },
+  "calendrier": {
+    "methode": "stratégies du notebook 08 (seuil F0,5 lu dans seuil_decision_1980_2014.csv) ; test binomial exact bilatéral sur les cas où une seule des deux stratégies réussit (ou provoque un faux départ)",
+    "seuils_F05": {
+      "Bouaké mais": 0.67,
+      "Bouaké riz": 0.68,
+      "Korhogo mais": 0.75,
+      "Korhogo riz": 0.8
+    },
+    "totaux_44_cas": {
+      "fixe": {
+        "reussites": 2,
+        "faux_departs": 8,
+        "sans_declenchement": 0
+      },
+      "modele_0.5": {
+        "reussites": 17,
+        "faux_departs": 3,
+        "sans_declenchement": 11
+      },
+      "modele_F0.5": {
+        "reussites": 19,
+        "faux_departs": 3,
+        "sans_declenchement": 16
+      },
+      "paysanne": {
+        "reussites": 7,
+        "faux_departs": 3,
+        "sans_declenchement": 1
+      }
+    },
+    "par_serie_2015_2025": [
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "modele_0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 11,
+        "semis_declenches": 11,
+        "reussites": 3,
+        "faux_departs": 3,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "19/03",
+        "p25": "09/03",
+        "p75": "24/03",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "modele_F0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 11,
+        "semis_declenches": 11,
+        "reussites": 6,
+        "faux_departs": 2,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "23/03",
+        "p25": "22/03",
+        "p75": "17/04",
+        "ecart_median_vs_regle_j": 3.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "paysanne",
+        "annees": 11,
+        "annees_avec_jour_favorable": 11,
+        "semis_declenches": 11,
+        "reussites": 3,
+        "faux_departs": 1,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "08/03",
+        "p25": "02/03",
+        "p75": "11/03",
+        "ecart_median_vs_regle_j": -2.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "fixe",
+        "annees": 11,
+        "annees_avec_jour_favorable": 11,
+        "semis_declenches": 11,
+        "reussites": 2,
+        "faux_departs": 3,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "01/03",
+        "p25": "01/03",
+        "p75": "01/03",
+        "ecart_median_vs_regle_j": -18.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "modele_0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 10,
+        "reussites": 6,
+        "faux_departs": 0,
+        "sans_declenchement": 1,
+        "sans_declenchement_annee_sans_jour_favorable": 1,
+        "recommandation_annee_sans_jour_favorable": 1,
+        "date_mediane": "10/06",
+        "p25": "07/06",
+        "p75": "13/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "modele_F0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 9,
+        "reussites": 7,
+        "faux_departs": 1,
+        "sans_declenchement": 2,
+        "sans_declenchement_annee_sans_jour_favorable": 1,
+        "recommandation_annee_sans_jour_favorable": 1,
+        "date_mediane": "11/06",
+        "p25": "10/06",
+        "p75": "22/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "paysanne",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 11,
+        "reussites": 2,
+        "faux_departs": 0,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 2,
+        "date_mediane": "07/06",
+        "p25": "05/06",
+        "p75": "11/06",
+        "ecart_median_vs_regle_j": -3.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "fixe",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 11,
+        "reussites": 0,
+        "faux_departs": 0,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 2,
+        "date_mediane": "01/06",
+        "p25": "01/06",
+        "p75": "01/06",
+        "ecart_median_vs_regle_j": -10.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "modele_0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 8,
+        "reussites": 5,
+        "faux_departs": 0,
+        "sans_declenchement": 3,
+        "sans_declenchement_annee_sans_jour_favorable": 1,
+        "recommandation_annee_sans_jour_favorable": 1,
+        "date_mediane": "10/06",
+        "p25": "26/05",
+        "p75": "25/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "modele_F0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 6,
+        "reussites": 4,
+        "faux_departs": 0,
+        "sans_declenchement": 5,
+        "sans_declenchement_annee_sans_jour_favorable": 1,
+        "recommandation_annee_sans_jour_favorable": 1,
+        "date_mediane": "22/06",
+        "p25": "01/06",
+        "p75": "01/07",
+        "ecart_median_vs_regle_j": 11.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "paysanne",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 11,
+        "reussites": 1,
+        "faux_departs": 0,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 2,
+        "date_mediane": "14/06",
+        "p25": "05/06",
+        "p75": "16/06",
+        "ecart_median_vs_regle_j": -3.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "fixe",
+        "annees": 11,
+        "annees_avec_jour_favorable": 9,
+        "semis_declenches": 11,
+        "reussites": 0,
+        "faux_departs": 1,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 2,
+        "date_mediane": "01/06",
+        "p25": "01/06",
+        "p75": "01/06",
+        "ecart_median_vs_regle_j": -13.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "modele_0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 4,
+        "semis_declenches": 4,
+        "reussites": 3,
+        "faux_departs": 0,
+        "sans_declenchement": 7,
+        "sans_declenchement_annee_sans_jour_favorable": 6,
+        "recommandation_annee_sans_jour_favorable": 1,
+        "date_mediane": "22/06",
+        "p25": "21/06",
+        "p75": "25/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "modele_F0.5",
+        "annees": 11,
+        "annees_avec_jour_favorable": 4,
+        "semis_declenches": 2,
+        "reussites": 2,
+        "faux_departs": 0,
+        "sans_declenchement": 9,
+        "sans_declenchement_annee_sans_jour_favorable": 7,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "19/06",
+        "p25": "17/06",
+        "p75": "21/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "paysanne",
+        "annees": 11,
+        "annees_avec_jour_favorable": 4,
+        "semis_declenches": 10,
+        "reussites": 1,
+        "faux_departs": 2,
+        "sans_declenchement": 1,
+        "sans_declenchement_annee_sans_jour_favorable": 1,
+        "recommandation_annee_sans_jour_favorable": 6,
+        "date_mediane": "13/06",
+        "p25": "05/06",
+        "p75": "15/06",
+        "ecart_median_vs_regle_j": -8.0
+      },
+      {
+        "periode": "2015-2025",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "fixe",
+        "annees": 11,
+        "annees_avec_jour_favorable": 4,
+        "semis_declenches": 11,
+        "reussites": 0,
+        "faux_departs": 4,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 7,
+        "date_mediane": "01/06",
+        "p25": "01/06",
+        "p75": "01/06",
+        "ecart_median_vs_regle_j": -17.5
+      }
+    ],
+    "controle_1980_2014": [
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "modele_0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 35,
+        "semis_declenches": 35,
+        "reussites": 22,
+        "faux_departs": 3,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "13/03",
+        "p25": "03/03",
+        "p75": "23/03",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "modele_F0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 35,
+        "semis_declenches": 35,
+        "reussites": 30,
+        "faux_departs": 2,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "15/03",
+        "p25": "05/03",
+        "p75": "02/04",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "paysanne",
+        "annees": 35,
+        "annees_avec_jour_favorable": 35,
+        "semis_declenches": 35,
+        "reussites": 6,
+        "faux_departs": 5,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "06/03",
+        "p25": "02/03",
+        "p75": "13/03",
+        "ecart_median_vs_regle_j": -2.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "mais",
+        "strategie": "fixe",
+        "annees": 35,
+        "annees_avec_jour_favorable": 35,
+        "semis_declenches": 35,
+        "reussites": 2,
+        "faux_departs": 10,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "01/03",
+        "p25": "01/03",
+        "p75": "01/03",
+        "ecart_median_vs_regle_j": -15.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "modele_0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 31,
+        "semis_declenches": 33,
+        "reussites": 21,
+        "faux_departs": 1,
+        "sans_declenchement": 2,
+        "sans_declenchement_annee_sans_jour_favorable": 2,
+        "recommandation_annee_sans_jour_favorable": 2,
+        "date_mediane": "09/06",
+        "p25": "03/06",
+        "p75": "16/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "modele_F0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 31,
+        "semis_declenches": 31,
+        "reussites": 27,
+        "faux_departs": 0,
+        "sans_declenchement": 4,
+        "sans_declenchement_annee_sans_jour_favorable": 4,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "09/06",
+        "p25": "05/06",
+        "p75": "17/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "paysanne",
+        "annees": 35,
+        "annees_avec_jour_favorable": 31,
+        "semis_declenches": 35,
+        "reussites": 8,
+        "faux_departs": 2,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 4,
+        "date_mediane": "02/06",
+        "p25": "01/06",
+        "p75": "07/06",
+        "ecart_median_vs_regle_j": -3.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Bouaké",
+        "culture": "riz",
+        "strategie": "fixe",
+        "annees": 35,
+        "annees_avec_jour_favorable": 31,
+        "semis_declenches": 35,
+        "reussites": 4,
+        "faux_departs": 2,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 4,
+        "date_mediane": "01/06",
+        "p25": "01/06",
+        "p75": "01/06",
+        "ecart_median_vs_regle_j": -7.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "modele_0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 32,
+        "semis_declenches": 33,
+        "reussites": 27,
+        "faux_departs": 0,
+        "sans_declenchement": 2,
+        "sans_declenchement_annee_sans_jour_favorable": 2,
+        "recommandation_annee_sans_jour_favorable": 1,
+        "date_mediane": "01/06",
+        "p25": "24/05",
+        "p75": "12/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "modele_F0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 32,
+        "semis_declenches": 29,
+        "reussites": 28,
+        "faux_departs": 0,
+        "sans_declenchement": 6,
+        "sans_declenchement_annee_sans_jour_favorable": 3,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "18/06",
+        "p25": "30/05",
+        "p75": "28/06",
+        "ecart_median_vs_regle_j": 2.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "paysanne",
+        "annees": 35,
+        "annees_avec_jour_favorable": 32,
+        "semis_declenches": 35,
+        "reussites": 5,
+        "faux_departs": 1,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 3,
+        "date_mediane": "04/06",
+        "p25": "02/06",
+        "p75": "06/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "mais",
+        "strategie": "fixe",
+        "annees": 35,
+        "annees_avec_jour_favorable": 32,
+        "semis_declenches": 35,
+        "reussites": 5,
+        "faux_departs": 1,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 3,
+        "date_mediane": "01/06",
+        "p25": "01/06",
+        "p75": "01/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "modele_0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 21,
+        "semis_declenches": 24,
+        "reussites": 17,
+        "faux_departs": 0,
+        "sans_declenchement": 11,
+        "sans_declenchement_annee_sans_jour_favorable": 11,
+        "recommandation_annee_sans_jour_favorable": 3,
+        "date_mediane": "11/06",
+        "p25": "05/06",
+        "p75": "26/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "modele_F0.5",
+        "annees": 35,
+        "annees_avec_jour_favorable": 21,
+        "semis_declenches": 15,
+        "reussites": 13,
+        "faux_departs": 0,
+        "sans_declenchement": 20,
+        "sans_declenchement_annee_sans_jour_favorable": 14,
+        "recommandation_annee_sans_jour_favorable": 0,
+        "date_mediane": "26/06",
+        "p25": "17/06",
+        "p75": "29/06",
+        "ecart_median_vs_regle_j": 0.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "paysanne",
+        "annees": 35,
+        "annees_avec_jour_favorable": 21,
+        "semis_declenches": 35,
+        "reussites": 3,
+        "faux_departs": 2,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 14,
+        "date_mediane": "04/06",
+        "p25": "02/06",
+        "p75": "06/06",
+        "ecart_median_vs_regle_j": -3.0
+      },
+      {
+        "periode": "1980-2014",
+        "ville": "Korhogo",
+        "culture": "riz",
+        "strategie": "fixe",
+        "annees": 35,
+        "annees_avec_jour_favorable": 21,
+        "semis_declenches": 35,
+        "reussites": 3,
+        "faux_departs": 2,
+        "sans_declenchement": 0,
+        "sans_declenchement_annee_sans_jour_favorable": 0,
+        "recommandation_annee_sans_jour_favorable": 14,
+        "date_mediane": "01/06",
+        "p25": "01/06",
+        "p75": "01/06",
+        "ecart_median_vs_regle_j": -6.0
+      }
+    ],
+    "tests_binomiaux": [
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "44 cas",
+        "seulement_strategie_1": 12,
+        "seulement_strategie_2": 2,
+        "p": 0.013
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 2,
+        "seulement_strategie_2": 2,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 4,
+        "seulement_strategie_2": 0,
+        "p": 0.125
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 4,
+        "seulement_strategie_2": 0,
+        "p": 0.125
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 2,
+        "seulement_strategie_2": 0,
+        "p": 0.5
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "44 cas",
+        "seulement_strategie_1": 2,
+        "seulement_strategie_2": 2,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 2,
+        "seulement_strategie_2": 0,
+        "p": 0.5
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 2,
+        "p": 0.5
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "44 cas",
+        "seulement_strategie_1": 13,
+        "seulement_strategie_2": 1,
+        "p": 0.002
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 4,
+        "seulement_strategie_2": 1,
+        "p": 0.375
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 5,
+        "seulement_strategie_2": 0,
+        "p": 0.062
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 3,
+        "seulement_strategie_2": 0,
+        "p": 0.25
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "reussite",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "44 cas",
+        "seulement_strategie_1": 2,
+        "seulement_strategie_2": 2,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre paysanne",
+        "issue": "faux_depart",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 2,
+        "p": 0.5
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "44 cas",
+        "seulement_strategie_1": 17,
+        "seulement_strategie_2": 2,
+        "p": 0.001
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 3,
+        "seulement_strategie_2": 2,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 6,
+        "seulement_strategie_2": 0,
+        "p": 0.031
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 5,
+        "seulement_strategie_2": 0,
+        "p": 0.062
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 3,
+        "seulement_strategie_2": 0,
+        "p": 0.25
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "44 cas",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 6,
+        "p": 0.125
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 1,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 1,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 4,
+        "p": 0.125
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "44 cas",
+        "seulement_strategie_1": 18,
+        "seulement_strategie_2": 1,
+        "p": 0.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 5,
+        "seulement_strategie_2": 1,
+        "p": 0.219
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 7,
+        "seulement_strategie_2": 0,
+        "p": 0.016
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 4,
+        "seulement_strategie_2": 0,
+        "p": 0.125
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "reussite",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 2,
+        "seulement_strategie_2": 0,
+        "p": 0.5
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "44 cas",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 6,
+        "p": 0.125
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Bouaké mais",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 1,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Bouaké riz",
+        "seulement_strategie_1": 1,
+        "seulement_strategie_2": 0,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Korhogo mais",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 1,
+        "p": 1.0
+      },
+      {
+        "comparaison": "modele_F0.5 contre fixe",
+        "issue": "faux_depart",
+        "portee": "Korhogo riz",
+        "seulement_strategie_1": 0,
+        "seulement_strategie_2": 4,
+        "p": 0.125
+      }
+    ],
+    "p_minimal_serie_par_serie_contre_pratique_paysanne": {
+      "modele_0.5 contre paysanne": 0.125,
+      "modele_F0.5 contre paysanne": 0.062
+    },
+    "annees_de_faux_depart_2015_2025": {
+      "Bouaké mais modele_0.5": [
+        2015,
+        2021,
+        2025
+      ],
+      "Bouaké mais modele_F0.5": [
+        2015,
+        2021
+      ],
+      "Bouaké mais paysanne": [
+        2021
+      ],
+      "Bouaké mais fixe": [
+        2015,
+        2017,
+        2021
+      ],
+      "Bouaké riz modele_F0.5": [
+        2017
+      ],
+      "Korhogo mais fixe": [
+        2024
+      ],
+      "Korhogo riz paysanne": [
+        2015,
+        2019
+      ],
+      "Korhogo riz fixe": [
+        2015,
+        2019,
+        2020,
+        2024
+      ]
+    },
+    "annees_sans_jour_favorable_dans_la_saison_2015_2025": {
+      "Bouaké mais": [],
+      "Bouaké riz": [
+        2015,
+        2019
+      ],
+      "Korhogo mais": [
+        2016,
+        2023
+      ],
+      "Korhogo riz": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ]
+    },
+    "reussites_1980_2014_par_strategie": {
+      "modele_0.5": {
+        "Bouaké mais": 22,
+        "Bouaké riz": 21,
+        "Korhogo mais": 27,
+        "Korhogo riz": 17
+      },
+      "modele_F0.5": {
+        "Bouaké mais": 30,
+        "Bouaké riz": 27,
+        "Korhogo mais": 28,
+        "Korhogo riz": 13
+      },
+      "paysanne": {
+        "Bouaké mais": 6,
+        "Bouaké riz": 8,
+        "Korhogo mais": 5,
+        "Korhogo riz": 3
+      },
+      "fixe": {
+        "Bouaké mais": 2,
+        "Bouaké riz": 4,
+        "Korhogo mais": 5,
+        "Korhogo riz": 3
+      }
+    },
+    "accord_avec_le_fichier_du_notebook_08": {
+      "lignes_comparees": 176,
+      "lignes_attendues": 176,
+      "identiques": true
+    }
+  },
+  "bulletin": {
+    "ecart_tmax_tmin_sur_2_moins_moyenne_journaliere_1980_2014_c": {
+      "Bouaké": 0.75,
+      "Korhogo": 0.31,
+      "moyenne_des_deux_sites": 0.53
+    },
+    "fichier": "bulletin_20260929.csv",
+    "periode": [
+      "2026-09-29",
+      "2026-10-14"
+    ],
+    "jours_favorables": {
+      "Bouaké mais": {
+        "jours": 16,
+        "favorables_seuil_0_5": 7,
+        "favorables_seuil_F05": 4
+      },
+      "Bouaké riz": {
+        "jours": 16,
+        "favorables_seuil_0_5": 4,
+        "favorables_seuil_F05": 2
+      },
+      "Korhogo mais": {
+        "jours": 16,
+        "favorables_seuil_0_5": 1,
+        "favorables_seuil_F05": 0
+      },
+      "Korhogo riz": {
+        "jours": 16,
+        "favorables_seuil_0_5": 0,
+        "favorables_seuil_F05": 0
+      }
+    },
+    "comparaison_aux_memes_jours_1980_2014": {
+      "Bouaké": {
+        "jours_historiques": 560,
+        "temperature": {
+          "bulletin": 25.0,
+          "apprentissage": 24.7,
+          "p_kolmogorov_smirnov": 0.175
+        },
+        "etp": {
+          "bulletin": 3.3,
+          "apprentissage": 3.6,
+          "p_kolmogorov_smirnov": 0.086
+        },
+        "pluie": {
+          "bulletin": 9.5,
+          "apprentissage": 5.2,
+          "p_kolmogorov_smirnov": 0.036
+        }
+      },
+      "Korhogo": {
+        "jours_historiques": 560,
+        "temperature": {
+          "bulletin": 25.3,
+          "apprentissage": 25.1,
+          "p_kolmogorov_smirnov": 0.251
+        },
+        "etp": {
+          "bulletin": 3.7,
+          "apprentissage": 4.2,
+          "p_kolmogorov_smirnov": 0.03
+        },
+        "pluie": {
+          "bulletin": 9.3,
+          "apprentissage": 3.3,
+          "p_kolmogorov_smirnov": 0.0
+        }
+      }
+    }
+  },
+  "seuils_decision": {
+    "methode": "sorties de seuil_decision.py : probabilités hors échantillon sur 1980-2014 (TimeSeriesSplit à 5 partitions), seuils de 0,05 à 0,95 au pas de 0,01, maximum du F1 et du F0,5, puis application unique au test 2015-2025",
+    "fichier": "data/outputs/results/seuil_decision_1980_2014.csv",
+    "par_serie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "critere": "0,5 (référence)",
+        "seuil": 0.5,
+        "precision": 0.616,
+        "rappel": 0.607,
+        "f1": 0.611,
+        "mcc": 0.552,
+        "regle": "seuil_0.5"
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "critere": "max F1 (1980-2014)",
+        "seuil": 0.5,
+        "precision": 0.616,
+        "rappel": 0.607,
+        "f1": 0.611,
+        "mcc": 0.552,
+        "regle": "max_F1"
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "critere": "max F0,5 (1980-2014)",
+        "seuil": 0.67,
+        "precision": 0.747,
+        "rappel": 0.443,
+        "f1": 0.556,
+        "mcc": 0.529,
+        "regle": "max_F0.5"
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "critere": "0,5 (référence)",
+        "seuil": 0.5,
+        "precision": 0.551,
+        "rappel": 0.519,
+        "f1": 0.535,
+        "mcc": 0.496,
+        "regle": "seuil_0.5"
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "critere": "max F1 (1980-2014)",
+        "seuil": 0.49,
+        "precision": 0.549,
+        "rappel": 0.541,
+        "f1": 0.545,
+        "mcc": 0.506,
+        "regle": "max_F1"
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "critere": "max F0,5 (1980-2014)",
+        "seuil": 0.68,
+        "precision": 0.698,
+        "rappel": 0.347,
+        "f1": 0.463,
+        "mcc": 0.464,
+        "regle": "max_F0.5"
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "critere": "0,5 (référence)",
+        "seuil": 0.5,
+        "precision": 0.633,
+        "rappel": 0.685,
+        "f1": 0.658,
+        "mcc": 0.615,
+        "regle": "seuil_0.5"
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "critere": "max F1 (1980-2014)",
+        "seuil": 0.5,
+        "precision": 0.633,
+        "rappel": 0.685,
+        "f1": 0.658,
+        "mcc": 0.615,
+        "regle": "max_F1"
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "critere": "max F0,5 (1980-2014)",
+        "seuil": 0.75,
+        "precision": 0.784,
+        "rappel": 0.416,
+        "f1": 0.544,
+        "mcc": 0.537,
+        "regle": "max_F0.5"
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "critere": "0,5 (référence)",
+        "seuil": 0.5,
+        "precision": 0.557,
+        "rappel": 0.521,
+        "f1": 0.538,
+        "mcc": 0.505,
+        "regle": "seuil_0.5"
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "critere": "max F1 (1980-2014)",
+        "seuil": 0.48,
+        "precision": 0.543,
+        "rappel": 0.543,
+        "f1": 0.543,
+        "mcc": 0.508,
+        "regle": "max_F1"
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "critere": "max F0,5 (1980-2014)",
+        "seuil": 0.8,
+        "precision": 0.816,
+        "rappel": 0.252,
+        "f1": 0.385,
+        "mcc": 0.434,
+        "regle": "max_F0.5"
+      }
+    ],
+    "seuil_max_F1_plage": [
+      0.48,
+      0.5
+    ],
+    "ecart_f1_test_max_F1_moins_seuil_0_5_maximal": 0.01,
+    "seuil_max_F05_plage": [
+      0.67,
+      0.8
+    ],
+    "precision_seuil_0_5_plage": [
+      0.551,
+      0.633
+    ],
+    "rappel_seuil_0_5_plage": [
+      0.519,
+      0.685
+    ],
+    "precision_seuil_F05_plage": [
+      0.698,
+      0.816
+    ],
+    "rappel_seuil_F05_plage": [
+      0.252,
+      0.443
+    ],
+    "f1_seuil_F05_plage": [
+      0.385,
+      0.556
+    ],
+    "variation_f1_seuil_F05_moins_seuil_0_5": {
+      "Bouaké mais": -0.055,
+      "Bouaké riz": -0.072,
+      "Korhogo mais": -0.114,
+      "Korhogo riz": -0.153
+    },
+    "variation_mcc_seuil_F05_moins_seuil_0_5": {
+      "Bouaké mais": -0.023,
+      "Bouaké riz": -0.032,
+      "Korhogo mais": -0.078,
+      "Korhogo riz": -0.071
+    },
+    "ecart_maximal_ligne_de_reference_au_bloc_classifieur": 0.0
+  },
+  "projections": {
+    "methode": "fichiers écrits par le notebook 09, repris sans recalcul : classifieur appliqué aux sorties de deux modèles CMIP6 (2026-2030) et à la série observée 2015-2025 ; contrôle de l'imputation de la température du sol et de l'ETP sur 2015-2025 ; sensibilité à une variation de 5 % des pluies projetées",
+    "fichiers": {
+      "parts": "data/outputs/results/resultats_scenarios_cmip6.csv",
+      "reference": "data/outputs/results/reference_classifieur_2015_2025.csv",
+      "ecarts": "data/outputs/results/cmip6_ecarts_1995_2014_biais_era5.csv",
+      "imputation": "data/outputs/results/controle_imputations_2015_2025.csv",
+      "sensibilite": "data/outputs/results/sensibilite_precip_cmip6.csv"
+    },
+    "parts_de_jours_predits_favorables": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "observe_2015_2025_pct": 13.2,
+        "observe_2015_2025_jours": 531,
+        "observe_2015_2025_total": 4018,
+        "MRI-AGCM3-2-S_pct": 16.0,
+        "MRI-AGCM3-2-S_jours": 293,
+        "MRI-AGCM3-2-S_total": 1826,
+        "MRI-AGCM3-2-S_moins_observe_points": 2.8,
+        "EC-Earth3P-HR_pct": 19.7,
+        "EC-Earth3P-HR_jours": 360,
+        "EC-Earth3P-HR_total": 1826,
+        "EC-Earth3P-HR_moins_observe_points": 6.5,
+        "ecart_entre_modeles_points": 3.7
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "observe_2015_2025_pct": 7.5,
+        "observe_2015_2025_jours": 301,
+        "observe_2015_2025_total": 4018,
+        "MRI-AGCM3-2-S_pct": 7.0,
+        "MRI-AGCM3-2-S_jours": 127,
+        "MRI-AGCM3-2-S_total": 1826,
+        "MRI-AGCM3-2-S_moins_observe_points": -0.5,
+        "EC-Earth3P-HR_pct": 9.4,
+        "EC-Earth3P-HR_jours": 171,
+        "EC-Earth3P-HR_total": 1826,
+        "EC-Earth3P-HR_moins_observe_points": 1.9,
+        "ecart_entre_modeles_points": 2.4
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "observe_2015_2025_pct": 11.7,
+        "observe_2015_2025_jours": 471,
+        "observe_2015_2025_total": 4018,
+        "MRI-AGCM3-2-S_pct": 8.8,
+        "MRI-AGCM3-2-S_jours": 160,
+        "MRI-AGCM3-2-S_total": 1826,
+        "MRI-AGCM3-2-S_moins_observe_points": -3.0,
+        "EC-Earth3P-HR_pct": 13.0,
+        "EC-Earth3P-HR_jours": 238,
+        "EC-Earth3P-HR_total": 1826,
+        "EC-Earth3P-HR_moins_observe_points": 1.3,
+        "ecart_entre_modeles_points": 4.3
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "observe_2015_2025_pct": 6.6,
+        "observe_2015_2025_jours": 264,
+        "observe_2015_2025_total": 4018,
+        "MRI-AGCM3-2-S_pct": 3.8,
+        "MRI-AGCM3-2-S_jours": 70,
+        "MRI-AGCM3-2-S_total": 1826,
+        "MRI-AGCM3-2-S_moins_observe_points": -2.7,
+        "EC-Earth3P-HR_pct": 6.6,
+        "EC-Earth3P-HR_jours": 120,
+        "EC-Earth3P-HR_total": 1826,
+        "EC-Earth3P-HR_moins_observe_points": 0.0,
+        "ecart_entre_modeles_points": 2.7
+      }
+    ],
+    "part_projetee_plage_pct": [
+      3.8,
+      19.7
+    ],
+    "part_observee_2015_2025_plage_pct": [
+      6.6,
+      13.2
+    ],
+    "projections_au_dessus_de_l_observe": "4 sur 8",
+    "ecarts_des_modeles": [
+      {
+        "ville": "Bouaké",
+        "modele": "MRI-AGCM3-2-S",
+        "jours_manquants_P_1980_2030": 0,
+        "dT_2026_2030_vs_1995_2014_C": 0.286,
+        "dP_2026_2030_vs_1995_2014_pct": 4.656,
+        "biais_T_vs_ERA5_1980_2014_C": 0.072,
+        "ecart_T_vs_moyenne_journaliere_1980_2014_C": 0.818,
+        "biais_P_vs_ERA5_1980_2014_pct": -1.689,
+        "P_moy_modele_1995_2014_mm": 1306.71,
+        "P_moy_modele_2026_2030_mm": 1367.55,
+        "P_moy_ERA5_1980_2014_mm": 1313.686,
+        "ecart_type_P_annuelle_modele_1995_2014_pct": 15.436
+      },
+      {
+        "ville": "Bouaké",
+        "modele": "EC-Earth3P-HR",
+        "jours_manquants_P_1980_2030": 0,
+        "dT_2026_2030_vs_1995_2014_C": 0.31,
+        "dP_2026_2030_vs_1995_2014_pct": 1.79,
+        "biais_T_vs_ERA5_1980_2014_C": 0.079,
+        "ecart_T_vs_moyenne_journaliere_1980_2014_C": 0.825,
+        "biais_P_vs_ERA5_1980_2014_pct": -6.426,
+        "P_moy_modele_1995_2014_mm": 1239.571,
+        "P_moy_modele_2026_2030_mm": 1261.762,
+        "P_moy_ERA5_1980_2014_mm": 1313.686,
+        "ecart_type_P_annuelle_modele_1995_2014_pct": 15.458
+      },
+      {
+        "ville": "Korhogo",
+        "modele": "MRI-AGCM3-2-S",
+        "jours_manquants_P_1980_2030": 0,
+        "dT_2026_2030_vs_1995_2014_C": 0.304,
+        "dP_2026_2030_vs_1995_2014_pct": -0.384,
+        "biais_T_vs_ERA5_1980_2014_C": -0.007,
+        "ecart_T_vs_moyenne_journaliere_1980_2014_C": 0.306,
+        "biais_P_vs_ERA5_1980_2014_pct": 4.091,
+        "P_moy_modele_1995_2014_mm": 1148.215,
+        "P_moy_modele_2026_2030_mm": 1143.802,
+        "P_moy_ERA5_1980_2014_mm": 1078.886,
+        "ecart_type_P_annuelle_modele_1995_2014_pct": 10.682
+      },
+      {
+        "ville": "Korhogo",
+        "modele": "EC-Earth3P-HR",
+        "jours_manquants_P_1980_2030": 0,
+        "dT_2026_2030_vs_1995_2014_C": 0.17,
+        "dP_2026_2030_vs_1995_2014_pct": 7.111,
+        "biais_T_vs_ERA5_1980_2014_C": 0.014,
+        "ecart_T_vs_moyenne_journaliere_1980_2014_C": 0.326,
+        "biais_P_vs_ERA5_1980_2014_pct": -3.045,
+        "P_moy_modele_1995_2014_mm": 1046.11,
+        "P_moy_modele_2026_2030_mm": 1120.498,
+        "P_moy_ERA5_1980_2014_mm": 1078.886,
+        "ecart_type_P_annuelle_modele_1995_2014_pct": 9.769
+      }
+    ],
+    "rechauffement_2026_2030_plage_c": [
+      0.17,
+      0.31
+    ],
+    "variation_pluie_2026_2030_plage_pct": [
+      -0.4,
+      7.1
+    ],
+    "ecart_type_pluie_annuelle_modeles_plage_pct": [
+      9.8,
+      15.5
+    ],
+    "controle_imputation": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart_de": "observé 2015-2025",
+        "ecart_C": 0.59,
+        "pct_sans_imputation": 13.2,
+        "pct_avec_imputation": 14.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart_de": "observé 2015-2025",
+        "ecart_C": 0.59,
+        "pct_sans_imputation": 7.5,
+        "pct_avec_imputation": 6.0
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart_de": "MRI-AGCM3-2-S",
+        "ecart_C": 0.4,
+        "pct_sans_imputation": 13.2,
+        "pct_avec_imputation": 18.3
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart_de": "MRI-AGCM3-2-S",
+        "ecart_C": 0.4,
+        "pct_sans_imputation": 7.5,
+        "pct_avec_imputation": 7.9
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "ecart_de": "EC-Earth3P-HR",
+        "ecart_C": 0.38,
+        "pct_sans_imputation": 13.2,
+        "pct_avec_imputation": 18.5
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "ecart_de": "EC-Earth3P-HR",
+        "ecart_C": 0.38,
+        "pct_sans_imputation": 7.5,
+        "pct_avec_imputation": 8.2
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart_de": "observé 2015-2025",
+        "ecart_C": 0.47,
+        "pct_sans_imputation": 11.7,
+        "pct_avec_imputation": 8.5
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart_de": "observé 2015-2025",
+        "ecart_C": 0.47,
+        "pct_sans_imputation": 6.6,
+        "pct_avec_imputation": 4.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart_de": "MRI-AGCM3-2-S",
+        "ecart_C": 0.38,
+        "pct_sans_imputation": 11.7,
+        "pct_avec_imputation": 9.9
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart_de": "MRI-AGCM3-2-S",
+        "ecart_C": 0.38,
+        "pct_sans_imputation": 6.6,
+        "pct_avec_imputation": 5.1
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "ecart_de": "EC-Earth3P-HR",
+        "ecart_C": 0.26,
+        "pct_sans_imputation": 11.7,
+        "pct_avec_imputation": 10.0
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "ecart_de": "EC-Earth3P-HR",
+        "ecart_C": 0.26,
+        "pct_sans_imputation": 6.6,
+        "pct_avec_imputation": 5.3
+      }
+    ],
+    "ecart_temperature_modeles_a_l_observe_plage_c": [
+      0.26,
+      0.4
+    ],
+    "effet_imputation_avec_ecart_des_modeles_plage_points": [
+      -1.8,
+      5.3
+    ],
+    "effet_imputation_seule_plage_points": [
+      -3.2,
+      0.8
+    ],
+    "sensibilite_pluie": [
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "MRI-AGCM3-2-S",
+        "n_moins5": 277,
+        "n_base": 293,
+        "n_plus5": 305,
+        "ecart_plus5_moins5": 28,
+        "ecart_pct_des_jours": 1.53
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "mais",
+        "modele": "EC-Earth3P-HR",
+        "n_moins5": 342,
+        "n_base": 360,
+        "n_plus5": 370,
+        "ecart_plus5_moins5": 28,
+        "ecart_pct_des_jours": 1.53
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "MRI-AGCM3-2-S",
+        "n_moins5": 154,
+        "n_base": 160,
+        "n_plus5": 165,
+        "ecart_plus5_moins5": 11,
+        "ecart_pct_des_jours": 0.6
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "mais",
+        "modele": "EC-Earth3P-HR",
+        "n_moins5": 232,
+        "n_base": 238,
+        "n_plus5": 244,
+        "ecart_plus5_moins5": 12,
+        "ecart_pct_des_jours": 0.66
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "MRI-AGCM3-2-S",
+        "n_moins5": 121,
+        "n_base": 127,
+        "n_plus5": 135,
+        "ecart_plus5_moins5": 14,
+        "ecart_pct_des_jours": 0.77
+      },
+      {
+        "ville": "Bouaké",
+        "culture": "riz",
+        "modele": "EC-Earth3P-HR",
+        "n_moins5": 163,
+        "n_base": 171,
+        "n_plus5": 179,
+        "ecart_plus5_moins5": 16,
+        "ecart_pct_des_jours": 0.88
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "MRI-AGCM3-2-S",
+        "n_moins5": 62,
+        "n_base": 70,
+        "n_plus5": 75,
+        "ecart_plus5_moins5": 13,
+        "ecart_pct_des_jours": 0.71
+      },
+      {
+        "ville": "Korhogo",
+        "culture": "riz",
+        "modele": "EC-Earth3P-HR",
+        "n_moins5": 106,
+        "n_base": 120,
+        "n_plus5": 124,
+        "ecart_plus5_moins5": 18,
+        "ecart_pct_des_jours": 0.99
+      }
+    ],
+    "sensibilite_pluie_plage_jours": [
+      11,
+      28
+    ],
+    "sensibilite_pluie_maximale_pct_des_jours": 1.53
+  },
+  "comparaison_series": {
+    "methode": "série homogène (data_era5_complet.csv) contre série « best match » d'Open-Meteo (data_serie_best_match.csv : ERA5 et ERA5-Land, puis IFS dès 2017)",
+    "par_site": {
+      "Bouaké": {
+        "jours_de_pluie_identique_1980_2016_pct": 100.0,
+        "jours_de_pluie_identique_2017_2025_pct": 25.0,
+        "correlation_etp_1980_2016": 0.994,
+        "ecart_moyen_etp_1980_2016_mm_j": 0.048,
+        "pluie_moyenne_2017_2025_homogene_mm": 1179.0,
+        "pluie_moyenne_2017_2025_best_match_mm": 1367.0
+      },
+      "Korhogo": {
+        "jours_de_pluie_identique_1980_2016_pct": 100.0,
+        "jours_de_pluie_identique_2017_2025_pct": 41.5,
+        "correlation_etp_1980_2016": 0.993,
+        "ecart_moyen_etp_1980_2016_mm_j": -0.001,
+        "pluie_moyenne_2017_2025_homogene_mm": 1004.0,
+        "pluie_moyenne_2017_2025_best_match_mm": 1019.0
+      }
+    },
+    "cumuls_annuels_2015_2025": [
+      {
+        "ville": "Bouaké",
+        "annee": 2015,
+        "pluie_homogene_mm": 1174.0,
+        "pluie_best_match_mm": 1174.0,
+        "ecart_mm": 0.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2016,
+        "pluie_homogene_mm": 1196.0,
+        "pluie_best_match_mm": 1196.0,
+        "ecart_mm": 0.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2017,
+        "pluie_homogene_mm": 1115.0,
+        "pluie_best_match_mm": 1164.0,
+        "ecart_mm": -49.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2018,
+        "pluie_homogene_mm": 1525.0,
+        "pluie_best_match_mm": 1461.0,
+        "ecart_mm": 64.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2019,
+        "pluie_homogene_mm": 1433.0,
+        "pluie_best_match_mm": 1829.0,
+        "ecart_mm": -396.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2020,
+        "pluie_homogene_mm": 989.0,
+        "pluie_best_match_mm": 1170.0,
+        "ecart_mm": -182.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2021,
+        "pluie_homogene_mm": 1148.0,
+        "pluie_best_match_mm": 1299.0,
+        "ecart_mm": -151.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2022,
+        "pluie_homogene_mm": 1168.0,
+        "pluie_best_match_mm": 1566.0,
+        "ecart_mm": -399.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2023,
+        "pluie_homogene_mm": 1281.0,
+        "pluie_best_match_mm": 1354.0,
+        "ecart_mm": -72.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2024,
+        "pluie_homogene_mm": 1034.0,
+        "pluie_best_match_mm": 1179.0,
+        "ecart_mm": -145.0
+      },
+      {
+        "ville": "Bouaké",
+        "annee": 2025,
+        "pluie_homogene_mm": 915.0,
+        "pluie_best_match_mm": 1278.0,
+        "ecart_mm": -363.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2015,
+        "pluie_homogene_mm": 1042.0,
+        "pluie_best_match_mm": 1042.0,
+        "ecart_mm": 0.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2016,
+        "pluie_homogene_mm": 929.0,
+        "pluie_best_match_mm": 929.0,
+        "ecart_mm": -0.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2017,
+        "pluie_homogene_mm": 1013.0,
+        "pluie_best_match_mm": 925.0,
+        "ecart_mm": 87.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2018,
+        "pluie_homogene_mm": 1138.0,
+        "pluie_best_match_mm": 1205.0,
+        "ecart_mm": -66.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2019,
+        "pluie_homogene_mm": 1022.0,
+        "pluie_best_match_mm": 1126.0,
+        "ecart_mm": -104.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2020,
+        "pluie_homogene_mm": 932.0,
+        "pluie_best_match_mm": 858.0,
+        "ecart_mm": 74.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2021,
+        "pluie_homogene_mm": 1012.0,
+        "pluie_best_match_mm": 948.0,
+        "ecart_mm": 63.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2022,
+        "pluie_homogene_mm": 1144.0,
+        "pluie_best_match_mm": 1147.0,
+        "ecart_mm": -4.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2023,
+        "pluie_homogene_mm": 862.0,
+        "pluie_best_match_mm": 774.0,
+        "ecart_mm": 88.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2024,
+        "pluie_homogene_mm": 942.0,
+        "pluie_best_match_mm": 925.0,
+        "ecart_mm": 17.0
+      },
+      {
+        "ville": "Korhogo",
+        "annee": 2025,
+        "pluie_homogene_mm": 975.0,
+        "pluie_best_match_mm": 1258.0,
+        "ecart_mm": -284.0
+      }
+    ]
+  }
+}

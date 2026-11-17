@@ -1,0 +1,23 @@
+# Calcul et données
+numpy==2.4.1
+pandas==2.3.3
+scipy==1.17.0
+requests==2.32.5
+
+# Figures (Jinja2 sert à la mise en forme des tableaux pandas du notebook 07)
+matplotlib==3.10.8
+seaborn==0.13.2
+Jinja2==3.1.6
+
+# Modèles
+scikit-learn==1.8.0
+joblib==1.5.3
+statsmodels==0.14.6
+pmdarima==2.1.1
+tensorflow==2.21.0
+
+# Lecture des rendements GDHY (option --gdhy de code/complements/comparaison_modis.py)
+h5py==3.14.0
+
+# Notebooks
+jupyter==1.1.1

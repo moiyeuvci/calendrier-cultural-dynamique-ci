@@ -1,0 +1,9 @@
+ville,culture,modele,n_jours_favorables,n_jours_total,pct_favorable
+Bouaké,mais,MRI-AGCM3-2-S,293,1826,16.0
+Bouaké,mais,EC-Earth3P-HR,360,1826,19.7
+Bouaké,riz,MRI-AGCM3-2-S,127,1826,7.0
+Bouaké,riz,EC-Earth3P-HR,171,1826,9.4
+Korhogo,mais,MRI-AGCM3-2-S,160,1826,8.8
+Korhogo,mais,EC-Earth3P-HR,238,1826,13.0
+Korhogo,riz,MRI-AGCM3-2-S,70,1826,3.8
+Korhogo,riz,EC-Earth3P-HR,120,1826,6.6

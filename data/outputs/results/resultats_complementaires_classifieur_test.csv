@@ -1,0 +1,5 @@
+ville,culture,n_jours_apprentissage,n_jours_test,part_apprentissage_pct,prevalence_pct,exactitude_modele_nul_pct,exactitude_rf_pct,gain_exactitude_points,gain_exactitude_points_valeurs_arrondies,precision,rappel,f1,mcc,pr_auc,pr_auc_sur_prevalence,roc_auc,ic95_f1_bas,ic95_f1_haut,vrais_negatifs,faux_positifs,faux_negatifs,vrais_positifs,fpr_pct,fdr_pct,fnr_pct,jours_favorables_test,episodes_test,duree_moyenne_episode_test_j,jours_favorables_apprentissage,episodes_apprentissage
+Bouaké,mais,12755,4018,76.0,13.4,86.6,89.6,3.1,3.0,0.616,0.607,0.611,0.552,0.689,5.1,0.919,0.57,0.653,3275,204,212,327,5.9,38.4,39.3,539,163,3.3,2135,665
+Bouaké,riz,12755,4018,76.0,8.0,92.0,92.8,0.8,0.8,0.551,0.519,0.535,0.496,0.586,7.4,0.916,0.457,0.61,3563,135,154,166,3.7,44.9,48.1,320,110,2.9,1265,453
+Korhogo,mais,12755,4018,76.0,10.8,89.2,92.3,3.1,3.1,0.633,0.685,0.658,0.615,0.729,6.7,0.953,0.633,0.678,3410,173,137,298,4.8,36.7,31.5,435,125,3.5,1564,492
+Korhogo,riz,12755,4018,76.0,7.0,93.0,93.7,0.7,0.7,0.557,0.521,0.538,0.505,0.616,8.8,0.952,0.468,0.596,3619,117,135,147,3.1,44.3,47.9,282,101,2.8,974,343

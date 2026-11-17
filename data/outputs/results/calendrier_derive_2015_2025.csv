@@ -1,0 +1,737 @@
+ville,culture,annee,strategie,date_semis,jour_annee,sans_declenchement,jour_favorable_regle,reussite,faux_depart,premier_jour_favorable_regle,ecart_jours_vs_regle,n_jours_favorables_saison,periode
+Bouaké,mais,2015,modele_0.5,2015-03-26,85,False,0,0,1,2015-05-04,-39.0,9,2015-2025 (test)
+Bouaké,mais,2015,modele_F0.5,2015-03-26,85,False,0,0,1,2015-05-04,-39.0,9,2015-2025 (test)
+Bouaké,mais,2015,paysanne,2015-03-13,72,False,0,0,0,2015-05-04,-52.0,9,2015-2025 (test)
+Bouaké,mais,2015,fixe,2015-03-01,60,False,0,0,1,2015-05-04,-64.0,9,2015-2025 (test)
+Bouaké,mais,2016,modele_0.5,2016-04-05,95,False,0,0,0,2016-03-01,35.0,7,2015-2025 (test)
+Bouaké,mais,2016,modele_F0.5,2016-05-18,138,False,0,0,0,2016-03-01,78.0,7,2015-2025 (test)
+Bouaké,mais,2016,paysanne,2016-03-01,60,False,1,1,0,2016-03-01,0.0,7,2015-2025 (test)
+Bouaké,mais,2016,fixe,2016-03-01,60,False,1,1,0,2016-03-01,0.0,7,2015-2025 (test)
+Bouaké,mais,2017,modele_0.5,2017-03-20,79,False,1,1,0,2017-03-20,0.0,10,2015-2025 (test)
+Bouaké,mais,2017,modele_F0.5,2017-03-20,79,False,1,1,0,2017-03-20,0.0,10,2015-2025 (test)
+Bouaké,mais,2017,paysanne,2017-03-12,71,False,0,0,0,2017-03-20,-8.0,10,2015-2025 (test)
+Bouaké,mais,2017,fixe,2017-03-01,60,False,0,0,1,2017-03-20,-19.0,10,2015-2025 (test)
+Bouaké,mais,2018,modele_0.5,2018-03-09,68,False,0,0,0,2018-03-01,8.0,15,2015-2025 (test)
+Bouaké,mais,2018,modele_F0.5,2018-03-23,82,False,1,1,0,2018-03-01,22.0,15,2015-2025 (test)
+Bouaké,mais,2018,paysanne,2018-03-01,60,False,1,1,0,2018-03-01,0.0,15,2015-2025 (test)
+Bouaké,mais,2018,fixe,2018-03-01,60,False,1,1,0,2018-03-01,0.0,15,2015-2025 (test)
+Bouaké,mais,2019,modele_0.5,2019-03-10,69,False,0,0,0,2019-03-20,-10.0,21,2015-2025 (test)
+Bouaké,mais,2019,modele_F0.5,2019-04-02,92,False,1,1,0,2019-03-20,13.0,21,2015-2025 (test)
+Bouaké,mais,2019,paysanne,2019-03-08,67,False,0,0,0,2019-03-20,-12.0,21,2015-2025 (test)
+Bouaké,mais,2019,fixe,2019-03-01,60,False,0,0,0,2019-03-20,-19.0,21,2015-2025 (test)
+Bouaké,mais,2020,modele_0.5,2020-03-10,69,False,1,1,0,2020-03-10,0.0,15,2015-2025 (test)
+Bouaké,mais,2020,modele_F0.5,2020-03-22,81,False,1,1,0,2020-03-10,12.0,15,2015-2025 (test)
+Bouaké,mais,2020,paysanne,2020-03-09,68,False,0,0,0,2020-03-10,-1.0,15,2015-2025 (test)
+Bouaké,mais,2020,fixe,2020-03-01,60,False,0,0,0,2020-03-10,-9.0,15,2015-2025 (test)
+Bouaké,mais,2021,modele_0.5,2021-03-19,78,False,0,0,1,2021-04-23,-35.0,3,2015-2025 (test)
+Bouaké,mais,2021,modele_F0.5,2021-03-22,81,False,0,0,1,2021-04-23,-32.0,3,2015-2025 (test)
+Bouaké,mais,2021,paysanne,2021-03-10,69,False,0,0,1,2021-04-23,-44.0,3,2015-2025 (test)
+Bouaké,mais,2021,fixe,2021-03-01,60,False,0,0,1,2021-04-23,-53.0,3,2015-2025 (test)
+Bouaké,mais,2022,modele_0.5,2022-03-01,60,False,0,0,0,2022-03-02,-1.0,8,2015-2025 (test)
+Bouaké,mais,2022,modele_F0.5,2022-05-21,141,False,1,1,0,2022-03-02,80.0,8,2015-2025 (test)
+Bouaké,mais,2022,paysanne,2022-03-01,60,False,0,0,0,2022-03-02,-1.0,8,2015-2025 (test)
+Bouaké,mais,2022,fixe,2022-03-01,60,False,0,0,0,2022-03-02,-1.0,8,2015-2025 (test)
+Bouaké,mais,2023,modele_0.5,2023-03-22,81,False,0,0,0,2023-03-19,3.0,17,2015-2025 (test)
+Bouaké,mais,2023,modele_F0.5,2023-03-22,81,False,0,0,0,2023-03-19,3.0,17,2015-2025 (test)
+Bouaké,mais,2023,paysanne,2023-03-17,76,False,0,0,0,2023-03-19,-2.0,17,2015-2025 (test)
+Bouaké,mais,2023,fixe,2023-03-01,60,False,0,0,0,2023-03-19,-18.0,17,2015-2025 (test)
+Bouaké,mais,2024,modele_0.5,2024-03-03,62,False,1,1,0,2024-03-03,0.0,6,2015-2025 (test)
+Bouaké,mais,2024,modele_F0.5,2024-03-03,62,False,1,1,0,2024-03-03,0.0,6,2015-2025 (test)
+Bouaké,mais,2024,paysanne,2024-03-03,62,False,1,1,0,2024-03-03,0.0,6,2015-2025 (test)
+Bouaké,mais,2024,fixe,2024-03-01,60,False,0,0,0,2024-03-03,-2.0,6,2015-2025 (test)
+Bouaké,mais,2025,modele_0.5,2025-03-26,85,False,0,0,1,2025-05-17,-52.0,3,2015-2025 (test)
+Bouaké,mais,2025,modele_F0.5,2025-05-02,122,False,0,0,0,2025-05-17,-15.0,3,2015-2025 (test)
+Bouaké,mais,2025,paysanne,2025-03-08,67,False,0,0,0,2025-05-17,-70.0,3,2015-2025 (test)
+Bouaké,mais,2025,fixe,2025-03-01,60,False,0,0,0,2025-05-17,-77.0,3,2015-2025 (test)
+Bouaké,riz,2015,modele_0.5,2015-06-04,155,False,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2015,modele_F0.5,2015-06-04,155,False,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2015,paysanne,2015-06-04,155,False,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2015,fixe,2015-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2016,modele_0.5,2016-06-10,161,False,1,1,0,2016-06-10,0.0,9,2015-2025 (test)
+Bouaké,riz,2016,modele_F0.5,2016-06-10,161,False,1,1,0,2016-06-10,0.0,9,2015-2025 (test)
+Bouaké,riz,2016,paysanne,2016-06-09,160,False,0,0,0,2016-06-10,-1.0,9,2015-2025 (test)
+Bouaké,riz,2016,fixe,2016-06-01,152,False,0,0,0,2016-06-10,-9.0,9,2015-2025 (test)
+Bouaké,riz,2017,modele_0.5,2017-06-13,164,False,0,0,0,2017-06-14,-1.0,1,2015-2025 (test)
+Bouaké,riz,2017,modele_F0.5,2017-06-25,176,False,0,0,1,2017-06-14,11.0,1,2015-2025 (test)
+Bouaké,riz,2017,paysanne,2017-06-12,163,False,0,0,0,2017-06-14,-2.0,1,2015-2025 (test)
+Bouaké,riz,2017,fixe,2017-06-01,152,False,0,0,0,2017-06-14,-13.0,1,2015-2025 (test)
+Bouaké,riz,2018,modele_0.5,2018-06-22,173,False,1,1,0,2018-06-22,0.0,6,2015-2025 (test)
+Bouaké,riz,2018,modele_F0.5,2018-06-22,173,False,1,1,0,2018-06-22,0.0,6,2015-2025 (test)
+Bouaké,riz,2018,paysanne,2018-06-11,162,False,0,0,0,2018-06-22,-11.0,6,2015-2025 (test)
+Bouaké,riz,2018,fixe,2018-06-01,152,False,0,0,0,2018-06-22,-21.0,6,2015-2025 (test)
+Bouaké,riz,2019,modele_0.5,2019-07-05,186,True,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2019,modele_F0.5,2019-07-05,186,True,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2019,paysanne,2019-06-02,153,False,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2019,fixe,2019-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Bouaké,riz,2020,modele_0.5,2020-06-10,161,False,0,0,0,2020-06-11,-1.0,1,2015-2025 (test)
+Bouaké,riz,2020,modele_F0.5,2020-07-05,186,True,0,0,0,2020-06-11,24.0,1,2015-2025 (test)
+Bouaké,riz,2020,paysanne,2020-06-01,152,False,0,0,0,2020-06-11,-10.0,1,2015-2025 (test)
+Bouaké,riz,2020,fixe,2020-06-01,152,False,0,0,0,2020-06-11,-10.0,1,2015-2025 (test)
+Bouaké,riz,2021,modele_0.5,2021-06-10,161,False,1,1,0,2021-06-10,0.0,9,2015-2025 (test)
+Bouaké,riz,2021,modele_F0.5,2021-06-10,161,False,1,1,0,2021-06-10,0.0,9,2015-2025 (test)
+Bouaké,riz,2021,paysanne,2021-06-07,158,False,0,0,0,2021-06-10,-3.0,9,2015-2025 (test)
+Bouaké,riz,2021,fixe,2021-06-01,152,False,0,0,0,2021-06-10,-9.0,9,2015-2025 (test)
+Bouaké,riz,2022,modele_0.5,2022-06-06,157,False,1,1,0,2022-06-06,0.0,3,2015-2025 (test)
+Bouaké,riz,2022,modele_F0.5,2022-06-06,157,False,1,1,0,2022-06-06,0.0,3,2015-2025 (test)
+Bouaké,riz,2022,paysanne,2022-06-06,157,False,1,1,0,2022-06-06,0.0,3,2015-2025 (test)
+Bouaké,riz,2022,fixe,2022-06-01,152,False,0,0,0,2022-06-06,-5.0,3,2015-2025 (test)
+Bouaké,riz,2023,modele_0.5,2023-06-11,162,False,1,1,0,2023-06-11,0.0,5,2015-2025 (test)
+Bouaké,riz,2023,modele_F0.5,2023-06-11,162,False,1,1,0,2023-06-11,0.0,5,2015-2025 (test)
+Bouaké,riz,2023,paysanne,2023-06-11,162,False,1,1,0,2023-06-11,0.0,5,2015-2025 (test)
+Bouaké,riz,2023,fixe,2023-06-01,152,False,0,0,0,2023-06-11,-10.0,5,2015-2025 (test)
+Bouaké,riz,2024,modele_0.5,2024-06-30,181,False,1,1,0,2024-06-30,0.0,3,2015-2025 (test)
+Bouaké,riz,2024,modele_F0.5,2024-06-30,181,False,1,1,0,2024-06-30,0.0,3,2015-2025 (test)
+Bouaké,riz,2024,paysanne,2024-06-10,161,False,0,0,0,2024-06-30,-20.0,3,2015-2025 (test)
+Bouaké,riz,2024,fixe,2024-06-01,152,False,0,0,0,2024-06-30,-29.0,3,2015-2025 (test)
+Bouaké,riz,2025,modele_0.5,2025-06-05,156,False,0,0,0,2025-06-14,-9.0,3,2015-2025 (test)
+Bouaké,riz,2025,modele_F0.5,2025-06-14,165,False,1,1,0,2025-06-14,0.0,3,2015-2025 (test)
+Bouaké,riz,2025,paysanne,2025-06-05,156,False,0,0,0,2025-06-14,-9.0,3,2015-2025 (test)
+Bouaké,riz,2025,fixe,2025-06-01,152,False,0,0,0,2025-06-14,-13.0,3,2015-2025 (test)
+Korhogo,mais,2015,modele_0.5,2015-07-09,190,True,0,0,0,2015-05-23,47.0,1,2015-2025 (test)
+Korhogo,mais,2015,modele_F0.5,2015-07-09,190,True,0,0,0,2015-05-23,47.0,1,2015-2025 (test)
+Korhogo,mais,2015,paysanne,2015-06-04,155,False,0,0,0,2015-05-23,12.0,1,2015-2025 (test)
+Korhogo,mais,2015,fixe,2015-06-01,152,False,0,0,0,2015-05-23,9.0,1,2015-2025 (test)
+Korhogo,mais,2016,modele_0.5,2016-05-25,145,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2016,modele_F0.5,2016-05-25,145,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2016,paysanne,2016-06-16,167,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2016,fixe,2016-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2017,modele_0.5,2017-05-27,147,False,0,0,0,2017-06-21,-25.0,6,2015-2025 (test)
+Korhogo,mais,2017,modele_F0.5,2017-07-09,190,True,0,0,0,2017-06-21,18.0,6,2015-2025 (test)
+Korhogo,mais,2017,paysanne,2017-06-06,157,False,0,0,0,2017-06-21,-15.0,6,2015-2025 (test)
+Korhogo,mais,2017,fixe,2017-06-01,152,False,0,0,0,2017-06-21,-20.0,6,2015-2025 (test)
+Korhogo,mais,2018,modele_0.5,2018-06-22,173,False,1,1,0,2018-06-22,0.0,11,2015-2025 (test)
+Korhogo,mais,2018,modele_F0.5,2018-06-22,173,False,1,1,0,2018-06-22,0.0,11,2015-2025 (test)
+Korhogo,mais,2018,paysanne,2018-06-03,154,False,0,0,0,2018-06-22,-19.0,11,2015-2025 (test)
+Korhogo,mais,2018,fixe,2018-06-01,152,False,0,0,0,2018-06-22,-21.0,11,2015-2025 (test)
+Korhogo,mais,2019,modele_0.5,2019-07-05,186,False,1,1,0,2019-06-23,12.0,6,2015-2025 (test)
+Korhogo,mais,2019,modele_F0.5,2019-07-05,186,False,1,1,0,2019-06-23,12.0,6,2015-2025 (test)
+Korhogo,mais,2019,paysanne,2019-06-14,165,False,0,0,0,2019-06-23,-9.0,6,2015-2025 (test)
+Korhogo,mais,2019,fixe,2019-06-01,152,False,0,0,0,2019-06-23,-22.0,6,2015-2025 (test)
+Korhogo,mais,2020,modele_0.5,2020-05-29,149,False,1,1,0,2020-05-29,0.0,1,2015-2025 (test)
+Korhogo,mais,2020,modele_F0.5,2020-07-09,190,True,0,0,0,2020-05-29,41.0,1,2015-2025 (test)
+Korhogo,mais,2020,paysanne,2020-07-04,185,False,0,0,0,2020-05-29,36.0,1,2015-2025 (test)
+Korhogo,mais,2020,fixe,2020-06-01,152,False,0,0,0,2020-05-29,3.0,1,2015-2025 (test)
+Korhogo,mais,2021,modele_0.5,2021-06-22,173,False,0,0,0,2021-06-11,11.0,1,2015-2025 (test)
+Korhogo,mais,2021,modele_F0.5,2021-06-22,173,False,0,0,0,2021-06-11,11.0,1,2015-2025 (test)
+Korhogo,mais,2021,paysanne,2021-06-05,156,False,0,0,0,2021-06-11,-6.0,1,2015-2025 (test)
+Korhogo,mais,2021,fixe,2021-06-01,152,False,0,0,0,2021-06-11,-10.0,1,2015-2025 (test)
+Korhogo,mais,2022,modele_0.5,2022-05-22,142,False,1,1,0,2022-05-22,0.0,11,2015-2025 (test)
+Korhogo,mais,2022,modele_F0.5,2022-05-22,142,False,1,1,0,2022-05-22,0.0,11,2015-2025 (test)
+Korhogo,mais,2022,paysanne,2022-06-16,167,False,1,1,0,2022-05-22,25.0,11,2015-2025 (test)
+Korhogo,mais,2022,fixe,2022-06-01,152,False,0,0,0,2022-05-22,10.0,11,2015-2025 (test)
+Korhogo,mais,2023,modele_0.5,2023-07-09,190,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2023,modele_F0.5,2023-07-09,190,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2023,paysanne,2023-06-16,167,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2023,fixe,2023-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,mais,2024,modele_0.5,2024-07-09,190,True,0,0,0,2024-06-17,22.0,2,2015-2025 (test)
+Korhogo,mais,2024,modele_F0.5,2024-07-09,190,True,0,0,0,2024-06-17,22.0,2,2015-2025 (test)
+Korhogo,mais,2024,paysanne,2024-06-14,165,False,0,0,0,2024-06-17,-3.0,2,2015-2025 (test)
+Korhogo,mais,2024,fixe,2024-06-01,152,False,0,0,1,2024-06-17,-16.0,2,2015-2025 (test)
+Korhogo,mais,2025,modele_0.5,2025-07-04,185,False,1,1,0,2025-06-14,20.0,8,2015-2025 (test)
+Korhogo,mais,2025,modele_F0.5,2025-07-04,185,False,1,1,0,2025-06-14,20.0,8,2015-2025 (test)
+Korhogo,mais,2025,paysanne,2025-06-13,164,False,0,0,0,2025-06-14,-1.0,8,2015-2025 (test)
+Korhogo,mais,2025,fixe,2025-06-01,152,False,0,0,0,2025-06-14,-13.0,8,2015-2025 (test)
+Korhogo,riz,2015,modele_0.5,2015-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2015,modele_F0.5,2015-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2015,paysanne,2015-06-04,155,False,0,0,1,,,0,2015-2025 (test)
+Korhogo,riz,2015,fixe,2015-06-01,152,False,0,0,1,,,0,2015-2025 (test)
+Korhogo,riz,2016,modele_0.5,2016-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2016,modele_F0.5,2016-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2016,paysanne,2016-06-16,167,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2016,fixe,2016-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2017,modele_0.5,2017-07-04,185,True,0,0,0,2017-06-21,13.0,3,2015-2025 (test)
+Korhogo,riz,2017,modele_F0.5,2017-07-04,185,True,0,0,0,2017-06-21,13.0,3,2015-2025 (test)
+Korhogo,riz,2017,paysanne,2017-06-06,157,False,0,0,0,2017-06-21,-15.0,3,2015-2025 (test)
+Korhogo,riz,2017,fixe,2017-06-01,152,False,0,0,0,2017-06-21,-20.0,3,2015-2025 (test)
+Korhogo,riz,2018,modele_0.5,2018-06-22,173,False,1,1,0,2018-06-22,0.0,8,2015-2025 (test)
+Korhogo,riz,2018,modele_F0.5,2018-06-22,173,False,1,1,0,2018-06-22,0.0,8,2015-2025 (test)
+Korhogo,riz,2018,paysanne,2018-06-03,154,False,0,0,0,2018-06-22,-19.0,8,2015-2025 (test)
+Korhogo,riz,2018,fixe,2018-06-01,152,False,0,0,0,2018-06-22,-21.0,8,2015-2025 (test)
+Korhogo,riz,2019,modele_0.5,2019-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2019,modele_F0.5,2019-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2019,paysanne,2019-06-14,165,False,0,0,1,,,0,2015-2025 (test)
+Korhogo,riz,2019,fixe,2019-06-01,152,False,0,0,1,,,0,2015-2025 (test)
+Korhogo,riz,2020,modele_0.5,2020-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2020,modele_F0.5,2020-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2020,paysanne,2020-06-30,181,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2020,fixe,2020-06-01,152,False,0,0,1,,,0,2015-2025 (test)
+Korhogo,riz,2021,modele_0.5,2021-06-22,173,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2021,modele_F0.5,2021-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2021,paysanne,2021-06-05,156,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2021,fixe,2021-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2022,modele_0.5,2022-06-16,167,False,1,1,0,2022-06-16,0.0,7,2015-2025 (test)
+Korhogo,riz,2022,modele_F0.5,2022-06-16,167,False,1,1,0,2022-06-16,0.0,7,2015-2025 (test)
+Korhogo,riz,2022,paysanne,2022-06-16,167,False,1,1,0,2022-06-16,0.0,7,2015-2025 (test)
+Korhogo,riz,2022,fixe,2022-06-01,152,False,0,0,0,2022-06-16,-15.0,7,2015-2025 (test)
+Korhogo,riz,2023,modele_0.5,2023-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2023,modele_F0.5,2023-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2023,paysanne,2023-06-16,167,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2023,fixe,2023-06-01,152,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2024,modele_0.5,2024-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2024,modele_F0.5,2024-07-04,185,True,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2024,paysanne,2024-06-14,165,False,0,0,0,,,0,2015-2025 (test)
+Korhogo,riz,2024,fixe,2024-06-01,152,False,0,0,1,,,0,2015-2025 (test)
+Korhogo,riz,2025,modele_0.5,2025-07-04,185,False,1,1,0,2025-06-14,20.0,3,2015-2025 (test)
+Korhogo,riz,2025,modele_F0.5,2025-07-04,185,True,1,0,0,2025-06-14,20.0,3,2015-2025 (test)
+Korhogo,riz,2025,paysanne,2025-06-13,164,False,0,0,0,2025-06-14,-1.0,3,2015-2025 (test)
+Korhogo,riz,2025,fixe,2025-06-01,152,False,0,0,0,2025-06-14,-13.0,3,2015-2025 (test)
+Bouaké,mais,1980,modele_0.5,1980-03-22,81,False,0,0,0,1980-04-04,-13.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1980,modele_F0.5,1980-04-04,94,False,1,1,0,1980-04-04,0.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1980,paysanne,1980-03-02,61,False,0,0,0,1980-04-04,-33.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1980,fixe,1980-03-01,60,False,0,0,0,1980-04-04,-34.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1981,modele_0.5,1981-03-06,65,False,1,1,0,1981-03-06,0.0,28,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1981,modele_F0.5,1981-03-06,65,False,1,1,0,1981-03-06,0.0,28,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1981,paysanne,1981-03-06,65,False,1,1,0,1981-03-06,0.0,28,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1981,fixe,1981-03-01,60,False,0,0,0,1981-03-06,-5.0,28,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1982,modele_0.5,1982-03-13,72,False,1,1,0,1982-03-13,0.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1982,modele_F0.5,1982-03-13,72,False,1,1,0,1982-03-13,0.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1982,paysanne,1982-03-12,71,False,0,0,0,1982-03-13,-1.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1982,fixe,1982-03-01,60,False,0,0,0,1982-03-13,-12.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1983,modele_0.5,1983-04-02,92,False,1,1,0,1983-04-02,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1983,modele_F0.5,1983-04-02,92,False,1,1,0,1983-04-02,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1983,paysanne,1983-03-23,82,False,0,0,0,1983-04-02,-10.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1983,fixe,1983-03-01,60,False,0,0,1,1983-04-02,-32.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1984,modele_0.5,1984-03-11,70,False,0,0,1,1984-04-04,-24.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1984,modele_F0.5,1984-03-15,74,False,0,0,1,1984-04-04,-20.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1984,paysanne,1984-03-01,60,False,0,0,1,1984-04-04,-34.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1984,fixe,1984-03-01,60,False,0,0,1,1984-04-04,-34.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1985,modele_0.5,1985-03-18,77,False,1,1,0,1985-03-18,0.0,26,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1985,modele_F0.5,1985-03-18,77,False,1,1,0,1985-03-18,0.0,26,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1985,paysanne,1985-03-06,65,False,0,0,0,1985-03-18,-12.0,26,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1985,fixe,1985-03-01,60,False,0,0,0,1985-03-18,-17.0,26,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1986,modele_0.5,1986-03-03,62,False,1,1,0,1986-03-03,0.0,34,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1986,modele_F0.5,1986-03-03,62,False,1,1,0,1986-03-03,0.0,34,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1986,paysanne,1986-03-03,62,False,1,1,0,1986-03-03,0.0,34,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1986,fixe,1986-03-01,60,False,0,0,0,1986-03-03,-2.0,34,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1987,modele_0.5,1987-03-20,79,False,0,0,1,1987-04-19,-30.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1987,modele_F0.5,1987-04-19,109,False,1,1,0,1987-04-19,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1987,paysanne,1987-03-15,74,False,0,0,1,1987-04-19,-35.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1987,fixe,1987-03-01,60,False,0,0,0,1987-04-19,-49.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1988,modele_0.5,1988-03-02,61,False,1,1,0,1988-03-02,0.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1988,modele_F0.5,1988-03-02,61,False,1,1,0,1988-03-02,0.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1988,paysanne,1988-03-02,61,False,1,1,0,1988-03-02,0.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1988,fixe,1988-03-01,60,False,0,0,0,1988-03-02,-1.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1989,modele_0.5,1989-03-10,69,False,0,0,0,1989-03-14,-4.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1989,modele_F0.5,1989-03-17,76,False,1,1,0,1989-03-14,3.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1989,paysanne,1989-03-01,60,False,0,0,0,1989-03-14,-13.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1989,fixe,1989-03-01,60,False,0,0,0,1989-03-14,-13.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1990,modele_0.5,1990-03-31,90,False,0,0,0,1990-04-01,-1.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1990,modele_F0.5,1990-04-01,91,False,1,1,0,1990-04-01,0.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1990,paysanne,1990-03-31,90,False,0,0,0,1990-04-01,-1.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1990,fixe,1990-03-01,60,False,0,0,1,1990-04-01,-31.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1991,modele_0.5,1991-03-01,60,False,1,1,0,1991-03-01,0.0,38,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1991,modele_F0.5,1991-03-01,60,False,1,1,0,1991-03-01,0.0,38,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1991,paysanne,1991-03-01,60,False,1,1,0,1991-03-01,0.0,38,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1991,fixe,1991-03-01,60,False,1,1,0,1991-03-01,0.0,38,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1992,modele_0.5,1992-03-04,63,False,1,1,0,1992-03-04,0.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1992,modele_F0.5,1992-03-04,63,False,1,1,0,1992-03-04,0.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1992,paysanne,1992-03-02,61,False,0,0,0,1992-03-04,-2.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1992,fixe,1992-03-01,60,False,0,0,0,1992-03-04,-3.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1993,modele_0.5,1993-03-03,62,False,0,0,0,1993-03-09,-6.0,19,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1993,modele_F0.5,1993-03-08,67,False,0,0,0,1993-03-09,-1.0,19,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1993,paysanne,1993-03-03,62,False,0,0,0,1993-03-09,-6.0,19,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1993,fixe,1993-03-01,60,False,0,0,0,1993-03-09,-8.0,19,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1994,modele_0.5,1994-03-03,62,False,1,1,0,1994-03-03,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1994,modele_F0.5,1994-03-03,62,False,1,1,0,1994-03-03,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1994,paysanne,1994-03-02,61,False,0,0,0,1994-03-03,-1.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1994,fixe,1994-03-01,60,False,0,0,0,1994-03-03,-2.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1995,modele_0.5,1995-03-12,71,False,0,0,0,1995-03-13,-1.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1995,modele_F0.5,1995-03-13,72,False,1,1,0,1995-03-13,0.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1995,paysanne,1995-03-12,71,False,0,0,0,1995-03-13,-1.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1995,fixe,1995-03-01,60,False,0,0,0,1995-03-13,-12.0,23,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1996,modele_0.5,1996-03-08,67,False,1,1,0,1996-03-08,0.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1996,modele_F0.5,1996-03-09,68,False,1,1,0,1996-03-08,1.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1996,paysanne,1996-03-06,65,False,0,0,0,1996-03-08,-2.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1996,fixe,1996-03-01,60,False,0,0,0,1996-03-08,-7.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1997,modele_0.5,1997-03-24,83,False,1,1,0,1997-03-24,0.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1997,modele_F0.5,1997-03-24,83,False,1,1,0,1997-03-24,0.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1997,paysanne,1997-03-24,83,False,1,1,0,1997-03-24,0.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1997,fixe,1997-03-01,60,False,0,0,1,1997-03-24,-23.0,17,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1998,modele_0.5,1998-04-06,96,False,1,1,0,1998-04-06,0.0,21,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1998,modele_F0.5,1998-04-08,98,False,1,1,0,1998-04-06,2.0,21,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1998,paysanne,1998-04-03,93,False,0,0,0,1998-04-06,-3.0,21,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1998,fixe,1998-03-01,60,False,0,0,1,1998-04-06,-36.0,21,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1999,modele_0.5,1999-03-16,75,False,1,1,0,1999-03-16,0.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1999,modele_F0.5,1999-03-16,75,False,1,1,0,1999-03-16,0.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1999,paysanne,1999-03-10,69,False,0,0,0,1999-03-16,-6.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,1999,fixe,1999-03-01,60,False,0,0,0,1999-03-16,-15.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2000,modele_0.5,2000-04-11,101,False,1,1,0,2000-04-11,0.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2000,modele_F0.5,2000-04-11,101,False,1,1,0,2000-04-11,0.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2000,paysanne,2000-03-26,85,False,0,0,0,2000-04-11,-16.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2000,fixe,2000-03-01,60,False,0,0,1,2000-04-11,-41.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2001,modele_0.5,2001-03-14,73,False,0,0,0,2001-03-16,-2.0,18,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2001,modele_F0.5,2001-03-16,75,False,1,1,0,2001-03-16,0.0,18,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2001,paysanne,2001-03-14,73,False,0,0,0,2001-03-16,-2.0,18,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2001,fixe,2001-03-01,60,False,0,0,0,2001-03-16,-15.0,18,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2002,modele_0.5,2002-03-03,62,False,0,0,0,2002-03-04,-1.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2002,modele_F0.5,2002-03-03,62,False,0,0,0,2002-03-04,-1.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2002,paysanne,2002-03-03,62,False,0,0,0,2002-03-04,-1.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2002,fixe,2002-03-01,60,False,0,0,0,2002-03-04,-3.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2003,modele_0.5,2003-04-07,97,False,0,0,0,2003-04-11,-4.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2003,modele_F0.5,2003-04-11,101,False,1,1,0,2003-04-11,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2003,paysanne,2003-03-25,84,False,0,0,0,2003-04-11,-17.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2003,fixe,2003-03-01,60,False,0,0,0,2003-04-11,-41.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2004,modele_0.5,2004-03-02,61,False,1,1,0,2004-03-02,0.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2004,modele_F0.5,2004-03-02,61,False,1,1,0,2004-03-02,0.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2004,paysanne,2004-03-01,60,False,0,0,0,2004-03-02,-1.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2004,fixe,2004-03-01,60,False,0,0,0,2004-03-02,-1.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2005,modele_0.5,2005-03-26,85,False,1,1,0,2005-03-26,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2005,modele_F0.5,2005-04-23,113,False,1,1,0,2005-03-26,28.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2005,paysanne,2005-03-02,61,False,0,0,1,2005-03-26,-24.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2005,fixe,2005-03-01,60,False,0,0,1,2005-03-26,-25.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2006,modele_0.5,2006-03-16,75,False,0,0,0,2006-03-31,-15.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2006,modele_F0.5,2006-03-16,75,False,0,0,0,2006-03-31,-15.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2006,paysanne,2006-03-03,62,False,0,0,0,2006-03-31,-28.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2006,fixe,2006-03-01,60,False,0,0,0,2006-03-31,-30.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2007,modele_0.5,2007-03-23,82,False,1,1,0,2007-03-23,0.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2007,modele_F0.5,2007-03-23,82,False,1,1,0,2007-03-23,0.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2007,paysanne,2007-03-22,81,False,0,0,0,2007-03-23,-1.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2007,fixe,2007-03-01,60,False,0,0,1,2007-03-23,-22.0,20,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2008,modele_0.5,2008-03-04,63,False,1,1,0,2008-03-04,0.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2008,modele_F0.5,2008-03-04,63,False,1,1,0,2008-03-04,0.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2008,paysanne,2008-03-03,62,False,0,0,0,2008-03-04,-1.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2008,fixe,2008-03-01,60,False,0,0,0,2008-03-04,-3.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2009,modele_0.5,2009-03-13,72,False,1,1,0,2009-03-13,0.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2009,modele_F0.5,2009-03-13,72,False,1,1,0,2009-03-13,0.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2009,paysanne,2009-03-12,71,False,0,0,0,2009-03-13,-1.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2009,fixe,2009-03-01,60,False,0,0,0,2009-03-13,-12.0,25,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2010,modele_0.5,2010-04-20,110,False,0,0,0,2010-04-22,-2.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2010,modele_F0.5,2010-04-24,114,False,1,1,0,2010-04-22,2.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2010,paysanne,2010-03-09,68,False,0,0,1,2010-04-22,-44.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2010,fixe,2010-03-01,60,False,0,0,1,2010-04-22,-52.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2011,modele_0.5,2011-03-01,60,False,1,1,0,2011-03-01,0.0,22,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2011,modele_F0.5,2011-03-01,60,False,1,1,0,2011-03-01,0.0,22,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2011,paysanne,2011-03-01,60,False,1,1,0,2011-03-01,0.0,22,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2011,fixe,2011-03-01,60,False,1,1,0,2011-03-01,0.0,22,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2012,modele_0.5,2012-03-06,65,False,0,0,1,2012-04-09,-34.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2012,modele_F0.5,2012-03-09,68,False,0,0,1,2012-04-09,-31.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2012,paysanne,2012-03-04,63,False,0,0,1,2012-04-09,-36.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2012,fixe,2012-03-01,60,False,0,0,1,2012-04-09,-39.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2013,modele_0.5,2013-03-03,62,False,1,1,0,2013-03-03,0.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2013,modele_F0.5,2013-03-15,74,False,1,1,0,2013-03-03,12.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2013,paysanne,2013-03-02,61,False,0,0,0,2013-03-03,-1.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2013,fixe,2013-03-01,60,False,0,0,0,2013-03-03,-2.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2014,modele_0.5,2014-04-10,100,False,1,1,0,2014-03-22,19.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2014,modele_F0.5,2014-04-10,100,False,1,1,0,2014-03-22,19.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2014,paysanne,2014-03-13,72,False,0,0,0,2014-03-22,-9.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,mais,2014,fixe,2014-03-01,60,False,0,0,0,2014-03-22,-21.0,16,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1980,modele_0.5,1980-06-01,152,False,0,0,0,1980-06-04,-3.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1980,modele_F0.5,1980-06-04,155,False,1,1,0,1980-06-04,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1980,paysanne,1980-06-01,152,False,0,0,0,1980-06-04,-3.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1980,fixe,1980-06-01,152,False,0,0,0,1980-06-04,-3.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1981,modele_0.5,1981-06-23,174,False,1,1,0,1981-06-23,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1981,modele_F0.5,1981-06-23,174,False,1,1,0,1981-06-23,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1981,paysanne,1981-06-07,158,False,0,0,0,1981-06-23,-16.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1981,fixe,1981-06-01,152,False,0,0,0,1981-06-23,-22.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1982,modele_0.5,1982-07-05,186,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1982,modele_F0.5,1982-07-05,186,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1982,paysanne,1982-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1982,fixe,1982-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1983,modele_0.5,1983-06-13,164,False,0,0,1,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1983,modele_F0.5,1983-07-05,186,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1983,paysanne,1983-06-02,153,False,0,0,1,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1983,fixe,1983-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1984,modele_0.5,1984-06-01,152,False,1,1,0,1984-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1984,modele_F0.5,1984-06-01,152,False,1,1,0,1984-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1984,paysanne,1984-06-01,152,False,1,1,0,1984-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1984,fixe,1984-06-01,152,False,1,1,0,1984-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1985,modele_0.5,1985-06-18,169,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1985,modele_F0.5,1985-07-05,186,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1985,paysanne,1985-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1985,fixe,1985-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1986,modele_0.5,1986-06-01,152,False,1,1,0,1986-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1986,modele_F0.5,1986-06-01,152,False,1,1,0,1986-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1986,paysanne,1986-06-01,152,False,1,1,0,1986-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1986,fixe,1986-06-01,152,False,1,1,0,1986-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1987,modele_0.5,1987-06-03,154,False,0,0,0,1987-06-06,-3.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1987,modele_F0.5,1987-06-06,157,False,1,1,0,1987-06-06,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1987,paysanne,1987-06-03,154,False,0,0,0,1987-06-06,-3.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1987,fixe,1987-06-01,152,False,0,0,0,1987-06-06,-5.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1988,modele_0.5,1988-06-01,152,False,0,0,0,1988-06-02,-1.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1988,modele_F0.5,1988-06-02,153,False,1,1,0,1988-06-02,0.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1988,paysanne,1988-06-01,152,False,0,0,0,1988-06-02,-1.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1988,fixe,1988-06-01,152,False,0,0,0,1988-06-02,-1.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1989,modele_0.5,1989-06-14,165,False,1,1,0,1989-06-14,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1989,modele_F0.5,1989-06-14,165,False,1,1,0,1989-06-14,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1989,paysanne,1989-06-07,158,False,0,0,0,1989-06-14,-7.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1989,fixe,1989-06-01,152,False,0,0,0,1989-06-14,-13.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1990,modele_0.5,1990-06-14,165,False,1,1,0,1990-06-14,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1990,modele_F0.5,1990-06-14,165,False,1,1,0,1990-06-14,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1990,paysanne,1990-06-14,165,False,1,1,0,1990-06-14,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1990,fixe,1990-06-01,152,False,0,0,0,1990-06-14,-13.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1991,modele_0.5,1991-06-01,152,False,1,1,0,1991-06-01,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1991,modele_F0.5,1991-06-02,153,False,1,1,0,1991-06-01,1.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1991,paysanne,1991-06-01,152,False,1,1,0,1991-06-01,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1991,fixe,1991-06-01,152,False,1,1,0,1991-06-01,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1992,modele_0.5,1992-06-08,159,False,1,1,0,1992-06-08,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1992,modele_F0.5,1992-06-08,159,False,1,1,0,1992-06-08,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1992,paysanne,1992-06-02,153,False,0,0,0,1992-06-08,-6.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1992,fixe,1992-06-01,152,False,0,0,0,1992-06-08,-7.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1993,modele_0.5,1993-06-10,161,False,0,0,0,1993-06-15,-5.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1993,modele_F0.5,1993-06-10,161,False,0,0,0,1993-06-15,-5.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1993,paysanne,1993-06-01,152,False,0,0,0,1993-06-15,-14.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1993,fixe,1993-06-01,152,False,0,0,0,1993-06-15,-14.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1994,modele_0.5,1994-07-05,186,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1994,modele_F0.5,1994-07-05,186,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1994,paysanne,1994-06-02,153,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1994,fixe,1994-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1995,modele_0.5,1995-06-07,158,False,1,1,0,1995-06-07,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1995,modele_F0.5,1995-06-07,158,False,1,1,0,1995-06-07,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1995,paysanne,1995-06-02,153,False,0,0,0,1995-06-07,-5.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1995,fixe,1995-06-01,152,False,0,0,0,1995-06-07,-6.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1996,modele_0.5,1996-06-11,162,False,0,0,0,1996-06-12,-1.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1996,modele_F0.5,1996-06-12,163,False,1,1,0,1996-06-12,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1996,paysanne,1996-06-04,155,False,0,0,0,1996-06-12,-8.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1996,fixe,1996-06-01,152,False,0,0,0,1996-06-12,-11.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1997,modele_0.5,1997-06-16,167,False,1,1,0,1997-06-16,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1997,modele_F0.5,1997-06-16,167,False,1,1,0,1997-06-16,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1997,paysanne,1997-06-11,162,False,0,0,0,1997-06-16,-5.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1997,fixe,1997-06-01,152,False,0,0,0,1997-06-16,-15.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1998,modele_0.5,1998-06-02,153,False,1,1,0,1998-06-02,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1998,modele_F0.5,1998-06-02,153,False,1,1,0,1998-06-02,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1998,paysanne,1998-06-02,153,False,1,1,0,1998-06-02,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1998,fixe,1998-06-01,152,False,0,0,0,1998-06-02,-1.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1999,modele_0.5,1999-06-19,170,False,1,1,0,1999-06-17,2.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1999,modele_F0.5,1999-06-19,170,False,1,1,0,1999-06-17,2.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1999,paysanne,1999-06-09,160,False,0,0,0,1999-06-17,-8.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,1999,fixe,1999-06-01,152,False,0,0,0,1999-06-17,-16.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2000,modele_0.5,2000-06-01,152,False,1,1,0,2000-06-01,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2000,modele_F0.5,2000-06-21,172,False,1,1,0,2000-06-01,20.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2000,paysanne,2000-06-01,152,False,1,1,0,2000-06-01,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2000,fixe,2000-06-01,152,False,1,1,0,2000-06-01,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2001,modele_0.5,2001-06-24,175,False,1,1,0,2001-06-24,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2001,modele_F0.5,2001-06-24,175,False,1,1,0,2001-06-24,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2001,paysanne,2001-06-06,157,False,0,0,1,2001-06-24,-18.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2001,fixe,2001-06-01,152,False,0,0,1,2001-06-24,-23.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2002,modele_0.5,2002-06-06,157,False,1,1,0,2002-06-06,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2002,modele_F0.5,2002-06-06,157,False,1,1,0,2002-06-06,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2002,paysanne,2002-06-03,154,False,0,0,0,2002-06-06,-3.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2002,fixe,2002-06-01,152,False,0,0,0,2002-06-06,-5.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2003,modele_0.5,2003-06-05,156,False,1,1,0,2003-06-05,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2003,modele_F0.5,2003-06-05,156,False,1,1,0,2003-06-05,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2003,paysanne,2003-06-02,153,False,0,0,0,2003-06-05,-3.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2003,fixe,2003-06-01,152,False,0,0,0,2003-06-05,-4.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2004,modele_0.5,2004-06-29,180,False,0,0,0,2004-07-01,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2004,modele_F0.5,2004-06-29,180,False,0,0,0,2004-07-01,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2004,paysanne,2004-06-10,161,False,0,0,0,2004-07-01,-21.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2004,fixe,2004-06-01,152,False,0,0,0,2004-07-01,-30.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2005,modele_0.5,2005-06-05,156,False,1,1,0,2005-06-05,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2005,modele_F0.5,2005-06-05,156,False,1,1,0,2005-06-05,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2005,paysanne,2005-06-01,152,False,0,0,0,2005-06-05,-4.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2005,fixe,2005-06-01,152,False,0,0,0,2005-06-05,-4.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2006,modele_0.5,2006-06-16,167,False,1,1,0,2006-06-16,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2006,modele_F0.5,2006-06-16,167,False,1,1,0,2006-06-16,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2006,paysanne,2006-06-02,153,False,0,0,0,2006-06-16,-14.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2006,fixe,2006-06-01,152,False,0,0,0,2006-06-16,-15.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2007,modele_0.5,2007-06-06,157,False,1,1,0,2007-06-06,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2007,modele_F0.5,2007-06-06,157,False,1,1,0,2007-06-06,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2007,paysanne,2007-06-05,156,False,0,0,0,2007-06-06,-1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2007,fixe,2007-06-01,152,False,0,0,0,2007-06-06,-5.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2008,modele_0.5,2008-06-13,164,False,0,0,0,2008-06-29,-16.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2008,modele_F0.5,2008-06-29,180,False,1,1,0,2008-06-29,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2008,paysanne,2008-06-13,164,False,0,0,0,2008-06-29,-16.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2008,fixe,2008-06-01,152,False,0,0,0,2008-06-29,-28.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2009,modele_0.5,2009-06-12,163,False,1,1,0,2009-06-12,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2009,modele_F0.5,2009-06-12,163,False,1,1,0,2009-06-12,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2009,paysanne,2009-06-12,163,False,1,1,0,2009-06-12,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2009,fixe,2009-06-01,152,False,0,0,0,2009-06-12,-11.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2010,modele_0.5,2010-06-09,160,False,1,1,0,2010-06-09,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2010,modele_F0.5,2010-06-09,160,False,1,1,0,2010-06-09,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2010,paysanne,2010-06-02,153,False,0,0,0,2010-06-09,-7.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2010,fixe,2010-06-01,152,False,0,0,0,2010-06-09,-8.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2011,modele_0.5,2011-06-24,175,False,0,0,0,2011-06-25,-1.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2011,modele_F0.5,2011-06-24,175,False,0,0,0,2011-06-25,-1.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2011,paysanne,2011-06-11,162,False,0,0,0,2011-06-25,-14.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2011,fixe,2011-06-01,152,False,0,0,0,2011-06-25,-24.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2012,modele_0.5,2012-06-02,153,False,0,0,0,2012-06-03,-1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2012,modele_F0.5,2012-06-02,153,False,0,0,0,2012-06-03,-1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2012,paysanne,2012-06-02,153,False,0,0,0,2012-06-03,-1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2012,fixe,2012-06-01,152,False,0,0,0,2012-06-03,-2.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2013,modele_0.5,2013-06-28,179,False,0,0,0,2013-06-29,-1.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2013,modele_F0.5,2013-06-29,180,False,1,1,0,2013-06-29,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2013,paysanne,2013-06-28,179,False,0,0,0,2013-06-29,-1.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2013,fixe,2013-06-01,152,False,0,0,1,2013-06-29,-28.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2014,modele_0.5,2014-06-05,156,False,1,1,0,2014-06-05,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2014,modele_F0.5,2014-06-05,156,False,1,1,0,2014-06-05,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2014,paysanne,2014-06-05,156,False,1,1,0,2014-06-05,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Bouaké,riz,2014,fixe,2014-06-01,152,False,0,0,0,2014-06-05,-4.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1980,modele_0.5,1980-05-24,144,False,1,1,0,1980-05-24,0.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1980,modele_F0.5,1980-05-29,149,False,1,1,0,1980-05-24,5.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1980,paysanne,1980-06-04,155,False,0,0,0,1980-05-24,11.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1980,fixe,1980-06-01,152,False,0,0,0,1980-05-24,8.0,12,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1981,modele_0.5,1981-05-22,142,False,1,1,0,1981-05-22,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1981,modele_F0.5,1981-07-05,186,False,1,1,0,1981-05-22,44.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1981,paysanne,1981-06-10,161,False,0,0,0,1981-05-22,19.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1981,fixe,1981-06-01,152,False,0,0,0,1981-05-22,10.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1982,modele_0.5,1982-06-02,153,False,0,0,0,1982-06-03,-1.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1982,modele_F0.5,1982-07-09,190,True,0,0,0,1982-06-03,36.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1982,paysanne,1982-06-01,152,False,0,0,0,1982-06-03,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1982,fixe,1982-06-01,152,False,0,0,0,1982-06-03,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1983,modele_0.5,1983-05-28,148,False,0,0,0,1983-06-20,-23.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1983,modele_F0.5,1983-06-20,171,False,1,1,0,1983-06-20,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1983,paysanne,1983-06-02,153,False,0,0,0,1983-06-20,-18.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1983,fixe,1983-06-01,152,False,0,0,0,1983-06-20,-19.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1984,modele_0.5,1984-05-21,141,False,1,1,0,1984-05-21,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1984,modele_F0.5,1984-05-22,142,False,1,1,0,1984-05-21,1.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1984,paysanne,1984-06-01,152,False,1,1,0,1984-05-21,11.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1984,fixe,1984-06-01,152,False,1,1,0,1984-05-21,11.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1985,modele_0.5,1985-06-17,168,False,1,1,0,1985-06-17,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1985,modele_F0.5,1985-06-28,179,False,0,0,0,1985-06-17,11.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1985,paysanne,1985-06-15,166,False,0,0,0,1985-06-17,-2.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1985,fixe,1985-06-01,152,False,0,0,0,1985-06-17,-16.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1986,modele_0.5,1986-06-01,152,False,1,1,0,1986-06-01,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1986,modele_F0.5,1986-06-26,177,False,1,1,0,1986-06-01,25.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1986,paysanne,1986-06-01,152,False,1,1,0,1986-06-01,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1986,fixe,1986-06-01,152,False,1,1,0,1986-06-01,0.0,9,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1987,modele_0.5,1987-07-09,190,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1987,modele_F0.5,1987-07-09,190,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1987,paysanne,1987-06-06,157,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1987,fixe,1987-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1988,modele_0.5,1988-06-01,152,False,1,1,0,1988-06-01,0.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1988,modele_F0.5,1988-06-02,153,False,1,1,0,1988-06-01,1.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1988,paysanne,1988-06-01,152,False,1,1,0,1988-06-01,0.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1988,fixe,1988-06-01,152,False,1,1,0,1988-06-01,0.0,10,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1989,modele_0.5,1989-06-14,165,False,1,1,0,1989-06-14,0.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1989,modele_F0.5,1989-06-29,180,False,1,1,0,1989-06-14,15.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1989,paysanne,1989-06-03,154,False,0,0,0,1989-06-14,-11.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1989,fixe,1989-06-01,152,False,0,0,0,1989-06-14,-13.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1990,modele_0.5,1990-06-01,152,False,1,1,0,1990-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1990,modele_F0.5,1990-06-25,176,False,1,1,0,1990-06-01,24.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1990,paysanne,1990-06-01,152,False,1,1,0,1990-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1990,fixe,1990-06-01,152,False,1,1,0,1990-06-01,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1991,modele_0.5,1991-05-25,145,False,1,1,0,1991-05-25,0.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1991,modele_F0.5,1991-05-30,150,False,1,1,0,1991-05-25,5.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1991,paysanne,1991-06-01,152,False,1,1,0,1991-05-25,7.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1991,fixe,1991-06-01,152,False,1,1,0,1991-05-25,7.0,11,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1992,modele_0.5,1992-05-25,145,False,1,1,0,1992-05-25,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1992,modele_F0.5,1992-05-27,147,False,1,1,0,1992-05-25,2.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1992,paysanne,1992-06-01,152,False,0,0,0,1992-05-25,7.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1992,fixe,1992-06-01,152,False,0,0,0,1992-05-25,7.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1993,modele_0.5,1993-07-09,190,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1993,modele_F0.5,1993-07-09,190,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1993,paysanne,1993-06-06,157,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1993,fixe,1993-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1994,modele_0.5,1994-05-22,142,False,1,1,0,1994-05-22,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1994,modele_F0.5,1994-07-03,184,False,1,1,0,1994-05-22,42.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1994,paysanne,1994-06-05,156,False,0,0,0,1994-05-22,14.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1994,fixe,1994-06-01,152,False,0,0,0,1994-05-22,10.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1995,modele_0.5,1995-06-06,157,False,1,1,0,1995-06-06,0.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1995,modele_F0.5,1995-06-21,172,False,1,1,0,1995-06-06,15.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1995,paysanne,1995-06-05,156,False,0,0,0,1995-06-06,-1.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1995,fixe,1995-06-01,152,False,0,0,0,1995-06-06,-5.0,13,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1996,modele_0.5,1996-05-28,148,False,1,1,0,1996-05-28,0.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1996,modele_F0.5,1996-06-06,157,False,1,1,0,1996-05-28,9.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1996,paysanne,1996-06-03,154,False,0,0,0,1996-05-28,6.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1996,fixe,1996-06-01,152,False,0,0,0,1996-05-28,4.0,14,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1997,modele_0.5,1997-06-12,163,False,1,1,0,1997-06-12,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1997,modele_F0.5,1997-06-13,164,False,1,1,0,1997-06-12,1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1997,paysanne,1997-06-11,162,False,0,0,0,1997-06-12,-1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1997,fixe,1997-06-01,152,False,0,0,0,1997-06-12,-11.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1998,modele_0.5,1998-06-15,166,False,1,1,0,1998-06-15,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1998,modele_F0.5,1998-06-15,166,False,1,1,0,1998-06-15,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1998,paysanne,1998-06-01,152,False,0,0,0,1998-06-15,-14.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1998,fixe,1998-06-01,152,False,0,0,0,1998-06-15,-14.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1999,modele_0.5,1999-06-20,171,False,1,1,0,1999-06-20,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1999,modele_F0.5,1999-06-28,179,False,1,1,0,1999-06-20,8.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1999,paysanne,1999-06-03,154,False,0,0,0,1999-06-20,-17.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,1999,fixe,1999-06-01,152,False,0,0,0,1999-06-20,-19.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2000,modele_0.5,2000-05-22,142,False,1,1,0,2000-05-22,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2000,modele_F0.5,2000-05-22,142,False,1,1,0,2000-05-22,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2000,paysanne,2000-06-05,156,False,0,0,0,2000-05-22,14.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2000,fixe,2000-06-01,152,False,0,0,0,2000-05-22,10.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2001,modele_0.5,2001-05-31,151,False,1,1,0,2001-05-31,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2001,modele_F0.5,2001-06-18,169,False,1,1,0,2001-05-31,18.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2001,paysanne,2001-06-09,160,False,0,0,0,2001-05-31,9.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2001,fixe,2001-06-01,152,False,0,0,0,2001-05-31,1.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2002,modele_0.5,2002-05-24,144,False,1,1,0,2002-05-24,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2002,modele_F0.5,2002-07-09,190,True,0,0,0,2002-05-24,46.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2002,paysanne,2002-06-03,154,False,0,0,0,2002-05-24,10.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2002,fixe,2002-06-01,152,False,0,0,0,2002-05-24,8.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2003,modele_0.5,2003-06-02,153,False,0,0,0,2003-06-26,-24.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2003,modele_F0.5,2003-06-26,177,False,1,1,0,2003-06-26,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2003,paysanne,2003-06-05,156,False,0,0,0,2003-06-26,-21.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2003,fixe,2003-06-01,152,False,0,0,0,2003-06-26,-25.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2004,modele_0.5,2004-07-04,185,False,0,0,0,2004-07-08,-4.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2004,modele_F0.5,2004-07-08,189,False,1,1,0,2004-07-08,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2004,paysanne,2004-06-03,154,False,0,0,1,2004-07-08,-35.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2004,fixe,2004-06-01,152,False,0,0,1,2004-07-08,-37.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2005,modele_0.5,2005-06-05,156,False,1,1,0,2005-06-05,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2005,modele_F0.5,2005-06-05,156,False,1,1,0,2005-06-05,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2005,paysanne,2005-06-04,155,False,0,0,0,2005-06-05,-1.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2005,fixe,2005-06-01,152,False,0,0,0,2005-06-05,-4.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2006,modele_0.5,2006-05-22,142,False,1,1,0,2006-05-22,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2006,modele_F0.5,2006-05-22,142,False,1,1,0,2006-05-22,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2006,paysanne,2006-06-12,163,False,0,0,0,2006-05-22,21.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2006,fixe,2006-06-01,152,False,0,0,0,2006-05-22,10.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2007,modele_0.5,2007-06-03,154,False,1,1,0,2007-06-03,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2007,modele_F0.5,2007-06-07,158,False,1,1,0,2007-06-03,4.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2007,paysanne,2007-06-02,153,False,0,0,0,2007-06-03,-1.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2007,fixe,2007-06-01,152,False,0,0,0,2007-06-03,-2.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2008,modele_0.5,2008-06-25,176,False,0,0,0,2008-06-26,-1.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2008,modele_F0.5,2008-06-26,177,False,1,1,0,2008-06-26,0.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2008,paysanne,2008-06-07,158,False,0,0,0,2008-06-26,-19.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2008,fixe,2008-06-01,152,False,0,0,0,2008-06-26,-25.0,8,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2009,modele_0.5,2009-06-20,171,False,1,1,0,2009-06-20,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2009,modele_F0.5,2009-07-09,190,True,0,0,0,2009-06-20,19.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2009,paysanne,2009-06-07,158,False,0,0,0,2009-06-20,-13.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2009,fixe,2009-06-01,152,False,0,0,0,2009-06-20,-19.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2010,modele_0.5,2010-05-22,142,False,1,1,0,2010-05-22,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2010,modele_F0.5,2010-05-24,144,False,1,1,0,2010-05-22,2.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2010,paysanne,2010-06-05,156,False,0,0,0,2010-05-22,14.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2010,fixe,2010-06-01,152,False,0,0,0,2010-05-22,10.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2011,modele_0.5,2011-05-23,143,False,1,1,0,2011-05-23,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2011,modele_F0.5,2011-07-01,182,False,1,1,0,2011-05-23,39.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2011,paysanne,2011-06-04,155,False,0,0,0,2011-05-23,12.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2011,fixe,2011-06-01,152,False,0,0,0,2011-05-23,9.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2012,modele_0.5,2012-05-21,141,False,1,1,0,2012-05-21,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2012,modele_F0.5,2012-05-21,141,False,1,1,0,2012-05-21,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2012,paysanne,2012-06-06,157,False,0,0,0,2012-05-21,16.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2012,fixe,2012-06-01,152,False,0,0,0,2012-05-21,11.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2013,modele_0.5,2013-06-28,179,False,1,1,0,2013-06-28,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2013,modele_F0.5,2013-06-28,179,False,1,1,0,2013-06-28,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2013,paysanne,2013-06-05,156,False,0,0,0,2013-06-28,-23.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2013,fixe,2013-06-01,152,False,0,0,0,2013-06-28,-27.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2014,modele_0.5,2014-06-06,157,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2014,modele_F0.5,2014-07-09,190,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2014,paysanne,2014-06-03,154,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,mais,2014,fixe,2014-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1980,modele_0.5,1980-06-04,155,False,0,0,0,1980-06-05,-1.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1980,modele_F0.5,1980-07-04,185,True,0,0,0,1980-06-05,29.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1980,paysanne,1980-06-04,155,False,0,0,0,1980-06-05,-1.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1980,fixe,1980-06-01,152,False,0,0,0,1980-06-05,-4.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1981,modele_0.5,1981-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1981,modele_F0.5,1981-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1981,paysanne,1981-06-10,161,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1981,fixe,1981-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1982,modele_0.5,1982-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1982,modele_F0.5,1982-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1982,paysanne,1982-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1982,fixe,1982-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1983,modele_0.5,1983-06-20,171,False,1,1,0,1983-06-20,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1983,modele_F0.5,1983-06-20,171,False,1,1,0,1983-06-20,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1983,paysanne,1983-06-02,153,False,0,0,0,1983-06-20,-18.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1983,fixe,1983-06-01,152,False,0,0,0,1983-06-20,-19.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1984,modele_0.5,1984-06-01,152,False,0,0,0,1984-06-03,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1984,modele_F0.5,1984-07-04,185,True,0,0,0,1984-06-03,31.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1984,paysanne,1984-06-01,152,False,0,0,0,1984-06-03,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1984,fixe,1984-06-01,152,False,0,0,0,1984-06-03,-2.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1985,modele_0.5,1985-06-28,179,False,0,0,0,1985-06-29,-1.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1985,modele_F0.5,1985-06-29,180,False,1,1,0,1985-06-29,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1985,paysanne,1985-06-15,166,False,0,0,0,1985-06-29,-14.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1985,fixe,1985-06-01,152,False,0,0,0,1985-06-29,-28.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1986,modele_0.5,1986-06-26,177,False,0,0,0,1986-06-27,-1.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1986,modele_F0.5,1986-06-26,177,False,0,0,0,1986-06-27,-1.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1986,paysanne,1986-06-01,152,False,0,0,0,1986-06-27,-26.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1986,fixe,1986-06-01,152,False,0,0,0,1986-06-27,-26.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1987,modele_0.5,1987-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1987,modele_F0.5,1987-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1987,paysanne,1987-06-06,157,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1987,fixe,1987-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1988,modele_0.5,1988-06-01,152,False,1,1,0,1988-06-01,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1988,modele_F0.5,1988-06-02,153,False,1,1,0,1988-06-01,1.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1988,paysanne,1988-06-01,152,False,1,1,0,1988-06-01,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1988,fixe,1988-06-01,152,False,1,1,0,1988-06-01,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1989,modele_0.5,1989-06-29,180,False,1,1,0,1989-06-29,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1989,modele_F0.5,1989-06-29,180,False,1,1,0,1989-06-29,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1989,paysanne,1989-06-03,154,False,0,0,0,1989-06-29,-26.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1989,fixe,1989-06-01,152,False,0,0,0,1989-06-29,-28.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1990,modele_0.5,1990-06-01,152,False,1,1,0,1990-06-01,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1990,modele_F0.5,1990-07-04,185,True,0,0,0,1990-06-01,33.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1990,paysanne,1990-06-01,152,False,1,1,0,1990-06-01,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1990,fixe,1990-06-01,152,False,1,1,0,1990-06-01,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1991,modele_0.5,1991-06-01,152,False,1,1,0,1991-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1991,modele_F0.5,1991-07-03,184,False,1,1,0,1991-06-01,32.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1991,paysanne,1991-06-01,152,False,1,1,0,1991-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1991,fixe,1991-06-01,152,False,1,1,0,1991-06-01,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1992,modele_0.5,1992-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1992,modele_F0.5,1992-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1992,paysanne,1992-06-01,152,False,0,0,1,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1992,fixe,1992-06-01,152,False,0,0,1,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1993,modele_0.5,1993-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1993,modele_F0.5,1993-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1993,paysanne,1993-06-06,157,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1993,fixe,1993-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1994,modele_0.5,1994-07-03,184,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1994,modele_F0.5,1994-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1994,paysanne,1994-06-05,156,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1994,fixe,1994-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1995,modele_0.5,1995-06-06,157,False,1,1,0,1995-06-06,0.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1995,modele_F0.5,1995-06-25,176,False,1,1,0,1995-06-06,19.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1995,paysanne,1995-06-05,156,False,0,0,0,1995-06-06,-1.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1995,fixe,1995-06-01,152,False,0,0,0,1995-06-06,-5.0,7,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1996,modele_0.5,1996-06-06,157,False,1,1,0,1996-06-06,0.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1996,modele_F0.5,1996-06-28,179,False,1,1,0,1996-06-06,22.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1996,paysanne,1996-06-03,154,False,0,0,0,1996-06-06,-3.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1996,fixe,1996-06-01,152,False,0,0,0,1996-06-06,-5.0,5,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1997,modele_0.5,1997-06-13,164,False,1,1,0,1997-06-13,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1997,modele_F0.5,1997-06-13,164,False,1,1,0,1997-06-13,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1997,paysanne,1997-06-11,162,False,0,0,0,1997-06-13,-2.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1997,fixe,1997-06-01,152,False,0,0,0,1997-06-13,-12.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1998,modele_0.5,1998-06-15,166,False,1,1,0,1998-06-15,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1998,modele_F0.5,1998-07-04,185,True,0,0,0,1998-06-15,19.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1998,paysanne,1998-06-01,152,False,0,0,0,1998-06-15,-14.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1998,fixe,1998-06-01,152,False,0,0,0,1998-06-15,-14.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1999,modele_0.5,1999-06-28,179,False,1,1,0,1999-06-28,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1999,modele_F0.5,1999-06-28,179,False,1,1,0,1999-06-28,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1999,paysanne,1999-06-03,154,False,0,0,0,1999-06-28,-25.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,1999,fixe,1999-06-01,152,False,0,0,0,1999-06-28,-27.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2000,modele_0.5,2000-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2000,modele_F0.5,2000-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2000,paysanne,2000-06-05,156,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2000,fixe,2000-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2001,modele_0.5,2001-06-18,169,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2001,modele_F0.5,2001-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2001,paysanne,2001-06-09,160,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2001,fixe,2001-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2002,modele_0.5,2002-06-04,155,False,1,1,0,2002-06-04,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2002,modele_F0.5,2002-07-04,185,True,0,0,0,2002-06-04,30.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2002,paysanne,2002-06-03,154,False,0,0,0,2002-06-04,-1.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2002,fixe,2002-06-01,152,False,0,0,0,2002-06-04,-3.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2003,modele_0.5,2003-06-26,177,False,1,1,0,2003-06-26,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2003,modele_F0.5,2003-06-26,177,False,1,1,0,2003-06-26,0.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2003,paysanne,2003-06-05,156,False,0,0,0,2003-06-26,-21.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2003,fixe,2003-06-01,152,False,0,0,0,2003-06-26,-25.0,3,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2004,modele_0.5,2004-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2004,modele_F0.5,2004-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2004,paysanne,2004-06-03,154,False,0,0,1,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2004,fixe,2004-06-01,152,False,0,0,1,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2005,modele_0.5,2005-06-05,156,False,1,1,0,2005-06-05,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2005,modele_F0.5,2005-06-05,156,False,1,1,0,2005-06-05,0.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2005,paysanne,2005-06-04,155,False,0,0,0,2005-06-05,-1.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2005,fixe,2005-06-01,152,False,0,0,0,2005-06-05,-4.0,6,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2006,modele_0.5,2006-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2006,modele_F0.5,2006-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2006,paysanne,2006-06-12,163,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2006,fixe,2006-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2007,modele_0.5,2007-06-07,158,False,1,1,0,2007-06-07,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2007,modele_F0.5,2007-06-07,158,False,1,1,0,2007-06-07,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2007,paysanne,2007-06-02,153,False,0,0,0,2007-06-07,-5.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2007,fixe,2007-06-01,152,False,0,0,0,2007-06-07,-6.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2008,modele_0.5,2008-06-26,177,False,1,1,0,2008-06-26,0.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2008,modele_F0.5,2008-06-29,180,False,1,1,0,2008-06-26,3.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2008,paysanne,2008-06-07,158,False,0,0,0,2008-06-26,-19.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2008,fixe,2008-06-01,152,False,0,0,0,2008-06-26,-25.0,4,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2009,modele_0.5,2009-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2009,modele_F0.5,2009-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2009,paysanne,2009-06-07,158,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2009,fixe,2009-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2010,modele_0.5,2010-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2010,modele_F0.5,2010-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2010,paysanne,2010-06-05,156,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2010,fixe,2010-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2011,modele_0.5,2011-06-09,160,False,1,1,0,2011-06-09,0.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2011,modele_F0.5,2011-07-04,185,True,0,0,0,2011-06-09,25.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2011,paysanne,2011-06-04,155,False,0,0,0,2011-06-09,-5.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2011,fixe,2011-06-01,152,False,0,0,0,2011-06-09,-8.0,1,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2012,modele_0.5,2012-06-07,158,False,1,1,0,2012-06-07,0.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2012,modele_F0.5,2012-06-29,180,False,0,0,0,2012-06-07,22.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2012,paysanne,2012-06-06,157,False,0,0,0,2012-06-07,-1.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2012,fixe,2012-06-01,152,False,0,0,0,2012-06-07,-6.0,2,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2013,modele_0.5,2013-06-28,179,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2013,modele_F0.5,2013-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2013,paysanne,2013-06-05,156,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2013,fixe,2013-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2014,modele_0.5,2014-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2014,modele_F0.5,2014-07-04,185,True,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2014,paysanne,2014-06-03,154,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"
+Korhogo,riz,2014,fixe,2014-06-01,152,False,0,0,0,,,0,"1980-2014 (apprentissage, modèle ajusté)"

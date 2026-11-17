@@ -1,0 +1,5 @@
+ville,culture,f1_reference,f1_degrade,perte_f1,mcc_reference,mcc_degrade,precision_degradee,rappel_degrade
+Bouaké,mais,0.611,0.398,-0.213,0.552,0.304,0.276,0.716
+Bouaké,riz,0.535,0.337,-0.198,0.496,0.291,0.232,0.616
+Korhogo,mais,0.658,0.603,-0.055,0.615,0.553,0.542,0.678
+Korhogo,riz,0.538,0.508,-0.03,0.505,0.471,0.509,0.507

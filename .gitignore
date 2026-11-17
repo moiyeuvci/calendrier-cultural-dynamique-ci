@@ -1,0 +1,31 @@
+# Environnement Python et caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Fichiers système et fichiers temporaires de bureautique
+.DS_Store
+Thumbs.db
+~$*
+
+# Mémoire, article et documents bureautiques : hors dépôt
+memoire/
+article/
+*.docx
+*.dotx
+*.pdf
+
+# Dossiers de travail locaux et anciennes versions : hors dépôt
+archives/
+audit_rd/
+essai_homogene/
+
+# Images de la page de garde du mémoire : hors dépôt
+logo_uvci.png
+page_garde_exem.png
+
+# Fichiers intermédiaires du téléchargement (notebook 01), supprimés en fin d'exécution
+data/raw/_ckpt_*.csv

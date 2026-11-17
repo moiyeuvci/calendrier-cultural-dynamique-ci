@@ -1,0 +1,13 @@
+ville,culture,ecart_de,ecart_C,pct_sans_imputation,pct_avec_imputation
+Bouaké,mais,observé 2015-2025,0.59,13.2,14.0
+Bouaké,riz,observé 2015-2025,0.59,7.5,6.0
+Bouaké,mais,MRI-AGCM3-2-S,0.4,13.2,18.3
+Bouaké,riz,MRI-AGCM3-2-S,0.4,7.5,7.9
+Bouaké,mais,EC-Earth3P-HR,0.38,13.2,18.5
+Bouaké,riz,EC-Earth3P-HR,0.38,7.5,8.2
+Korhogo,mais,observé 2015-2025,0.47,11.7,8.5
+Korhogo,riz,observé 2015-2025,0.47,6.6,4.6
+Korhogo,mais,MRI-AGCM3-2-S,0.38,11.7,9.9
+Korhogo,riz,MRI-AGCM3-2-S,0.38,6.6,5.1
+Korhogo,mais,EC-Earth3P-HR,0.26,11.7,10.0
+Korhogo,riz,EC-Earth3P-HR,0.26,6.6,5.3

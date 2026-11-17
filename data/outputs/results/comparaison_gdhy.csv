@@ -1,0 +1,13 @@
+culture,ville,maille_centre_lat,maille_centre_lon,annees_valides,r_rendement_annee,repere,pearson_r_anomalie,pearson_p
+maize,Bouaké,7.75,-5.25,36,0.86,premier_jour_favorable,-0.0,0.99
+maize,Bouaké,7.75,-5.25,36,0.86,nombre_jours_favorables,-0.2,0.234
+maize,Bouaké,7.75,-5.25,36,0.86,pluie_annuelle_mm,-0.28,0.103
+maize,Korhogo,9.25,-5.75,36,0.89,premier_jour_favorable,-0.03,0.842
+maize,Korhogo,9.25,-5.75,36,0.89,nombre_jours_favorables,0.01,0.969
+maize,Korhogo,9.25,-5.75,36,0.89,pluie_annuelle_mm,0.05,0.757
+rice,Bouaké,7.75,-5.25,36,0.81,premier_jour_favorable,0.23,0.169
+rice,Bouaké,7.75,-5.25,36,0.81,nombre_jours_favorables,-0.18,0.296
+rice,Bouaké,7.75,-5.25,36,0.81,pluie_annuelle_mm,-0.14,0.418
+rice,Korhogo,9.25,-5.75,36,0.91,premier_jour_favorable,0.17,0.31
+rice,Korhogo,9.25,-5.75,36,0.91,nombre_jours_favorables,-0.35,0.034
+rice,Korhogo,9.25,-5.75,36,0.91,pluie_annuelle_mm,-0.43,0.009

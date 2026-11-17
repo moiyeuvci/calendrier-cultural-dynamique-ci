@@ -1,0 +1,13 @@
+ville,culture,variante_humidite,jours_favorables_1980_2025,hausse_vs_regle_pct,part_favorables_test_pct,jaccard_avec_regle_1980_2025,rf_f1,climatologie_meilleur_seuil_f1,ecart_f1_rf_moins_climatologie_meilleur_seuil
+Bouaké,mais,sans condition,2681,0.3,13.5,0.997,0.613,0.428,0.185
+Bouaké,mais,"0,18",2679,0.2,13.4,0.998,0.615,0.429,0.187
+Bouaké,mais,regle (0.2),2674,0.0,13.4,1.0,0.611,0.429,0.182
+Bouaké,riz,sans condition,1591,0.4,8.1,0.996,0.53,0.352,0.178
+Bouaké,riz,"0,18",1591,0.4,8.1,0.996,0.53,0.352,0.178
+Bouaké,riz,regle (0.22),1585,0.0,8.0,1.0,0.535,0.356,0.179
+Korhogo,mais,sans condition,2171,8.6,11.9,0.921,0.654,0.557,0.097
+Korhogo,mais,"0,18",2080,4.1,11.3,0.961,0.657,0.562,0.095
+Korhogo,mais,regle (0.2),1999,0.0,10.8,1.0,0.658,0.564,0.094
+Korhogo,riz,sans condition,1350,7.5,7.5,0.93,0.562,0.431,0.131
+Korhogo,riz,"0,18",1330,5.9,7.4,0.944,0.556,0.436,0.12
+Korhogo,riz,regle (0.22),1256,0.0,7.0,1.0,0.538,0.434,0.104

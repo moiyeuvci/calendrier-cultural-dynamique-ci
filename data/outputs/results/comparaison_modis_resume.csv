@@ -1,0 +1,7 @@
+ville,repere_regle,n_annees,pearson_r,pearson_p,spearman_rho,spearman_p,ecart_median_greenup_moins_regle_j,ecart_p25_j,ecart_p75_j,ecart_absolu_moyen_j,annees_ecart_15j_ou_moins,annees_greenup_apres_regle,greenup_jour_median,regle_jour_median
+Bouaké,mais,23,0.533,0.0088,0.41,0.0519,0.5,-11.0,10.5,13.6,15,12,72.0,70.0
+Bouaké,riz,23,0.253,0.2434,0.274,0.2058,-35.0,-61.25,-8.5,39.1,8,2,72.0,102.0
+Bouaké,debut_saison,23,0.532,0.009,0.406,0.0545,0.5,-11.0,10.5,13.7,15,12,72.0,70.0
+Korhogo,mais,23,0.347,0.1051,0.328,0.1271,-18.0,-47.0,-1.5,28.4,8,5,100.0,117.0
+Korhogo,riz,23,0.057,0.7967,0.132,0.5475,-65.0,-92.5,-30.5,60.6,2,1,100.0,172.0
+Korhogo,debut_saison,23,0.29,0.1794,0.231,0.2896,-12.0,-24.0,1.0,20.7,10,7,100.0,108.0
