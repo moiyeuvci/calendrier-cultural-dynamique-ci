@@ -9,7 +9,7 @@ APLR) ou relit les données d'apprentissage 1983-2020 avec les mêmes fonctions.
 Chaque image reçoit en haut un titre court (dictionnaire TITRES). Format : 16 cm de large, 300 dpi,
 libellés en français, virgule décimale, mêmes couleurs dans tout le mémoire.
 
-Section du mémoire : chapitres 3 et 4 (Figures 1 à 15).
+Section du mémoire : chapitres 3 et 4, Annexe E (Figures 1 à 15).
 Entrées : data/raw/data_era5_complet.csv, data/raw/tamsat_v31/ (telecharger_tamsat.py) ;
           data/outputs/results/essai_final_*.csv (essai_final.py), exploratoire_*.csv
           (analyse_exploratoire_1983_2020.py), formes_aplr.csv et importances_aplr.csv
@@ -111,7 +111,7 @@ TITRES = {
     'fig06': 'Humidité du sol la veille des jours favorables',
     'fig07': 'Variables de la veille liées aux jours favorables',
     'fig08': 'Score F1 des sept approches, test 2021-2025',
-    'fig09': 'La forêt avec prévision ne bat que la climatologie',
+    'fig09': 'Seul écart prouvé : face à la climatologie',
     'fig10': 'La prévision GFS exagère les fortes pluies',
     'fig11': "Maïs : effet des quatre variables principales de l'APLR",
     'fig12': "Riz pluvial : effet de quatre variables de l'APLR",
@@ -190,10 +190,10 @@ for ax, v in zip(axes, VILLES):
             & (tend.indicateur == 'pluie annuelle (mm)')
             & (tend.periode == '1983-2020')
         ].iloc[0]
-        signif = lt['p_regression'] < 0.05
+        signif = lt['p_max_bonferroni'] < 0.05  # deux tests, correction de Bonferroni
         ax.plot(x, y.values, color=C_SOURCE[src], marker=mk, ms=3, lw=1.1)
         txt = f'{src}, tendance {fr(lt["pente"], "+.1f")} mm par an ' + (
-            '(nette, trait plein)' if signif else '(peut venir du hasard, tirets)'
+            '(significative, trait plein)' if signif else '(peut venir du hasard, tirets)'
         )
         ax.plot(
             x,
@@ -318,7 +318,15 @@ for ax, c, titre in zip(axes, ['mais', 'riz'], ['Maïs', 'Riz pluvial']):
     for y, (k, lab, fam) in zip(ys, COMP):
         r = b[(b.Culture == c) & (b['Approche 1'] == F) & (b['Approche 2'] == k)].iloc[0]
         val, lo, hi = r['dF1'], r['dF1 IC2.5'], r['dF1 IC97.5']
-        ax.barh(y, val, height=0.62, color=C_CULTURE[c], edgecolor='white', lw=0.5)
+        ax.barh(
+            y,
+            val,
+            height=0.62,
+            color=C_FAMILLE[fam],
+            hatch='///' if fam == 'clim' else None,
+            edgecolor='white',
+            lw=0.5,
+        )
         ax.plot([lo, hi], [y, y], color='#9A9A9A', lw=0.8)
         txt = '0,00' if abs(val) < 0.005 else fr(val, '+.2f')
         ax.text(
@@ -330,11 +338,11 @@ for ax, c, titre in zip(axes, ['mais', 'riz'], ['Maïs', 'Riz pluvial']):
             fontsize=8.5,
         )
         if lo > 0:
-            mention, coul, poids = 'gain prouvé', '#1E8449', 'bold'
+            mention, coul, poids = 'écart distinct de zéro', '#1E8449', 'bold'
         elif hi < 0:
-            mention, coul, poids = 'perte prouvée', '#C0392B', 'bold'
+            mention, coul, poids = 'écart distinct de zéro', '#C0392B', 'bold'
         else:
-            mention, coul, poids = 'différence non prouvée', GRIS, 'normal'
+            mention, coul, poids = 'écart non prouvé', GRIS, 'normal'
         ax.text(
             1.01,
             y,
@@ -487,7 +495,7 @@ for num, c in ((11, 'mais'), (12, 'riz')):
         if discret:
             ax.set_xticks(np.arange(0, x.max() + 1, 1 if x.max() <= 4 else 3))
     for ax in axes[:, 0]:
-        ax.set_ylabel('Effet sur le score (log-cote)')
+        ax.set_ylabel('Effet sur la prédiction (log-cote)')
         ax.text(
             0.02,
             0.97,
@@ -609,7 +617,7 @@ a1.scatter(
     color='#222222',
     s=40,
     lw=1.2,
-    label='jour favorable selon la cible seau',
+    label='jour favorable selon la cible réservoir',
 )
 a1.legend(loc='upper center', bbox_to_anchor=(0.5, -0.13), ncol=2, fontsize=8.5, handlelength=2)
 a1.set_ylim(0, 50)
