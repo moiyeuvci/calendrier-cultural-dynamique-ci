@@ -1,0 +1,21 @@
+Culture,Modèle,rang,terme,importance
+mais,commun,1,cum_obs_prev_mais,0.691747996312114
+mais,commun,2,pluie_2j,0.6831109679503289
+mais,commun,3,pluie_j1,0.20308725104159422
+mais,commun,4,cumul_annee,0.17808231093057492
+mais,commun,5,pp_jours_secs_9j,0.17588358869251103
+mais,commun,6,pp_9j,0.1466656982241735
+mais,commun,7,pluie_4j,0.13420292667702033
+mais,commun,8,pluie_7j,0.13239203102829578
+mais,commun,9,pp_j1,0.12219253710419188
+mais,commun,10,pluie_30j,0.10941466321063359
+riz,commun,1,jours_pluie_4j,2.3148245984056484
+riz,commun,2,pluie_4j,0.7018192888838278
+riz,commun,3,cum_obs_prev_riz,0.5139500375872582
+riz,commun,4,pluie_30j,0.495881927186308
+riz,commun,5,cumul_annee,0.43733414840104473
+riz,commun,6,pluie_4j & jours_pluie_4j,0.40382642202433483
+riz,commun,7,jours_pluie_4j & cum_obs_prev_riz,0.3441508637339531
+riz,commun,8,jour_sin & chaleur_riz_30j,0.32909277622642785
+riz,commun,9,clim_S_riz,0.325794936661495
+riz,commun,10,pluie_30j & cumul_annee,0.32301999520068925

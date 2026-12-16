@@ -1,0 +1,161 @@
+Culture,Ville,Année,Stratégie,date,sans_declenchement,faux_depart,cible_le_jour,delai_depuis_debut_saison,ecart_premier_jour_favorable
+mais,Bouaké,2021,(a) Climatologie,2021-05-31,True,False,True,91,85.0
+mais,Bouaké,2021,(b) Règle sur prévision brute,2021-03-07,False,False,True,6,0.0
+mais,Bouaké,2021,(c) Règle sans prévision réglée,2021-05-03,False,False,True,63,57.0
+mais,Bouaké,2021,(d) Règle avec prévision réglée,2021-04-17,False,False,False,47,41.0
+mais,Bouaké,2021,(e) Forêt aléatoire sans prévision,2021-05-04,False,False,True,64,58.0
+mais,Bouaké,2021,(f) Forêt aléatoire avec prévision,2021-05-04,False,False,True,64,58.0
+mais,Bouaké,2021,Pratique paysanne,2021-03-06,False,False,False,5,-1.0
+mais,Bouaké,2021,Calendrier fixe,2021-03-01,False,False,False,0,-6.0
+mais,Bouaké,2022,(a) Climatologie,2022-05-31,True,False,False,91,52.0
+mais,Bouaké,2022,(b) Règle sur prévision brute,2022-03-20,False,True,False,19,-20.0
+mais,Bouaké,2022,(c) Règle sans prévision réglée,2022-04-10,False,False,True,40,1.0
+mais,Bouaké,2022,(d) Règle avec prévision réglée,2022-04-07,False,False,False,37,-2.0
+mais,Bouaké,2022,(e) Forêt aléatoire sans prévision,2022-04-10,False,False,True,40,1.0
+mais,Bouaké,2022,(f) Forêt aléatoire avec prévision,2022-05-22,False,False,True,82,43.0
+mais,Bouaké,2022,Pratique paysanne,2022-03-15,False,True,False,14,-25.0
+mais,Bouaké,2022,Calendrier fixe,2022-03-01,False,False,False,0,-39.0
+mais,Bouaké,2023,(a) Climatologie,2023-05-31,True,False,False,91,87.0
+mais,Bouaké,2023,(b) Règle sur prévision brute,2023-03-06,False,False,True,5,1.0
+mais,Bouaké,2023,(c) Règle sans prévision réglée,2023-04-05,False,False,False,35,31.0
+mais,Bouaké,2023,(d) Règle avec prévision réglée,2023-04-04,False,False,False,34,30.0
+mais,Bouaké,2023,(e) Forêt aléatoire sans prévision,2023-04-27,False,False,True,57,53.0
+mais,Bouaké,2023,(f) Forêt aléatoire avec prévision,2023-04-27,False,False,True,57,53.0
+mais,Bouaké,2023,Pratique paysanne,2023-03-06,False,False,True,5,1.0
+mais,Bouaké,2023,Calendrier fixe,2023-03-01,False,False,False,0,-4.0
+mais,Bouaké,2024,(a) Climatologie,2024-05-30,True,False,False,91,88.0
+mais,Bouaké,2024,(b) Règle sur prévision brute,2024-03-04,False,False,True,4,1.0
+mais,Bouaké,2024,(c) Règle sans prévision réglée,2024-04-22,False,False,False,53,50.0
+mais,Bouaké,2024,(d) Règle avec prévision réglée,2024-04-09,False,False,False,40,37.0
+mais,Bouaké,2024,(e) Forêt aléatoire sans prévision,2024-03-04,False,False,True,4,1.0
+mais,Bouaké,2024,(f) Forêt aléatoire avec prévision,2024-03-04,False,False,True,4,1.0
+mais,Bouaké,2024,Pratique paysanne,2024-03-01,False,False,False,1,-2.0
+mais,Bouaké,2024,Calendrier fixe,2024-03-01,False,False,False,1,-2.0
+mais,Bouaké,2025,(a) Climatologie,2025-05-31,True,False,False,91,87.0
+mais,Bouaké,2025,(b) Règle sur prévision brute,2025-03-05,False,False,True,4,0.0
+mais,Bouaké,2025,(c) Règle sans prévision réglée,2025-04-12,False,False,True,42,38.0
+mais,Bouaké,2025,(d) Règle avec prévision réglée,2025-04-12,False,False,True,42,38.0
+mais,Bouaké,2025,(e) Forêt aléatoire sans prévision,2025-03-06,False,False,True,5,1.0
+mais,Bouaké,2025,(f) Forêt aléatoire avec prévision,2025-03-06,False,False,True,5,1.0
+mais,Bouaké,2025,Pratique paysanne,2025-03-02,False,False,False,1,-3.0
+mais,Bouaké,2025,Calendrier fixe,2025-03-01,False,False,False,0,-4.0
+mais,Korhogo,2021,(a) Climatologie,2021-06-20,False,False,False,30,30.0
+mais,Korhogo,2021,(b) Règle sur prévision brute,2021-05-22,False,False,True,1,1.0
+mais,Korhogo,2021,(c) Règle sans prévision réglée,2021-05-22,False,False,True,1,1.0
+mais,Korhogo,2021,(d) Règle avec prévision réglée,2021-05-22,False,False,True,1,1.0
+mais,Korhogo,2021,(e) Forêt aléatoire sans prévision,2021-06-11,False,False,True,21,21.0
+mais,Korhogo,2021,(f) Forêt aléatoire avec prévision,2021-06-11,False,False,True,21,21.0
+mais,Korhogo,2021,Pratique paysanne,2021-06-02,False,False,False,12,12.0
+mais,Korhogo,2021,Calendrier fixe,2021-06-01,False,False,False,11,11.0
+mais,Korhogo,2022,(a) Climatologie,2022-06-20,False,False,True,30,29.0
+mais,Korhogo,2022,(b) Règle sur prévision brute,2022-05-22,False,False,True,1,0.0
+mais,Korhogo,2022,(c) Règle sans prévision réglée,2022-05-23,False,False,True,2,1.0
+mais,Korhogo,2022,(d) Règle avec prévision réglée,2022-05-22,False,False,True,1,0.0
+mais,Korhogo,2022,(e) Forêt aléatoire sans prévision,2022-05-23,False,False,True,2,1.0
+mais,Korhogo,2022,(f) Forêt aléatoire avec prévision,2022-05-23,False,False,True,2,1.0
+mais,Korhogo,2022,Pratique paysanne,2022-06-04,False,False,False,14,13.0
+mais,Korhogo,2022,Calendrier fixe,2022-06-01,False,False,False,11,10.0
+mais,Korhogo,2023,(a) Climatologie,2023-06-20,False,False,True,30,29.0
+mais,Korhogo,2023,(b) Règle sur prévision brute,2023-05-23,False,False,True,2,1.0
+mais,Korhogo,2023,(c) Règle sans prévision réglée,2023-05-23,False,False,True,2,1.0
+mais,Korhogo,2023,(d) Règle avec prévision réglée,2023-05-23,False,False,True,2,1.0
+mais,Korhogo,2023,(e) Forêt aléatoire sans prévision,2023-05-23,False,False,True,2,1.0
+mais,Korhogo,2023,(f) Forêt aléatoire avec prévision,2023-05-23,False,False,True,2,1.0
+mais,Korhogo,2023,Pratique paysanne,2023-06-02,False,False,False,12,11.0
+mais,Korhogo,2023,Calendrier fixe,2023-06-01,False,False,False,11,10.0
+mais,Korhogo,2024,(a) Climatologie,2024-06-19,False,False,True,30,19.0
+mais,Korhogo,2024,(b) Règle sur prévision brute,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2024,(c) Règle sans prévision réglée,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2024,(d) Règle avec prévision réglée,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2024,(e) Forêt aléatoire sans prévision,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2024,(f) Forêt aléatoire avec prévision,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2024,Pratique paysanne,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2024,Calendrier fixe,2024-06-01,False,False,True,12,1.0
+mais,Korhogo,2025,(a) Climatologie,2025-06-20,False,False,False,30,7.0
+mais,Korhogo,2025,(b) Règle sur prévision brute,2025-05-24,False,False,False,3,-20.0
+mais,Korhogo,2025,(c) Règle sans prévision réglée,2025-06-14,False,False,True,24,1.0
+mais,Korhogo,2025,(d) Règle avec prévision réglée,2025-05-24,False,False,False,3,-20.0
+mais,Korhogo,2025,(e) Forêt aléatoire sans prévision,2025-06-14,False,False,True,24,1.0
+mais,Korhogo,2025,(f) Forêt aléatoire avec prévision,2025-06-14,False,False,True,24,1.0
+mais,Korhogo,2025,Pratique paysanne,2025-06-10,False,False,False,20,-3.0
+mais,Korhogo,2025,Calendrier fixe,2025-06-01,False,False,False,11,-12.0
+riz,Bouaké,2021,(a) Climatologie,2021-07-05,True,False,True,34,25.0
+riz,Bouaké,2021,(b) Règle sur prévision brute,2021-06-01,False,False,False,0,-9.0
+riz,Bouaké,2021,(c) Règle sans prévision réglée,2021-06-01,False,False,False,0,-9.0
+riz,Bouaké,2021,(d) Règle avec prévision réglée,2021-06-01,False,False,False,0,-9.0
+riz,Bouaké,2021,(e) Forêt aléatoire sans prévision,2021-06-10,False,False,True,9,0.0
+riz,Bouaké,2021,(f) Forêt aléatoire avec prévision,2021-06-11,False,False,True,10,1.0
+riz,Bouaké,2021,Pratique paysanne,2021-06-01,False,False,False,0,-9.0
+riz,Bouaké,2021,Calendrier fixe,2021-06-01,False,False,False,0,-9.0
+riz,Bouaké,2022,(a) Climatologie,2022-07-05,True,False,False,34,20.0
+riz,Bouaké,2022,(b) Règle sur prévision brute,2022-06-16,False,False,True,15,1.0
+riz,Bouaké,2022,(c) Règle sans prévision réglée,2022-06-16,False,False,True,15,1.0
+riz,Bouaké,2022,(d) Règle avec prévision réglée,2022-06-16,False,False,True,15,1.0
+riz,Bouaké,2022,(e) Forêt aléatoire sans prévision,2022-06-07,False,False,False,6,-8.0
+riz,Bouaké,2022,(f) Forêt aléatoire avec prévision,2022-06-16,False,False,True,15,1.0
+riz,Bouaké,2022,Pratique paysanne,2022-06-01,False,False,False,0,-14.0
+riz,Bouaké,2022,Calendrier fixe,2022-06-01,False,False,False,0,-14.0
+riz,Bouaké,2023,(a) Climatologie,2023-07-05,True,False,True,34,31.0
+riz,Bouaké,2023,(b) Règle sur prévision brute,2023-06-04,False,False,True,3,0.0
+riz,Bouaké,2023,(c) Règle sans prévision réglée,2023-06-05,False,False,True,4,1.0
+riz,Bouaké,2023,(d) Règle avec prévision réglée,2023-06-04,False,False,True,3,0.0
+riz,Bouaké,2023,(e) Forêt aléatoire sans prévision,2023-06-03,False,False,False,2,-1.0
+riz,Bouaké,2023,(f) Forêt aléatoire avec prévision,2023-06-04,False,False,True,3,0.0
+riz,Bouaké,2023,Pratique paysanne,2023-06-02,False,False,False,1,-2.0
+riz,Bouaké,2023,Calendrier fixe,2023-06-01,False,False,False,0,-3.0
+riz,Bouaké,2024,(a) Climatologie,2024-07-04,True,True,False,34,
+riz,Bouaké,2024,(b) Règle sur prévision brute,2024-06-08,False,False,False,8,
+riz,Bouaké,2024,(c) Règle sans prévision réglée,2024-06-19,False,True,False,19,
+riz,Bouaké,2024,(d) Règle avec prévision réglée,2024-06-08,False,False,False,8,
+riz,Bouaké,2024,(e) Forêt aléatoire sans prévision,2024-06-18,False,True,False,18,
+riz,Bouaké,2024,(f) Forêt aléatoire avec prévision,2024-06-19,False,True,False,19,
+riz,Bouaké,2024,Pratique paysanne,2024-06-01,False,False,False,1,
+riz,Bouaké,2024,Calendrier fixe,2024-06-01,False,False,False,1,
+riz,Bouaké,2025,(a) Climatologie,2025-07-05,True,True,False,34,28.0
+riz,Bouaké,2025,(b) Règle sur prévision brute,2025-06-08,False,False,True,7,1.0
+riz,Bouaké,2025,(c) Règle sans prévision réglée,2025-06-08,False,False,True,7,1.0
+riz,Bouaké,2025,(d) Règle avec prévision réglée,2025-06-08,False,False,True,7,1.0
+riz,Bouaké,2025,(e) Forêt aléatoire sans prévision,2025-06-08,False,False,True,7,1.0
+riz,Bouaké,2025,(f) Forêt aléatoire avec prévision,2025-06-08,False,False,True,7,1.0
+riz,Bouaké,2025,Pratique paysanne,2025-06-05,False,False,False,4,-2.0
+riz,Bouaké,2025,Calendrier fixe,2025-06-01,False,False,False,0,-6.0
+riz,Korhogo,2021,(a) Climatologie,2021-06-01,False,False,False,0,-2.0
+riz,Korhogo,2021,(b) Règle sur prévision brute,2021-06-05,False,False,False,4,2.0
+riz,Korhogo,2021,(c) Règle sans prévision réglée,2021-06-07,False,False,True,6,4.0
+riz,Korhogo,2021,(d) Règle avec prévision réglée,2021-06-05,False,False,False,4,2.0
+riz,Korhogo,2021,(e) Forêt aléatoire sans prévision,2021-06-04,False,False,False,3,1.0
+riz,Korhogo,2021,(f) Forêt aléatoire avec prévision,2021-06-07,False,False,True,6,4.0
+riz,Korhogo,2021,Pratique paysanne,2021-06-02,False,False,False,1,-1.0
+riz,Korhogo,2021,Calendrier fixe,2021-06-01,False,False,False,0,-2.0
+riz,Korhogo,2022,(a) Climatologie,2022-06-01,False,False,False,0,-5.0
+riz,Korhogo,2022,(b) Règle sur prévision brute,2022-06-05,False,False,False,4,-1.0
+riz,Korhogo,2022,(c) Règle sans prévision réglée,2022-06-14,False,False,True,13,8.0
+riz,Korhogo,2022,(d) Règle avec prévision réglée,2022-06-05,False,False,False,4,-1.0
+riz,Korhogo,2022,(e) Forêt aléatoire sans prévision,2022-06-07,False,False,False,6,1.0
+riz,Korhogo,2022,(f) Forêt aléatoire avec prévision,2022-06-07,False,False,False,6,1.0
+riz,Korhogo,2022,Pratique paysanne,2022-06-04,False,False,False,3,-2.0
+riz,Korhogo,2022,Calendrier fixe,2022-06-01,False,False,False,0,-5.0
+riz,Korhogo,2023,(a) Climatologie,2023-06-01,False,False,False,0,-3.0
+riz,Korhogo,2023,(b) Règle sur prévision brute,2023-06-03,False,False,False,2,-1.0
+riz,Korhogo,2023,(c) Règle sans prévision réglée,2023-06-05,False,False,True,4,1.0
+riz,Korhogo,2023,(d) Règle avec prévision réglée,2023-06-03,False,False,False,2,-1.0
+riz,Korhogo,2023,(e) Forêt aléatoire sans prévision,2023-06-05,False,False,True,4,1.0
+riz,Korhogo,2023,(f) Forêt aléatoire avec prévision,2023-06-05,False,False,True,4,1.0
+riz,Korhogo,2023,Pratique paysanne,2023-06-02,False,False,False,1,-2.0
+riz,Korhogo,2023,Calendrier fixe,2023-06-01,False,False,False,0,-3.0
+riz,Korhogo,2024,(a) Climatologie,2024-05-31,False,False,True,0,0.0
+riz,Korhogo,2024,(b) Règle sur prévision brute,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2024,(c) Règle sans prévision réglée,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2024,(d) Règle avec prévision réglée,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2024,(e) Forêt aléatoire sans prévision,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2024,(f) Forêt aléatoire avec prévision,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2024,Pratique paysanne,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2024,Calendrier fixe,2024-06-01,False,False,True,1,1.0
+riz,Korhogo,2025,(a) Climatologie,2025-06-01,False,False,False,0,-8.0
+riz,Korhogo,2025,(b) Règle sur prévision brute,2025-06-10,False,False,True,9,1.0
+riz,Korhogo,2025,(c) Règle sans prévision réglée,2025-06-14,False,False,True,13,5.0
+riz,Korhogo,2025,(d) Règle avec prévision réglée,2025-06-10,False,False,True,9,1.0
+riz,Korhogo,2025,(e) Forêt aléatoire sans prévision,2025-06-10,False,False,True,9,1.0
+riz,Korhogo,2025,(f) Forêt aléatoire avec prévision,2025-06-10,False,False,True,9,1.0
+riz,Korhogo,2025,Pratique paysanne,2025-06-10,False,False,True,9,1.0
+riz,Korhogo,2025,Calendrier fixe,2025-06-01,False,False,False,0,-8.0

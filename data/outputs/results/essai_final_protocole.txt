@@ -1,0 +1,8 @@
+2026-12-16 14:07:36 GMT | mode reel | découpage principal | apprentissage 2015-2020 | test 2021-2025
+  SHA-256 essai_version_B.py : 0584466040b48d8b4da167c71b0811af48eab5575538241c2dc63accc154f558
+  SHA-256 prévisions : 73326f419dcd7e977722c0e9447fc954af59421e276db40eef2ba665a6fbd6f6
+  meilleur modèle avec prévision (choisi sur l'apprentissage) : {'mais': 'Forêt aléatoire', 'riz': 'Forêt aléatoire'}
+  meilleur modèle glassbox avec prévision : {'mais': 'APLR', 'riz': 'APLR'}
+  saisons retenues (jour de l'année) : {('Bouaké', 'mais'): (60, 151), ('Bouaké', 'riz'): (152, 186), ('Korhogo', 'mais'): (141, 190), ('Korhogo', 'riz'): (152, 185)}
+  convention : décision le jour J à 06 h UTC ; pluie TAMSAT (cumul 06 h-06 h UTC) connue jusqu'au jour J-1 complet ; ERA5 jusqu'à J-1 ; run GFS 00 h UTC émis le jour J-1 (disponible vers 03-04 h UTC le jour J-1), échéances 2 à 10 (date_valide J..J+8) ; repli si une de ces échéances manque : run de J-2, échéances 3 à 11 ; jamais le run de J ; échéances 11-16 non utilisées (absentes avant le 13/06/2019) ; échéance manquante = absente (jamais 0) ; pas d'indicatrice de version GFS (apprentissage v12-v15, test v15 jusqu'au 22/03/2021 puis v16) ; marge delta = 0.05 de F1 pour les hypothèses d'interprétabilité et de généralisation ; bootstrap par année : 500 tirages partout (graine 12345) ; H2 : F1 de chaque année de test (saison) au-dessus de celui de la climatologie et F1 de test (saison) dans la plage des F1 des 5 blocs de validation
+  passage unique sur le test : après cette ligne

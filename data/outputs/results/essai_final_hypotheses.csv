@@ -1,0 +1,69 @@
+Hypothèse,Culture,Ville,comparaison,dF1,IC2.5,IC97.5,retenue
+H1 performance,mais,Bouaké,(f) Forêt aléatoire avec prévision - (b) Règle sur prévision brute,-0.015270604087132267,-0.14471514929474266,0.09501523067096834,False
+H1 performance,mais,Bouaké,(f) Forêt aléatoire avec prévision - (c) Règle sans prévision réglée,-0.03059953744885252,-0.17726648351648353,0.07890265756321341,False
+H1 performance,mais,Bouaké,(f) Forêt aléatoire avec prévision - (c') Règle sans prévision réglée 1983-2020,-0.01894763794648574,-0.16176470588235292,0.06516007532956686,False
+H1 performance,mais,Bouaké,(f) Forêt aléatoire avec prévision - (d) Règle avec prévision réglée,0.018435539623607722,-0.1472754050073638,0.13506493506493505,False
+H1' apport de la prévision,mais,Bouaké,(f) Forêt aléatoire avec prévision - (e) Forêt aléatoire sans prévision,-0.03904109589041099,-0.16359616801768606,0.030555555555555558,False
+H1 performance,mais,Bouaké,(f) Forêt aléatoire avec prévision - (a) Climatologie,0.410958904109589,0.28059375000000003,0.5454545454545454,True
+H1' apport de la prévision,mais,Bouaké,(f) Forêt aléatoire avec prévision - (e') Forêt aléatoire sans prévision 1983-2020,-0.10755961440892947,-0.21728571428571428,-0.018181818181818188,False
+H3 interprétabilité,mais,Bouaké,(f) APLR avec prévision - (f) Forêt aléatoire avec prévision,0.057126202273389715,-0.01520467836257311,0.1737451737451738,True
+H1 performance,mais,Korhogo,(f) Forêt aléatoire avec prévision - (b) Règle sur prévision brute,-0.03830871115639323,-0.08764863828154967,0.013640984801427444,False
+H1 performance,mais,Korhogo,(f) Forêt aléatoire avec prévision - (c) Règle sans prévision réglée,-0.010099823840281852,-0.030078614560783867,0.0,False
+H1 performance,mais,Korhogo,(f) Forêt aléatoire avec prévision - (c') Règle sans prévision réglée 1983-2020,-0.028959276018099556,-0.0926342710997442,0.02098671405602104,False
+H1 performance,mais,Korhogo,(f) Forêt aléatoire avec prévision - (d) Règle avec prévision réglée,-0.03830871115639323,-0.08764863828154967,0.013640984801427444,False
+H1' apport de la prévision,mais,Korhogo,(f) Forêt aléatoire avec prévision - (e) Forêt aléatoire sans prévision,0.01978021978021982,0.004766949152542388,0.03541349568746832,True
+H1 performance,mais,Korhogo,(f) Forêt aléatoire avec prévision - (a) Climatologie,0.13247863247863256,0.07513345773915632,0.19920326497218585,True
+H1' apport de la prévision,mais,Korhogo,(f) Forêt aléatoire avec prévision - (e') Forêt aléatoire sans prévision 1983-2020,0.015052573325954666,-0.0210280373831776,0.033085403284078774,False
+H3 interprétabilité,mais,Korhogo,(f) APLR avec prévision - (f) Forêt aléatoire avec prévision,0.016954474097331196,-0.02395946086501178,0.07503290917068894,True
+H1 performance,mais,Deux sites,(f) Forêt aléatoire avec prévision - (b) Règle sur prévision brute,-0.00479979790324625,-0.04756555101002602,0.03131782945736428,False
+H1 performance,mais,Deux sites,(f) Forêt aléatoire avec prévision - (c) Règle sans prévision réglée,-0.014873057976506288,-0.054973633225163604,0.03220096577201056,False
+H1 performance,mais,Deux sites,(f) Forêt aléatoire avec prévision - (c') Règle sans prévision réglée 1983-2020,-0.011026904130352455,-0.06309600557119134,0.04588303193535981,False
+H1 performance,mais,Deux sites,(f) Forêt aléatoire avec prévision - (d) Règle avec prévision réglée,-0.00011456065986947817,-0.04417110587804929,0.04116166625309187,False
+H1' apport de la prévision,mais,Deux sites,(f) Forêt aléatoire avec prévision - (e) Forêt aléatoire sans prévision,-0.0005373936408419322,-0.026506721271852416,0.02588630165722683,False
+H1 performance,mais,Deux sites,(f) Forêt aléatoire avec prévision - (a) Climatologie,0.16425951158159519,0.12431046538730484,0.20157536698890077,True
+H1' apport de la prévision,mais,Deux sites,(f) Forêt aléatoire avec prévision - (e') Forêt aléatoire sans prévision 1983-2020,-0.02781012091356927,-0.06319192406577004,0.009186784213561783,False
+H3 interprétabilité,mais,Deux sites,(f) APLR avec prévision - (f) Forêt aléatoire avec prévision,0.024528340453365494,0.006220255489688631,0.04246931453962704,True
+H1 performance,riz,Bouaké,(f) Forêt aléatoire avec prévision - (b) Règle sur prévision brute,0.012450481041312966,-0.04238532110091753,0.05280528052805278,False
+H1 performance,riz,Bouaké,(f) Forêt aléatoire avec prévision - (c) Règle sans prévision réglée,-0.008325899494498912,-0.03525641025641024,0.006804891015417369,False
+H1 performance,riz,Bouaké,(f) Forêt aléatoire avec prévision - (c') Règle sans prévision réglée 1983-2020,-0.008203963145273274,-0.08702408702408704,0.09738372093023256,False
+H1 performance,riz,Bouaké,(f) Forêt aléatoire avec prévision - (d) Règle avec prévision réglée,0.09351639969488945,-0.0024691358024692134,0.2150537634408602,False
+H1' apport de la prévision,riz,Bouaké,(f) Forêt aléatoire avec prévision - (e) Forêt aléatoire sans prévision,-0.033015609890868935,-0.0862745098039216,0.027192646275623625,False
+H1 performance,riz,Bouaké,(f) Forêt aléatoire avec prévision - (a) Climatologie,0.7543859649122807,0.5671641791044776,0.8521739130434782,True
+H1' apport de la prévision,riz,Bouaké,(f) Forêt aléatoire avec prévision - (e') Forêt aléatoire sans prévision 1983-2020,-0.026864035087719285,-0.07897271268057782,0.03633947018463915,False
+H3 interprétabilité,riz,Bouaké,(f) APLR avec prévision - (f) Forêt aléatoire avec prévision,0.02173343807279393,-0.08057307789240356,0.096045197740113,False
+H1 performance,riz,Korhogo,(f) Forêt aléatoire avec prévision - (b) Règle sur prévision brute,-0.012612014603385346,-0.08136886709054572,0.046074074074074045,False
+H1 performance,riz,Korhogo,(f) Forêt aléatoire avec prévision - (c) Règle sans prévision réglée,0.05327066196631414,0.022952295229522912,0.07988721804511284,True
+H1 performance,riz,Korhogo,(f) Forêt aléatoire avec prévision - (c') Règle sans prévision réglée 1983-2020,-0.03540372670807457,-0.10867908897720036,0.04158953474021965,False
+H1 performance,riz,Korhogo,(f) Forêt aléatoire avec prévision - (d) Règle avec prévision réglée,-0.0013377926421405117,-0.05328996270439737,0.046074074074074045,False
+H1' apport de la prévision,riz,Korhogo,(f) Forêt aléatoire avec prévision - (e) Forêt aléatoire sans prévision,-0.03210702341137128,-0.09638118645985189,0.031183368869936112,False
+H1 performance,riz,Korhogo,(f) Forêt aléatoire avec prévision - (a) Climatologie,0.05327066196631414,-0.050236689795603015,0.16835685412382106,False
+H1' apport de la prévision,riz,Korhogo,(f) Forêt aléatoire avec prévision - (e') Forêt aléatoire sans prévision 1983-2020,-0.0020703933747412417,-0.045174526807634424,0.04224616829996828,False
+H3 interprétabilité,riz,Korhogo,(f) APLR avec prévision - (f) Forêt aléatoire avec prévision,0.07690032534753033,-0.03506698187549251,0.17818493517625633,True
+H1 performance,riz,Deux sites,(f) Forêt aléatoire avec prévision - (b) Règle sur prévision brute,0.002260467505779684,-0.05989583333333337,0.04347278690553544,False
+H1 performance,riz,Deux sites,(f) Forêt aléatoire avec prévision - (c) Règle sans prévision réglée,0.017467248908296984,-0.007006238389691789,0.0449438202247191,False
+H1 performance,riz,Deux sites,(f) Forêt aléatoire avec prévision - (c') Règle sans prévision réglée 1983-2020,-0.021943622732466195,-0.08063450099140779,0.0494864082628681,False
+H1 performance,riz,Deux sites,(f) Forêt aléatoire avec prévision - (d) Règle avec prévision réglée,0.04979948311202209,-0.016210739614994862,0.11711711711711714,False
+H1' apport de la prévision,riz,Deux sites,(f) Forêt aléatoire avec prévision - (e) Forêt aléatoire sans prévision,-0.03170611523626654,-0.0813648293963255,0.016572950577093848,False
+H1 performance,riz,Deux sites,(f) Forêt aléatoire avec prévision - (a) Climatologie,0.26876025891170374,0.12908383431825896,0.4111849390919158,True
+H1' apport de la prévision,riz,Deux sites,(f) Forêt aléatoire avec prévision - (e') Forêt aléatoire sans prévision 1983-2020,-0.01598872193377565,-0.04507683176152477,0.025335773482532884,False
+H3 interprétabilité,riz,Deux sites,(f) APLR avec prévision - (f) Forêt aléatoire avec prévision,0.04571943619947472,-0.023159636062861866,0.10737489303711223,True
+H4 généralisation,mais,Bouaké -> Korhogo,Forêt aléatoire sans prévision transféré - local,0.03799451625538586,-0.0033981691991865053,0.07883107626514607,True
+H4 généralisation,mais,Korhogo -> Bouaké,Forêt aléatoire sans prévision transféré - local,-0.12620260328239957,-0.17938200710965274,-0.09884581237052387,False
+H4 généralisation,mais,Bouaké -> Korhogo,Forêt aléatoire avec prévision transféré - local,0.004688832054560943,-0.04371584699453546,0.04944426283099057,True
+H4 généralisation,mais,Korhogo -> Bouaké,Forêt aléatoire avec prévision transféré - local,-0.1395499433381901,-0.2866106122896511,-0.05813616610333172,False
+H4 généralisation,riz,Bouaké -> Korhogo,Forêt aléatoire sans prévision transféré - local,0.014051522248243575,-0.05320298430666326,0.08011883210323545,False
+H4 généralisation,riz,Korhogo -> Bouaké,Forêt aléatoire sans prévision transféré - local,0.08676463212799046,0.013733071630952498,0.15927834098542493,True
+H4 généralisation,riz,Bouaké -> Korhogo,Forêt aléatoire avec prévision transféré - local,0.051885369532428394,-0.009638554216867434,0.11895604752081652,True
+H4 généralisation,riz,Korhogo -> Bouaké,Forêt aléatoire avec prévision transféré - local,0.10278048252731797,0.0034923060133144057,0.22514374361225636,True
+H2 robustesse,mais,Bouaké,(f) Forêt aléatoire avec prévision,,,,True
+H2 robustesse,mais,Korhogo,(f) Forêt aléatoire avec prévision,,,,True
+H2 robustesse,mais,Deux sites,(f) Forêt aléatoire avec prévision,,,,True
+H2 robustesse,mais,Bouaké,(e) Forêt aléatoire sans prévision,,,,True
+H2 robustesse,mais,Korhogo,(e) Forêt aléatoire sans prévision,,,,False
+H2 robustesse,mais,Deux sites,(e) Forêt aléatoire sans prévision,,,,True
+H2 robustesse,riz,Bouaké,(f) Forêt aléatoire avec prévision,,,,False
+H2 robustesse,riz,Korhogo,(f) Forêt aléatoire avec prévision,,,,False
+H2 robustesse,riz,Deux sites,(f) Forêt aléatoire avec prévision,,,,True
+H2 robustesse,riz,Bouaké,(e) Forêt aléatoire sans prévision,,,,False
+H2 robustesse,riz,Korhogo,(e) Forêt aléatoire sans prévision,,,,False
+H2 robustesse,riz,Deux sites,(e) Forêt aléatoire sans prévision,,,,False

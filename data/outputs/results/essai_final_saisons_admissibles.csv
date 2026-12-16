@@ -1,0 +1,5 @@
+Ville,Culture,saison CNRA (mémoire),années matures au dernier jour (TAMSAT),années matures au dernier jour (ERA5),saison retenue,fin des pluies médiane TAMSAT,fin des pluies médiane ERA5,fenêtre de démarrage P10-P90,démarrage médian
+Bouaké,mais,01/03-31/05,38/38,38/38,01/03-31/05,16/11,26/11,24/02-16/04,31/03
+Bouaké,riz,01/06-05/07,38/38,38/38,01/06-05/07,16/11,26/11,28/02-25/04,01/04
+Korhogo,mais,21/05-09/07,35/38,33/38,21/05-09/07,05/11,01/11,21/03-14/05,30/04
+Korhogo,riz,01/06-04/07,35/38,33/38,01/06-04/07,05/11,01/11,29/03-13/05,23/04

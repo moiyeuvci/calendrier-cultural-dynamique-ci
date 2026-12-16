@@ -1,0 +1,321 @@
+Culture,Approche,Année,Périmètre,jours fav,F1
+mais,(a) Climatologie,2021,saison,24,0.4090909090909091
+mais,(a) Climatologie,2021,toutes dates,108,0.5
+mais,(a) Climatologie,2022,saison,31,0.43137254901960786
+mais,(a) Climatologie,2022,toutes dates,112,0.5079365079365079
+mais,(a) Climatologie,2023,saison,29,0.40816326530612246
+mais,(a) Climatologie,2023,toutes dates,105,0.5387755102040817
+mais,(a) Climatologie,2024,saison,28,0.5416666666666666
+mais,(a) Climatologie,2024,toutes dates,90,0.5739130434782609
+mais,(a) Climatologie,2025,saison,23,0.27906976744186046
+mais,(a) Climatologie,2025,toutes dates,81,0.416289592760181
+mais,(b) Règle sur prévision brute,2021,saison,24,0.6666666666666666
+mais,(b) Règle sur prévision brute,2021,toutes dates,108,0.7085201793721974
+mais,(b) Règle sur prévision brute,2022,saison,31,0.5901639344262295
+mais,(b) Règle sur prévision brute,2022,toutes dates,112,0.7124463519313304
+mais,(b) Règle sur prévision brute,2023,saison,29,0.5573770491803278
+mais,(b) Règle sur prévision brute,2023,toutes dates,105,0.7090909090909091
+mais,(b) Règle sur prévision brute,2024,saison,28,0.6071428571428571
+mais,(b) Règle sur prévision brute,2024,toutes dates,90,0.6701030927835051
+mais,(b) Règle sur prévision brute,2025,saison,23,0.5106382978723404
+mais,(b) Règle sur prévision brute,2025,toutes dates,81,0.5868263473053892
+mais,(c) Règle sans prévision réglée,2021,saison,24,0.65
+mais,(c) Règle sans prévision réglée,2021,toutes dates,108,0.73224043715847
+mais,(c) Règle sans prévision réglée,2022,saison,31,0.6382978723404256
+mais,(c) Règle sans prévision réglée,2022,toutes dates,112,0.6813186813186813
+mais,(c) Règle sans prévision réglée,2023,saison,29,0.5454545454545454
+mais,(c) Règle sans prévision réglée,2023,toutes dates,105,0.6742857142857143
+mais,(c) Règle sans prévision réglée,2024,saison,28,0.6511627906976745
+mais,(c) Règle sans prévision réglée,2024,toutes dates,90,0.6754966887417219
+mais,(c) Règle sans prévision réglée,2025,saison,23,0.47058823529411764
+mais,(c) Règle sans prévision réglée,2025,toutes dates,81,0.6
+mais,(c') Règle sans prévision réglée 1983-2020,2021,saison,24,0.5957446808510638
+mais,(c') Règle sans prévision réglée 1983-2020,2021,toutes dates,108,0.7169811320754716
+mais,(c') Règle sans prévision réglée 1983-2020,2022,saison,31,0.6666666666666666
+mais,(c') Règle sans prévision réglée 1983-2020,2022,toutes dates,112,0.7123287671232876
+mais,(c') Règle sans prévision réglée 1983-2020,2023,saison,29,0.6545454545454545
+mais,(c') Règle sans prévision réglée 1983-2020,2023,toutes dates,105,0.7219512195121951
+mais,(c') Règle sans prévision réglée 1983-2020,2024,saison,28,0.5925925925925926
+mais,(c') Règle sans prévision réglée 1983-2020,2024,toutes dates,90,0.6298342541436464
+mais,(c') Règle sans prévision réglée 1983-2020,2025,saison,23,0.4090909090909091
+mais,(c') Règle sans prévision réglée 1983-2020,2025,toutes dates,81,0.5569620253164557
+mais,(d) Règle avec prévision réglée,2021,saison,24,0.6666666666666666
+mais,(d) Règle avec prévision réglée,2021,toutes dates,108,0.7255813953488373
+mais,(d) Règle avec prévision réglée,2022,saison,31,0.6
+mais,(d) Règle avec prévision réglée,2022,toutes dates,112,0.7136563876651982
+mais,(d) Règle avec prévision réglée,2023,saison,29,0.5423728813559322
+mais,(d) Règle avec prévision réglée,2023,toutes dates,105,0.7064220183486238
+mais,(d) Règle avec prévision réglée,2024,saison,28,0.6274509803921569
+mais,(d) Règle avec prévision réglée,2024,toutes dates,90,0.6847826086956522
+mais,(d) Règle avec prévision réglée,2025,saison,23,0.46511627906976744
+mais,(d) Règle avec prévision réglée,2025,toutes dates,81,0.5822784810126582
+mais,(e) Régression logistique sans prévision,2021,saison,24,0.5652173913043478
+mais,(e) Régression logistique sans prévision,2021,toutes dates,108,0.728110599078341
+mais,(e) Régression logistique sans prévision,2022,saison,31,0.6428571428571429
+mais,(e) Régression logistique sans prévision,2022,toutes dates,112,0.7203791469194313
+mais,(e) Régression logistique sans prévision,2023,saison,29,0.6923076923076923
+mais,(e) Régression logistique sans prévision,2023,toutes dates,105,0.7307692307692307
+mais,(e) Régression logistique sans prévision,2024,saison,28,0.6363636363636364
+mais,(e) Régression logistique sans prévision,2024,toutes dates,90,0.6748466257668712
+mais,(e) Régression logistique sans prévision,2025,saison,23,0.5714285714285714
+mais,(e) Régression logistique sans prévision,2025,toutes dates,81,0.5866666666666667
+mais,(e) Arbre de décision sans prévision,2021,saison,24,0.6222222222222222
+mais,(e) Arbre de décision sans prévision,2021,toutes dates,108,0.7142857142857143
+mais,(e) Arbre de décision sans prévision,2022,saison,31,0.6037735849056604
+mais,(e) Arbre de décision sans prévision,2022,toutes dates,112,0.696969696969697
+mais,(e) Arbre de décision sans prévision,2023,saison,29,0.56
+mais,(e) Arbre de décision sans prévision,2023,toutes dates,105,0.708994708994709
+mais,(e) Arbre de décision sans prévision,2024,saison,28,0.6222222222222222
+mais,(e) Arbre de décision sans prévision,2024,toutes dates,90,0.6545454545454545
+mais,(e) Arbre de décision sans prévision,2025,saison,23,0.5
+mais,(e) Arbre de décision sans prévision,2025,toutes dates,81,0.60431654676259
+mais,(e) EBM sans prévision,2021,saison,24,0.631578947368421
+mais,(e) EBM sans prévision,2021,toutes dates,108,0.7103825136612022
+mais,(e) EBM sans prévision,2022,saison,31,0.6382978723404256
+mais,(e) EBM sans prévision,2022,toutes dates,112,0.6923076923076923
+mais,(e) EBM sans prévision,2023,saison,29,0.6046511627906976
+mais,(e) EBM sans prévision,2023,toutes dates,105,0.7411764705882353
+mais,(e) EBM sans prévision,2024,saison,28,0.6818181818181818
+mais,(e) EBM sans prévision,2024,toutes dates,90,0.7114093959731543
+mais,(e) EBM sans prévision,2025,saison,23,0.5454545454545454
+mais,(e) EBM sans prévision,2025,toutes dates,81,0.624
+mais,(e) APLR sans prévision,2021,saison,24,0.6511627906976745
+mais,(e) APLR sans prévision,2021,toutes dates,108,0.751219512195122
+mais,(e) APLR sans prévision,2022,saison,31,0.6153846153846154
+mais,(e) APLR sans prévision,2022,toutes dates,112,0.7142857142857143
+mais,(e) APLR sans prévision,2023,saison,29,0.5531914893617021
+mais,(e) APLR sans prévision,2023,toutes dates,105,0.7021276595744681
+mais,(e) APLR sans prévision,2024,saison,28,0.6818181818181818
+mais,(e) APLR sans prévision,2024,toutes dates,90,0.6838709677419355
+mais,(e) APLR sans prévision,2025,saison,23,0.5142857142857142
+mais,(e) APLR sans prévision,2025,toutes dates,81,0.6015037593984962
+mais,(e) Forêt aléatoire sans prévision,2021,saison,24,0.5853658536585366
+mais,(e) Forêt aléatoire sans prévision,2021,toutes dates,108,0.7474747474747475
+mais,(e) Forêt aléatoire sans prévision,2022,saison,31,0.5882352941176471
+mais,(e) Forêt aléatoire sans prévision,2022,toutes dates,112,0.7106598984771574
+mais,(e) Forêt aléatoire sans prévision,2023,saison,29,0.5652173913043478
+mais,(e) Forêt aléatoire sans prévision,2023,toutes dates,105,0.7058823529411765
+mais,(e) Forêt aléatoire sans prévision,2024,saison,28,0.6818181818181818
+mais,(e) Forêt aléatoire sans prévision,2024,toutes dates,90,0.7012987012987013
+mais,(e) Forêt aléatoire sans prévision,2025,saison,23,0.47368421052631576
+mais,(e) Forêt aléatoire sans prévision,2025,toutes dates,81,0.5755395683453237
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2021,saison,24,0.5714285714285714
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2021,toutes dates,108,0.7307692307692307
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2022,saison,31,0.6153846153846154
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2022,toutes dates,112,0.7246376811594203
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2023,saison,29,0.5777777777777777
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2023,toutes dates,105,0.6878306878306878
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2024,saison,28,0.6818181818181818
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2024,toutes dates,90,0.6787878787878788
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2025,saison,23,0.5945945945945946
+mais,(e') Forêt aléatoire sans prévision 1983-2020,2025,toutes dates,81,0.6153846153846154
+mais,(f) Régression logistique avec prévision,2021,saison,24,0.6190476190476191
+mais,(f) Régression logistique avec prévision,2021,toutes dates,108,0.7230046948356808
+mais,(f) Régression logistique avec prévision,2022,saison,31,0.6296296296296297
+mais,(f) Régression logistique avec prévision,2022,toutes dates,112,0.7511737089201878
+mais,(f) Régression logistique avec prévision,2023,saison,29,0.64
+mais,(f) Régression logistique avec prévision,2023,toutes dates,105,0.7254901960784313
+mais,(f) Régression logistique avec prévision,2024,saison,28,0.5581395348837209
+mais,(f) Régression logistique avec prévision,2024,toutes dates,90,0.6783625730994152
+mais,(f) Régression logistique avec prévision,2025,saison,23,0.5454545454545454
+mais,(f) Régression logistique avec prévision,2025,toutes dates,81,0.56
+mais,(f) Arbre de décision avec prévision,2021,saison,24,0.6666666666666666
+mais,(f) Arbre de décision avec prévision,2021,toutes dates,108,0.6896551724137931
+mais,(f) Arbre de décision avec prévision,2022,saison,31,0.6521739130434783
+mais,(f) Arbre de décision avec prévision,2022,toutes dates,112,0.6781609195402298
+mais,(f) Arbre de décision avec prévision,2023,saison,29,0.6046511627906976
+mais,(f) Arbre de décision avec prévision,2023,toutes dates,105,0.6904761904761905
+mais,(f) Arbre de décision avec prévision,2024,saison,28,0.6976744186046512
+mais,(f) Arbre de décision avec prévision,2024,toutes dates,90,0.6711409395973155
+mais,(f) Arbre de décision avec prévision,2025,saison,23,0.5294117647058824
+mais,(f) Arbre de décision avec prévision,2025,toutes dates,81,0.5984251968503937
+mais,(f) EBM avec prévision,2021,saison,24,0.65
+mais,(f) EBM avec prévision,2021,toutes dates,108,0.7282051282051282
+mais,(f) EBM avec prévision,2022,saison,31,0.6521739130434783
+mais,(f) EBM avec prévision,2022,toutes dates,112,0.7628865979381443
+mais,(f) EBM avec prévision,2023,saison,29,0.5909090909090909
+mais,(f) EBM avec prévision,2023,toutes dates,105,0.7231638418079096
+mais,(f) EBM avec prévision,2024,saison,28,0.6666666666666666
+mais,(f) EBM avec prévision,2024,toutes dates,90,0.7189542483660131
+mais,(f) EBM avec prévision,2025,saison,23,0.5882352941176471
+mais,(f) EBM avec prévision,2025,toutes dates,81,0.6222222222222222
+mais,(f) APLR avec prévision,2021,saison,24,0.6222222222222222
+mais,(f) APLR avec prévision,2021,toutes dates,108,0.7169811320754716
+mais,(f) APLR avec prévision,2022,saison,31,0.5882352941176471
+mais,(f) APLR avec prévision,2022,toutes dates,112,0.7450980392156863
+mais,(f) APLR avec prévision,2023,saison,29,0.6545454545454545
+mais,(f) APLR avec prévision,2023,toutes dates,105,0.75
+mais,(f) APLR avec prévision,2024,saison,28,0.6521739130434783
+mais,(f) APLR avec prévision,2024,toutes dates,90,0.6863905325443787
+mais,(f) APLR avec prévision,2025,saison,23,0.5
+mais,(f) APLR avec prévision,2025,toutes dates,81,0.5866666666666667
+mais,(f) Forêt aléatoire avec prévision,2021,saison,24,0.5789473684210527
+mais,(f) Forêt aléatoire avec prévision,2021,toutes dates,108,0.717391304347826
+mais,(f) Forêt aléatoire avec prévision,2022,saison,31,0.5777777777777777
+mais,(f) Forêt aléatoire avec prévision,2022,toutes dates,112,0.7357512953367875
+mais,(f) Forêt aléatoire avec prévision,2023,saison,29,0.6046511627906976
+mais,(f) Forêt aléatoire avec prévision,2023,toutes dates,105,0.7403314917127072
+mais,(f) Forêt aléatoire avec prévision,2024,saison,28,0.6341463414634146
+mais,(f) Forêt aléatoire avec prévision,2024,toutes dates,90,0.7066666666666667
+mais,(f) Forêt aléatoire avec prévision,2025,saison,23,0.5
+mais,(f) Forêt aléatoire avec prévision,2025,toutes dates,81,0.6074074074074074
+riz,(a) Climatologie,2021,saison,26,0.2
+riz,(a) Climatologie,2021,toutes dates,124,0.46258503401360546
+riz,(a) Climatologie,2022,saison,19,0.11320754716981132
+riz,(a) Climatologie,2022,toutes dates,104,0.4233576642335766
+riz,(a) Climatologie,2023,saison,27,0.6229508196721312
+riz,(a) Climatologie,2023,toutes dates,128,0.5637583892617449
+riz,(a) Climatologie,2024,saison,13,0.5531914893617021
+riz,(a) Climatologie,2024,toutes dates,96,0.5714285714285714
+riz,(a) Climatologie,2025,saison,27,0.36065573770491804
+riz,(a) Climatologie,2025,toutes dates,131,0.49169435215946844
+riz,(b) Règle sur prévision brute,2021,saison,26,0.6060606060606061
+riz,(b) Règle sur prévision brute,2021,toutes dates,124,0.762962962962963
+riz,(b) Règle sur prévision brute,2022,saison,19,0.5384615384615384
+riz,(b) Règle sur prévision brute,2022,toutes dates,104,0.6614173228346457
+riz,(b) Règle sur prévision brute,2023,saison,27,0.8076923076923077
+riz,(b) Règle sur prévision brute,2023,toutes dates,128,0.7753623188405797
+riz,(b) Règle sur prévision brute,2024,saison,13,0.5405405405405406
+riz,(b) Règle sur prévision brute,2024,toutes dates,96,0.7017543859649122
+riz,(b) Règle sur prévision brute,2025,saison,27,0.6666666666666666
+riz,(b) Règle sur prévision brute,2025,toutes dates,131,0.7490636704119851
+riz,(c) Règle sans prévision réglée,2021,saison,26,0.6129032258064516
+riz,(c) Règle sans prévision réglée,2021,toutes dates,124,0.7219917012448133
+riz,(c) Règle sans prévision réglée,2022,saison,19,0.5490196078431373
+riz,(c) Règle sans prévision réglée,2022,toutes dates,104,0.6696035242290749
+riz,(c) Règle sans prévision réglée,2023,saison,27,0.6666666666666666
+riz,(c) Règle sans prévision réglée,2023,toutes dates,128,0.7435897435897436
+riz,(c) Règle sans prévision réglée,2024,saison,13,0.5161290322580645
+riz,(c) Règle sans prévision réglée,2024,toutes dates,96,0.7035175879396985
+riz,(c) Règle sans prévision réglée,2025,saison,27,0.7441860465116279
+riz,(c) Règle sans prévision réglée,2025,toutes dates,131,0.7074235807860262
+riz,(c') Règle sans prévision réglée 1983-2020,2021,saison,26,0.676056338028169
+riz,(c') Règle sans prévision réglée 1983-2020,2021,toutes dates,124,0.7697841726618705
+riz,(c') Règle sans prévision réglée 1983-2020,2022,saison,19,0.5263157894736842
+riz,(c') Règle sans prévision réglée 1983-2020,2022,toutes dates,104,0.654275092936803
+riz,(c') Règle sans prévision réglée 1983-2020,2023,saison,27,0.8235294117647058
+riz,(c') Règle sans prévision réglée 1983-2020,2023,toutes dates,128,0.7619047619047619
+riz,(c') Règle sans prévision réglée 1983-2020,2024,saison,13,0.4888888888888889
+riz,(c') Règle sans prévision réglée 1983-2020,2024,toutes dates,96,0.6942148760330579
+riz,(c') Règle sans prévision réglée 1983-2020,2025,saison,27,0.7636363636363637
+riz,(c') Règle sans prévision réglée 1983-2020,2025,toutes dates,131,0.7300380228136882
+riz,(d) Règle avec prévision réglée,2021,saison,26,0.6060606060606061
+riz,(d) Règle avec prévision réglée,2021,toutes dates,124,0.7461538461538462
+riz,(d) Règle avec prévision réglée,2022,saison,19,0.4489795918367347
+riz,(d) Règle avec prévision réglée,2022,toutes dates,104,0.6297872340425532
+riz,(d) Règle avec prévision réglée,2023,saison,27,0.76
+riz,(d) Règle avec prévision réglée,2023,toutes dates,128,0.7396226415094339
+riz,(d) Règle avec prévision réglée,2024,saison,13,0.5555555555555556
+riz,(d) Règle avec prévision réglée,2024,toutes dates,96,0.7246376811594203
+riz,(d) Règle avec prévision réglée,2025,saison,27,0.5454545454545454
+riz,(d) Règle avec prévision réglée,2025,toutes dates,131,0.6694214876033058
+riz,(e) Régression logistique sans prévision,2021,saison,26,0.6176470588235294
+riz,(e) Régression logistique sans prévision,2021,toutes dates,124,0.7527675276752768
+riz,(e) Régression logistique sans prévision,2022,saison,19,0.5714285714285714
+riz,(e) Régression logistique sans prévision,2022,toutes dates,104,0.6324110671936759
+riz,(e) Régression logistique sans prévision,2023,saison,27,0.8333333333333334
+riz,(e) Régression logistique sans prévision,2023,toutes dates,128,0.762962962962963
+riz,(e) Régression logistique sans prévision,2024,saison,13,0.5555555555555556
+riz,(e) Régression logistique sans prévision,2024,toutes dates,96,0.7452830188679245
+riz,(e) Régression logistique sans prévision,2025,saison,27,0.7547169811320755
+riz,(e) Régression logistique sans prévision,2025,toutes dates,131,0.7250996015936255
+riz,(e) Arbre de décision sans prévision,2021,saison,26,0.5833333333333334
+riz,(e) Arbre de décision sans prévision,2021,toutes dates,124,0.7333333333333333
+riz,(e) Arbre de décision sans prévision,2022,saison,19,0.5833333333333334
+riz,(e) Arbre de décision sans prévision,2022,toutes dates,104,0.6344086021505376
+riz,(e) Arbre de décision sans prévision,2023,saison,27,0.65
+riz,(e) Arbre de décision sans prévision,2023,toutes dates,128,0.7192118226600985
+riz,(e) Arbre de décision sans prévision,2024,saison,13,0.6428571428571429
+riz,(e) Arbre de décision sans prévision,2024,toutes dates,96,0.6623376623376623
+riz,(e) Arbre de décision sans prévision,2025,saison,27,0.6666666666666666
+riz,(e) Arbre de décision sans prévision,2025,toutes dates,131,0.6666666666666666
+riz,(e) EBM sans prévision,2021,saison,26,0.6410256410256411
+riz,(e) EBM sans prévision,2021,toutes dates,124,0.7475409836065574
+riz,(e) EBM sans prévision,2022,saison,19,0.5161290322580645
+riz,(e) EBM sans prévision,2022,toutes dates,104,0.6375838926174496
+riz,(e) EBM sans prévision,2023,saison,27,0.8064516129032258
+riz,(e) EBM sans prévision,2023,toutes dates,128,0.752411575562701
+riz,(e) EBM sans prévision,2024,saison,13,0.5
+riz,(e) EBM sans prévision,2024,toutes dates,96,0.6932270916334662
+riz,(e) EBM sans prévision,2025,saison,27,0.78125
+riz,(e) EBM sans prévision,2025,toutes dates,131,0.7331189710610932
+riz,(e) APLR sans prévision,2021,saison,26,0.684931506849315
+riz,(e) APLR sans prévision,2021,toutes dates,124,0.7615658362989324
+riz,(e) APLR sans prévision,2022,saison,19,0.5423728813559322
+riz,(e) APLR sans prévision,2022,toutes dates,104,0.6420664206642066
+riz,(e) APLR sans prévision,2023,saison,27,0.8363636363636363
+riz,(e) APLR sans prévision,2023,toutes dates,128,0.7615658362989324
+riz,(e) APLR sans prévision,2024,saison,13,0.4878048780487805
+riz,(e) APLR sans prévision,2024,toutes dates,96,0.7354260089686099
+riz,(e) APLR sans prévision,2025,saison,27,0.7924528301886793
+riz,(e) APLR sans prévision,2025,toutes dates,131,0.7320754716981132
+riz,(e) Forêt aléatoire sans prévision,2021,saison,26,0.65625
+riz,(e) Forêt aléatoire sans prévision,2021,toutes dates,124,0.766798418972332
+riz,(e) Forêt aléatoire sans prévision,2022,saison,19,0.5454545454545454
+riz,(e) Forêt aléatoire sans prévision,2022,toutes dates,104,0.6396761133603239
+riz,(e) Forêt aléatoire sans prévision,2023,saison,27,0.8163265306122449
+riz,(e) Forêt aléatoire sans prévision,2023,toutes dates,128,0.7461538461538462
+riz,(e) Forêt aléatoire sans prévision,2024,saison,13,0.5405405405405406
+riz,(e) Forêt aléatoire sans prévision,2024,toutes dates,96,0.7536231884057971
+riz,(e) Forêt aléatoire sans prévision,2025,saison,27,0.7692307692307693
+riz,(e) Forêt aléatoire sans prévision,2025,toutes dates,131,0.7020408163265306
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2021,saison,26,0.6567164179104478
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2021,toutes dates,124,0.7715355805243446
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2022,saison,19,0.5555555555555556
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2022,toutes dates,104,0.6717557251908397
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2023,saison,27,0.7391304347826086
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2023,toutes dates,128,0.7426470588235294
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2024,saison,13,0.5263157894736842
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2024,toutes dates,96,0.7248908296943232
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2025,saison,27,0.7755102040816326
+riz,(e') Forêt aléatoire sans prévision 1983-2020,2025,toutes dates,131,0.7640449438202247
+riz,(f) Régression logistique avec prévision,2021,saison,26,0.6451612903225806
+riz,(f) Régression logistique avec prévision,2021,toutes dates,124,0.792
+riz,(f) Régression logistique avec prévision,2022,saison,19,0.5490196078431373
+riz,(f) Régression logistique avec prévision,2022,toutes dates,104,0.6637554585152838
+riz,(f) Régression logistique avec prévision,2023,saison,27,0.7555555555555555
+riz,(f) Régression logistique avec prévision,2023,toutes dates,128,0.7410358565737052
+riz,(f) Régression logistique avec prévision,2024,saison,13,0.625
+riz,(f) Régression logistique avec prévision,2024,toutes dates,96,0.7653061224489796
+riz,(f) Régression logistique avec prévision,2025,saison,27,0.7450980392156863
+riz,(f) Régression logistique avec prévision,2025,toutes dates,131,0.7242798353909465
+riz,(f) Arbre de décision avec prévision,2021,saison,26,0.5833333333333334
+riz,(f) Arbre de décision avec prévision,2021,toutes dates,124,0.7333333333333333
+riz,(f) Arbre de décision avec prévision,2022,saison,19,0.5833333333333334
+riz,(f) Arbre de décision avec prévision,2022,toutes dates,104,0.6344086021505376
+riz,(f) Arbre de décision avec prévision,2023,saison,27,0.65
+riz,(f) Arbre de décision avec prévision,2023,toutes dates,128,0.7192118226600985
+riz,(f) Arbre de décision avec prévision,2024,saison,13,0.6428571428571429
+riz,(f) Arbre de décision avec prévision,2024,toutes dates,96,0.6623376623376623
+riz,(f) Arbre de décision avec prévision,2025,saison,27,0.6666666666666666
+riz,(f) Arbre de décision avec prévision,2025,toutes dates,131,0.6666666666666666
+riz,(f) EBM avec prévision,2021,saison,26,0.6578947368421053
+riz,(f) EBM avec prévision,2021,toutes dates,124,0.7883211678832117
+riz,(f) EBM avec prévision,2022,saison,19,0.5263157894736842
+riz,(f) EBM avec prévision,2022,toutes dates,104,0.6614785992217899
+riz,(f) EBM avec prévision,2023,saison,27,0.8214285714285714
+riz,(f) EBM avec prévision,2023,toutes dates,128,0.7372549019607844
+riz,(f) EBM avec prévision,2024,saison,13,0.5116279069767442
+riz,(f) EBM avec prévision,2024,toutes dates,96,0.7188940092165899
+riz,(f) EBM avec prévision,2025,saison,27,0.8771929824561403
+riz,(f) EBM avec prévision,2025,toutes dates,131,0.7813620071684588
+riz,(f) APLR avec prévision,2021,saison,26,0.6575342465753424
+riz,(f) APLR avec prévision,2021,toutes dates,124,0.7676056338028169
+riz,(f) APLR avec prévision,2022,saison,19,0.5714285714285714
+riz,(f) APLR avec prévision,2022,toutes dates,104,0.6768060836501901
+riz,(f) APLR avec prévision,2023,saison,27,0.8214285714285714
+riz,(f) APLR avec prévision,2023,toutes dates,128,0.7605633802816901
+riz,(f) APLR avec prévision,2024,saison,13,0.4878048780487805
+riz,(f) APLR avec prévision,2024,toutes dates,96,0.7601809954751131
+riz,(f) APLR avec prévision,2025,saison,27,0.8363636363636363
+riz,(f) APLR avec prévision,2025,toutes dates,131,0.7555555555555555
+riz,(f) Forêt aléatoire avec prévision,2021,saison,26,0.6333333333333333
+riz,(f) Forêt aléatoire avec prévision,2021,toutes dates,124,0.773109243697479
+riz,(f) Forêt aléatoire avec prévision,2022,saison,19,0.5490196078431373
+riz,(f) Forêt aléatoire avec prévision,2022,toutes dates,104,0.6818181818181818
+riz,(f) Forêt aléatoire avec prévision,2023,saison,27,0.6976744186046512
+riz,(f) Forêt aléatoire avec prévision,2023,toutes dates,128,0.7510548523206751
+riz,(f) Forêt aléatoire avec prévision,2024,saison,13,0.6
+riz,(f) Forêt aléatoire avec prévision,2024,toutes dates,96,0.7351351351351352
+riz,(f) Forêt aléatoire avec prévision,2025,saison,27,0.7111111111111111
+riz,(f) Forêt aléatoire avec prévision,2025,toutes dates,131,0.6756756756756757
