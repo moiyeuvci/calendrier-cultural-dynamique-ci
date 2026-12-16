@@ -7,7 +7,7 @@ ERA5 et ERA5-Land de 1983-2020 aux projections 2026-2030 de deux modèles CMIP6 
 EC-Earth3P-HR) et à leur période historique 1995-2014. Il relit les réponses de l'API Climat
 d'Open-Meteo déjà enregistrées. La référence observée s'arrête en 2020 (aucune année de test).
 
-Section du mémoire : 2.10, 4.3 (Figure 15).
+Section du mémoire : 2.10, 4.3 et Annexe E (Figure 15).
 Entrées : data/raw/cmip6_openmeteo/ (notebook 09), data/raw/data_era5_complet.csv.
 Sorties : data/outputs/figures/fig15_projections_1983_2020.png, titrée ensuite par figures_memoire.py.
 Exécution, depuis la racine du dépôt :

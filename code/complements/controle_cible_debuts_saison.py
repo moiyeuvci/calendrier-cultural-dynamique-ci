@@ -13,7 +13,7 @@ date de départ de l'étude ; jour sec < 1 mm sauf mention) :
 Recherche jusqu'au 31 juillet (Bouaké, Lamto) ou au 30 septembre (Nord). Séries arrêtées au
 31 décembre 2020.
 
-Section du mémoire : 2.6 et Annexe G.2 (dates de début de saison).
+Section du mémoire : 2.6 et Annexe F.2 (dates de début de saison).
 Entrées : data/raw/data_era5_complet.csv et séries téléchargées (data/raw/, hors dépôt).
 Sorties : data/outputs/results/controle_cible_debuts_saison.csv,
           controle_cible_debuts_saison_par_annee.csv, controle_cible_debuts_saison_accord_sources.csv

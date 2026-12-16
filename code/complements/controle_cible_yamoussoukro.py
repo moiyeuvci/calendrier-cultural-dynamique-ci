@@ -8,7 +8,7 @@ sèche de plus de 7 jours (ou de plus de 5 jours) dans les 30 jours qui suivent 
 fin mai, 66 % à la mi-juillet, 0 % à la mi-septembre. Les mêmes calculs sont refaits avec ERA5,
 CHIRPS et TAMSAT (case de 0,25 degré et point de la station), et à Bouaké pour comparaison.
 
-Section du mémoire : 2.6 et Annexe G.2 (Tableau 36).
+Section du mémoire : 2.6 et Annexe F.2 (Tableau 36).
 Entrées : data/raw/data_era5_complet.csv et séries téléchargées (data/raw/, hors dépôt).
 Sorties : data/outputs/results/controle_cible_yamoussoukro_risque_quinzaine.csv,
           controle_cible_yamoussoukro_resume.csv

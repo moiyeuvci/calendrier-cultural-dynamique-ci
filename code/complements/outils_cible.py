@@ -13,7 +13,7 @@ Bouaké et (9,50 ; -5,75) pour Korhogo. Deux fenêtres par site pour CHIRPS (0,0
 « local », un carré de +/- 0,03 degré autour du site. Boundiali, Lamto et Yamoussoukro servent aux
 comparaisons avec des études publiées (Dekoula et al., 2018 ; Kouadio et al., 2026 ; Kouassi et al., 2020).
 
-Section du mémoire : 2.6 et Annexe G.2.
+Section du mémoire : 2.6 et Annexe F.2.
 """
 
 from pathlib import Path

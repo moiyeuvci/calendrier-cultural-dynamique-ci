@@ -10,7 +10,7 @@ al. (2022), sur 2017-2020 et sur toute la série, par des tests de Wilcoxon appa
 (correction de Holm). Mois de mars à août comparés aux conseils du CNRA. Séries arrêtées au
 31 décembre 2020.
 
-Section du mémoire : 2.6 et Annexe G.2 (essais de M'bé, mois conseillés par le CNRA).
+Section du mémoire : 2.6 et Annexe F.2 (essais de M'bé, mois conseillés par le CNRA).
 Entrées : data/raw/data_era5_complet.csv et séries téléchargées (data/raw/, hors dépôt).
 Sorties : data/outputs/results/controle_cible_indicateurs_par_mois.csv,
           controle_cible_indicateurs_par_quinzaine.csv, controle_cible_husson_tests.csv,

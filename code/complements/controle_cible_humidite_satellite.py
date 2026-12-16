@@ -10,7 +10,7 @@ seulement. Indicateurs sur J+10..J+30 : anomalie moyenne et minimale, part des j
 25e centile ; écart-type sur J+1..J+30. Tests de Mann-Whitney (correction de Holm), AUC, et
 Wilcoxon apparié sur les moyennes annuelles. Cible calculée avec ERA5, CHIRPS et TAMSAT.
 
-Section du mémoire : 2.6 et Annexe G.2 (Tableau 37).
+Section du mémoire : 2.6 et Annexe F.2 (Tableau 37).
 Entrées : data/raw/esacci_sm/esacci_sm_journalier.csv (telecharger_esacci_sm.py, hors dépôt),
           data/raw/data_era5_complet.csv et séries de pluie téléchargées.
 Sorties : data/outputs/results/controle_cible_humidite_episodes.csv,

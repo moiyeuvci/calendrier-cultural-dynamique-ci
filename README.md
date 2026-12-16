@@ -6,7 +6,7 @@ Mémoire de master de Kouassi Moiyé Othniel Josué, Master Big Data Analytics, 
 
 Le dépôt contient le code, les données et les résultats du mémoire. Le texte du mémoire n'y est pas publié.
 
-Les résultats des chapitres 3 et 4 viennent de la version finale de la méthode : cible tirée des critères publiés de Sivakumar (1988) pour le maïs et de Stern et al. (1981) pour le riz, pluie TAMSAT, variables connues le matin du jour J, prévision GFS, et essai final unique (`code/complements/essai_final.py`). Les notebooks 02, 03, 04, 07, 08 et 09 et une partie des scripts complémentaires relèvent de la version précédente de la méthode ; ils restent publiés, mais ne produisent plus les résultats des chapitres 3 et 4. Le notebook 01 fournit toujours les séries ERA5 et ERA5-Land, et les notebooks 05 et 06 les modèles écartés de l'Annexe E. Les numéros de section, de tableau et de figure cités ici et dans les notebooks (par exemple 2.2.1, Tableau 11, Figure 6) renvoient au mémoire.
+Les résultats des chapitres 3 et 4 viennent de la version finale de la méthode : cible tirée des critères publiés de Sivakumar (1988) pour le maïs et de Stern et al. (1981) pour le riz, pluie TAMSAT, variables connues le matin du jour J, prévision GFS, et essai final unique (`code/complements/essai_final.py`). Les notebooks 02, 03, 04, 07, 08 et 09 et une partie des scripts complémentaires relèvent de la version précédente de la méthode ; ils restent publiés, mais ne produisent plus les résultats des chapitres 3 et 4. Le notebook 01 fournit toujours les séries ERA5 et ERA5-Land. Les notebooks 05 et 06 contiennent les modèles SARIMA et LSTM de la version précédente, que le mémoire final ne présente plus. Les numéros de section, de tableau et de figure cités ici et dans les notebooks (par exemple 2.2.1, Tableau 11, Figure 6) renvoient au mémoire.
 
 ## Organisation du dépôt
 
@@ -40,7 +40,7 @@ requirements.txt         dépendances Python
 | 08 | `08_calendrier_cultural.ipynb` | Dates de semis dans la saison admissible : modèle, pratique paysanne simulée, calendrier fixe | `calendrier_derive_2015_2025.csv` (Figures 6 et 7 tracées par `figures_calendrier.py`) | 4.2 |
 | 09 | `09_scenarios_futurs.ipynb` | Projections 2026-2030 de deux modèles CMIP6 (MRI-AGCM3-2-S, EC-Earth3P-HR) passées au classifieur | `resultats_scenarios_cmip6.csv`, Figure 11 | 2.10, 4.3 |
 
-Chaque notebook commence par un en-tête qui donne son rôle, ses entrées, ses sorties et les sections du mémoire concernées. Les numéros de section de ce tableau et du suivant renvoient à la version précédente du mémoire.
+Chaque notebook commence par un en-tête qui donne son rôle, ses entrées, ses sorties et les sections du mémoire concernées. Les numéros de section et d'annexe de ce tableau et du tableau « Scripts de la version précédente » renvoient à la version précédente du mémoire. Ceux du tableau « Scripts de la version finale » renvoient au mémoire final.
 
 ## Scripts de la version finale
 
@@ -58,15 +58,17 @@ Ces scripts produisent les chiffres, tableaux et figures du mémoire final.
 | `controle_gfs_mai2021.py` | Contrôle croisé des deux archives GFS sur 5 runs de mai 2021 | `controle_gfs_mai2021.csv` | 2.2.3 |
 | `assembler_gfs.py` | Assemblage de la pluie prévue GFS, février à septembre, 2015-2025 | `data/raw/gfs/gfs_pluie_prevue_2015_2025.csv` | 2.2.3 |
 | `telecharger_soilgrids.py` | Profils de sol SoilGrids 2.0 des deux sites | `data/raw/soilgrids/` | 2.1.3, 4.4 |
-| `controle_cible_*.py` | Contrôles de la cible avec des sources indépendantes, jusqu'en 2020 : mois de semis (M'bé, CNRA), débuts de saison publiés, station de Yamoussoukro, Lamto, humidité ESA CCI, arbitrage entre sources, reverdissement MODIS, jours manquants de TAMSAT | `controle_cible_*.csv` | 2.6, Annexe G.2 (Tableaux 4, 35 à 38) |
-| `analyse_exploratoire_1983_2020.py` | Analyse exploratoire sur l'historique et les années d'apprentissage : tendances, pluie mensuelle selon la source, jours favorables, risque de période sèche, humidité du sol, corrélations | `exploratoire_*.csv` | 3.1, 3.2, Annexes D et G |
-| `essai_final.py` | Essai final : cible, variables, approches conventionnelles et cinq familles de modèles, réglage par validation croisée sur 2015-2020, protocole figé, passage unique sur 2021-2025, bootstrap, décomposition de la cible, hypothèses, stratégies de semis | `essai_final_*.csv`, `essai_final_protocole.txt` | 2.3, 2.7 à 2.9, chapitres 3 et 4, Annexes B, C et G |
-| `formes_aplr.py` | Réentraînement de l'APLR sur 2015-2020 avec les réglages retenus : formes et importances des variables | `formes_aplr.csv`, `importances_aplr.csv` | 4.1.2 |
+| `controle_cible_*.py` | Contrôles de la cible avec des sources indépendantes, jusqu'en 2020 : mois de semis (M'bé, CNRA), débuts de saison publiés, station de Yamoussoukro, Lamto, humidité ESA CCI, arbitrage entre sources, reverdissement MODIS, jours manquants de TAMSAT | `controle_cible_*.csv` | 2.6, Annexe F.2 (Tableaux 4, 35 à 38) |
+| `analyse_exploratoire_1983_2020.py` | Analyse exploratoire sur l'historique et les années d'apprentissage : tendances, pluie mensuelle selon la source, jours favorables, risque de période sèche, humidité du sol, corrélations | `exploratoire_*.csv` | 3.1, 3.2, Annexes D et F |
+| `essai_final.py` | Essai final : cible, variables, approches conventionnelles et cinq familles de modèles, réglage par validation croisée sur 2015-2020, protocole figé, passage unique sur 2021-2025, bootstrap, décomposition de la cible, hypothèses, stratégies de semis | `essai_final_*.csv`, `essai_final_protocole.txt` | 2.3, 2.7 à 2.9, chapitres 3 et 4, Annexes B, C et F |
+| `formes_aplr.py` | Réentraînement de l'APLR sur 2015-2020 avec les réglages retenus : formes et importances des variables | `formes_aplr.csv`, `importances_aplr.csv` | 4.1.2, Annexe E (Figure 14) |
 | `bilan_hydrique.py` | Bilan hydrique du sol sur 1983-2020 : Kc initial de FAO-56, cible avec réserve utile, contrôles, validation croisée sur 2015-2020, jours d'autonomie | `bilan_hydrique_*.csv` | 4.4 (Tableaux 28 et 29) |
-| `figure_projections.py` | Projections 2026-2030 de deux modèles CMIP6 comparées aux données 1983-2020 | figure 15 | 2.10, 4.3 |
-| `figures_memoire.py` | Figures 1 à 15 du mémoire, tracées à partir des sorties ci-dessus | `fig01_*.png` à `fig15_*.png` | chapitres 3 et 4 |
+| `resultats_complementaires.py` (partie 11) | Fin des pluies et dernière date de semis à Korhogo avec la pluie et l'ETP d'ERA5 sur 1980-2025, d'où les bornes du 9 et du 4 juillet | `resultats_complementaires_fin_saison.csv` | 4.2.1, Annexe F.9 |
+| `controle_bornes_korhogo.py` | Même calcul de la dernière date de semis à Korhogo, refait sur 1980-2020 : mêmes dates | `controle_bornes_korhogo.csv` | 4.2.1, Annexe F.9 |
+| `figure_projections.py` | Projections 2026-2030 de deux modèles CMIP6 comparées aux données 1983-2020 | `fig15_projections_1983_2020.png` | 2.10, 4.3, Annexe E (Figure 15) |
+| `figures_memoire.py` | Figures 1 à 15 du mémoire, tracées à partir des sorties ci-dessus | `fig01_*.png` à `fig15_*.png` | chapitres 3 et 4, Annexe E |
 
-`essai_final.py` a été figé avant le passage sur les années de test : son empreinte SHA-256 (`0584466040b48d8b4da167c71b0811af48eab5575538241c2dc63accc154f558`) est écrite dans `data/outputs/results/essai_final_protocole.txt`. La version publiée ne diffère du script figé que par les chemins des fichiers, quelques libellés affichés et la mise en forme (commentaires, formatage) ; une comparaison des arbres syntaxiques des deux fichiers confirme que sa logique est identique.
+Le script exécuté pour l'essai final, `essai_version_B.py`, a été figé avant le passage sur les années de test : son empreinte SHA-256 (`0584466040b48d8b4da167c71b0811af48eab5575538241c2dc63accc154f558`) est écrite dans `data/outputs/results/essai_final_protocole.txt`. `essai_final.py` reprend son code. Seuls l'en-tête, la mise en forme, les chemins (rendus relatifs), les noms des fichiers de sortie et des variables d'environnement et quelques libellés affichés changent ; une comparaison des arbres syntaxiques des deux fichiers confirme que les calculs sont identiques. Son empreinte n'est donc pas la même.
 
 ## Scripts de la version précédente
 
@@ -115,6 +117,7 @@ python code/complements/analyse_exploratoire_1983_2020.py
 python code/complements/essai_final.py
 python code/complements/formes_aplr.py
 python code/complements/bilan_hydrique.py
+python code/complements/controle_bornes_korhogo.py
 python code/complements/figure_projections.py
 python code/complements/figures_memoire.py
 ```

@@ -8,7 +8,7 @@ Mémoire de master, Kouassi Moiyé Othniel Josué, UVCI.
    jours remplis par CHIRPS ou par le champ rfe_filled de TAMSAT ; jours de cible perdus et
    jours dont la cible change.
 
-Section du mémoire : 2.6 et Annexe G.2 (Tableau 35, jours manquants de TAMSAT).
+Section du mémoire : 2.6 et Annexe F.2 (Tableau 35, jours manquants de TAMSAT).
 Entrées : data/raw/tamsat_v31/tamsat_v31_journalier.csv et séries de pluie (data/raw/, hors dépôt).
 Sorties : data/outputs/results/controle_cible_tamsat_parts_favorables.csv,
           controle_cible_tamsat_jours_manquants.csv

@@ -9,7 +9,7 @@ sur 1983-2020. Pluie de la cible : TAMSAT v3.1 sur la maille ERA5 de 0,25 degré
 remplis par le champ rfe_filled. La cible d'un jour regarde les 30 jours suivants : elle est
 inconnue pour les 30 derniers jours de 2020.
 
-Section du mémoire : 3.1, 3.2, Annexes D et G.
+Section du mémoire : 3.1, 3.2, Annexes D et F.
 Entrées : data/raw/data_era5_complet.csv, data/raw/tamsat_v31/ et data/raw/chirps_v2/
           (telecharger_tamsat.py, telecharger_chirps.py).
 Sorties : data/outputs/results/exploratoire_*.csv ; figures 3 à 7 du mémoire

@@ -9,7 +9,7 @@ sections de l'essai qui construisent les jeux et définissent les modèles sont 
 contrôle de fuite : aucun calcul ne porte sur le test. Les fichiers que ces sections écrivent vont
 dans un dossier temporaire.
 
-Section du mémoire : 4.1.2 (Figures 11, 12 et 14, tracées par figures_memoire.py).
+Section du mémoire : 4.1.2 et Annexe E (Figures 11, 12 et 14, tracées par figures_memoire.py).
 Entrées : code/complements/essai_final.py et ses entrées,
           data/outputs/results/essai_final_choix_apprentissage.csv.
 Sorties : data/outputs/results/formes_aplr.csv, data/outputs/results/importances_aplr.csv.

@@ -16,7 +16,7 @@ Protocole :
 - toute la mise au point (hyperparamètres, modèle par site ou commun, seuils des règles et seuil de
   décision) sur 2015-2020 ; empreinte du script écrite avant le test ; test lu une fois (section 9).
 
-Sections du mémoire : 2.3 à 2.9, chapitres 3 et 4, Annexes A à C et G.5 à G.10.
+Sections du mémoire : 2.3 à 2.9, chapitres 3 et 4, Annexes A à C et F.5 à F.10.
 Entrées : data/raw/data_era5_complet.csv (notebook 01), data/raw/tamsat_v31/ et data/raw/chirps_v2/
           (telecharger_tamsat.py, telecharger_chirps.py), data/raw/gfs/gfs_pluie_prevue_2015_2025.csv
           (scripts GFS de code/complements/).

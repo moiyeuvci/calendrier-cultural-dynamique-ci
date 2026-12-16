@@ -11,7 +11,7 @@ dernier de la fenêtre de 5 jours), premier jour pluvieux exigé ou non, suite s
 recherche (1er mars, 15 mars, 1er avril) et variante « 25 mm en 2 jours ». Séries arrêtées au
 31 décembre 2020.
 
-Section du mémoire : 2.6 et Annexe G.2 (dates de début de saison).
+Section du mémoire : 2.6 et Annexe F.2 (dates de début de saison).
 Entrées : data/raw/data_era5_complet.csv et séries téléchargées (data/raw/, hors dépôt).
 Sorties : data/outputs/results/controle_cible_lamto_stern_variantes.csv,
           controle_cible_lamto_stern_resume.csv

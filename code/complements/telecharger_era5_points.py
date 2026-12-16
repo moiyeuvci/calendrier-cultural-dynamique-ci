@@ -9,7 +9,7 @@ vérifie que la pluie renvoyée par l'API est identique à celle du fichier du p
 affiché pour Bouaké et Korhogo sur 1980-2025).
 Source : Hersbach et al. (2020), ERA5, par l'API historique d'Open-Meteo (CC BY 4.0).
 
-Section du mémoire : 2.6, Annexe G.2.
+Section du mémoire : 2.6, Annexe F.2.
 Entrées : data/raw/data_era5_complet.csv (notebook 01).
 Sorties : data/raw/era5_points_validation/era5_openmeteo_4sites_1950_2025.csv (hors dépôt ; cinq
           sites malgré le nom du fichier).

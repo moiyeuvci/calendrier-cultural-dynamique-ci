@@ -9,7 +9,7 @@ Mémoire de master, Kouassi Moiyé Othniel Josué, UVCI.
    sèche éliminatoire dans les mêmes 30 jours ; humidité qui suit comparée par Mann-Whitney sur
    les premiers jours d'épisode (correction de Holm).
 
-Section du mémoire : 2.6 et Annexe G.2 (humidité du sol ESA CCI).
+Section du mémoire : 2.6 et Annexe F.2 (humidité du sol ESA CCI).
 Entrées : data/raw/esacci_sm/esacci_sm_journalier.csv et séries de pluie (data/raw/, hors dépôt).
 Sorties : data/outputs/results/controle_cible_arbitrage_correlations.csv,
           controle_cible_arbitrage_desaccords.csv

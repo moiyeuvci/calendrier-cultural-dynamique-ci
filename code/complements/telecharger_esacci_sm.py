@@ -9,7 +9,7 @@ pluie ERA5. Le script lit en mémoire les fichiers journaliers publics du CEDA (
 maille ERA5 du site). Période : 1er mars - 30 septembre, 2002-2023.
 Source : Dorigo et al. (2017) ; Gruber et al. (2019), ESA Climate Change Initiative (CC BY 4.0).
 
-Section du mémoire : 2.6, 4.4, Annexe G.2.
+Section du mémoire : 2.6, 4.4, Annexe F.2.
 Sorties : data/raw/esacci_sm/esacci_sm_journalier.csv et data/raw/esacci_sm/par_annee/ (hors dépôt).
 Exécution, depuis la racine du dépôt (années facultatives) :
     python code/complements/telecharger_esacci_sm.py [an0 an1]

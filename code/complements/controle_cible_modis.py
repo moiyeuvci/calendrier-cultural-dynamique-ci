@@ -9,7 +9,7 @@ comparaison_modis.py : fenêtre de 21 x 21 pixels, pixels urbains et en eau reti
 (dès le 1er janvier, ou dès le 1er février à Bouaké et le 15 mars à Korhogo), maïs et riz, avec
 ERA5, CHIRPS et TAMSAT. Corrélations de Pearson et de Spearman, correction de Holm.
 
-Section du mémoire : 2.6 et Annexe G.2 (Tableau 38).
+Section du mémoire : 2.6 et Annexe F.2 (Tableau 38).
 Entrées : data/raw/modis_mcd12q2/, data/raw/data_era5_complet.csv et séries téléchargées.
 Sorties : data/outputs/results/controle_cible_modis_par_annee.csv,
           controle_cible_modis_resume.csv
