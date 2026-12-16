@@ -29,3 +29,13 @@ page_garde_exem.png
 
 # Fichiers intermédiaires du téléchargement (notebook 01), supprimés en fin d'exécution
 data/raw/_ckpt_*.csv
+
+# Données téléchargées par les scripts de code/complements/ : hors dépôt (scripts de téléchargement fournis)
+data/raw/tamsat_v31/
+data/raw/chirps_v2/
+data/raw/esacci_sm/
+data/raw/era5_points_validation/
+data/raw/gfs/
+data/raw/soilgrids/
+data/outputs/results/essai_final_dev/
+data/outputs/results/essai_final_repli/

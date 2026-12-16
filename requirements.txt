@@ -15,9 +15,18 @@ joblib==1.5.3
 statsmodels==0.14.6
 pmdarima==2.1.1
 tensorflow==2.21.0
+aplr==10.27.0
+interpret-core==0.7.8
 
 # Lecture des rendements GDHY (option --gdhy de code/complements/comparaison_modis.py)
+# et des fichiers TAMSAT et ESA CCI (scripts telecharger_*.py)
 h5py==3.14.0
+pillow==12.1.0
+
+# Extraction de la pluie prévue GFS depuis dynamical.org (telecharger_gfs_dynamical.py)
+icechunk
+xarray
+zarr
 
 # Notebooks
 jupyter==1.1.1
