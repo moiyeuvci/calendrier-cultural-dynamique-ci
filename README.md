@@ -4,16 +4,21 @@ Analyse prédictive du climat pour l'élaboration d'un calendrier cultural dynam
 
 Mémoire de master de Kouassi Moiyé Othniel Josué, Master Big Data Analytics, Université Virtuelle de Côte d'Ivoire (UVCI), année universitaire 2025-2026. Encadreur : Docteur AROUNA Traoré Gogbé Yves. Ce dépôt et son contenu (code, données traitées, modèles) sont la propriété de l'auteur.
 
-Le dépôt contient le code, les données et les résultats du mémoire. Le texte du mémoire n'y est pas publié. Les numéros de section, de tableau et de figure cités ici et dans les notebooks (par exemple 2.2.1, Tableau 11, Figure 6) renvoient au mémoire.
+Le dépôt contient le code, les données et les résultats du mémoire. Le texte du mémoire n'y est pas publié.
+
+Les résultats des chapitres 3 et 4 viennent de la version finale de la méthode : cible tirée des critères publiés de Sivakumar (1988) pour le maïs et de Stern et al. (1981) pour le riz, pluie TAMSAT, variables connues le matin du jour J, prévision GFS, et essai final unique (`code/complements/essai_final.py`). Les notebooks 02, 03, 04, 07, 08 et 09 et une partie des scripts complémentaires relèvent de la version précédente de la méthode ; ils restent publiés, mais ne produisent plus les résultats des chapitres 3 et 4. Le notebook 01 fournit toujours les séries ERA5 et ERA5-Land, et les notebooks 05 et 06 les modèles écartés de l'Annexe E. Les numéros de section, de tableau et de figure cités ici et dans les notebooks (par exemple 2.2.1, Tableau 11, Figure 6) renvoient au mémoire.
 
 ## Organisation du dépôt
 
 ```
 code/                    notebooks 01 à 09, numérotés dans l'ordre d'exécution
-code/complements/        scripts complémentaires (seuil de décision, figures du calendrier,
-                         chiffres cités dans le mémoire, contrôles de sensibilité, MODIS)
+code/complements/        scripts complémentaires : essai final, téléchargement des sources,
+                         contrôles de la cible, analyse exploratoire, bilan hydrique, figures du
+                         mémoire ; scripts de la version précédente
 data/raw/                séries journalières 1980-2025 des deux sites, série de comparaison,
-                         réponses enregistrées des API CMIP6 (cmip6_openmeteo/) et MODIS (modis_mcd12q2/)
+                         réponses enregistrées des API CMIP6 (cmip6_openmeteo/) et MODIS (modis_mcd12q2/) ;
+                         les données téléchargées par les scripts (tamsat_v31/, chirps_v2/, esacci_sm/,
+                         era5_points_validation/, gfs/, soilgrids/) ne sont pas publiées
 data/processed/          variables dérivées, cibles et débuts de saison
 data/outputs/figures/    figures produites par les notebooks et les scripts
 data/outputs/results/    tableaux de résultats (CSV et JSON)
@@ -35,9 +40,35 @@ requirements.txt         dépendances Python
 | 08 | `08_calendrier_cultural.ipynb` | Dates de semis dans la saison admissible : modèle, pratique paysanne simulée, calendrier fixe | `calendrier_derive_2015_2025.csv` (Figures 6 et 7 tracées par `figures_calendrier.py`) | 4.2 |
 | 09 | `09_scenarios_futurs.ipynb` | Projections 2026-2030 de deux modèles CMIP6 (MRI-AGCM3-2-S, EC-Earth3P-HR) passées au classifieur | `resultats_scenarios_cmip6.csv`, Figure 11 | 2.10, 4.3 |
 
-Chaque notebook commence par un en-tête qui donne son rôle, ses entrées, ses sorties et les sections du mémoire concernées.
+Chaque notebook commence par un en-tête qui donne son rôle, ses entrées, ses sorties et les sections du mémoire concernées. Les numéros de section de ce tableau et du suivant renvoient à la version précédente du mémoire.
 
-## Scripts complémentaires
+## Scripts de la version finale
+
+Ces scripts produisent les chiffres, tableaux et figures du mémoire final.
+
+| Script | Contenu | Sorties | Mémoire |
+|---|---|---|---|
+| `outils_cible.py` | Module commun : sites, fenêtres spatiales, chemins des données, cible publiée (Sivakumar, Stern), lecture des séries de pluie jusqu'en 2020 | aucune | 2.5, 2.6 |
+| `telecharger_tamsat.py` | Pluie journalière TAMSAT v3.1 aux sites, 1983-2025 | `data/raw/tamsat_v31/` | 2.2.1 |
+| `telecharger_chirps.py` | Pluie journalière CHIRPS v2.0 aux sites (API ClimateSERV) | `data/raw/chirps_v2/` | 2.2.1, 2.6 |
+| `telecharger_era5_points.py` | Pluie ERA5 par Open-Meteo aux sites et aux points de comparaison (Boundiali, Lamto, Yamoussoukro), 1950-2025 | `data/raw/era5_points_validation/` | 2.6 |
+| `telecharger_esacci_sm.py` | Humidité du sol ESA CCI SM aux sites | `data/raw/esacci_sm/` | 2.6 |
+| `telecharger_gfs_gdex.py` | Pluie prévue GFS, runs de 00 h UTC, 2015 à avril 2021 (archive NCAR GDEX) | `data/raw/gfs/partiel/` | 2.2.3 |
+| `telecharger_gfs_dynamical.py` | Pluie prévue GFS, mai 2021 à 2025 (dynamical.org) | `data/raw/gfs/partiel/` | 2.2.3 |
+| `controle_gfs_mai2021.py` | Contrôle croisé des deux archives GFS sur 5 runs de mai 2021 | `controle_gfs_mai2021.csv` | 2.2.3 |
+| `assembler_gfs.py` | Assemblage de la pluie prévue GFS, février à septembre, 2015-2025 | `data/raw/gfs/gfs_pluie_prevue_2015_2025.csv` | 2.2.3 |
+| `telecharger_soilgrids.py` | Profils de sol SoilGrids 2.0 des deux sites | `data/raw/soilgrids/` | 2.1.3, 4.4 |
+| `controle_cible_*.py` | Contrôles de la cible avec des sources indépendantes, jusqu'en 2020 : mois de semis (M'bé, CNRA), débuts de saison publiés, station de Yamoussoukro, Lamto, humidité ESA CCI, arbitrage entre sources, reverdissement MODIS, jours manquants de TAMSAT | `controle_cible_*.csv` | 2.6, Annexe G.2 (Tableaux 4, 35 à 38) |
+| `analyse_exploratoire_1983_2020.py` | Analyse exploratoire sur l'historique et les années d'apprentissage : tendances, pluie mensuelle selon la source, jours favorables, risque de période sèche, humidité du sol, corrélations | `exploratoire_*.csv` | 3.1, 3.2, Annexes D et G |
+| `essai_final.py` | Essai final : cible, variables, approches conventionnelles et cinq familles de modèles, réglage par validation croisée sur 2015-2020, protocole figé, passage unique sur 2021-2025, bootstrap, décomposition de la cible, hypothèses, stratégies de semis | `essai_final_*.csv`, `essai_final_protocole.txt` | 2.3, 2.7 à 2.9, chapitres 3 et 4, Annexes B, C et G |
+| `formes_aplr.py` | Réentraînement de l'APLR sur 2015-2020 avec les réglages retenus : formes et importances des variables | `formes_aplr.csv`, `importances_aplr.csv` | 4.1.2 |
+| `bilan_hydrique.py` | Bilan hydrique du sol sur 1983-2020 : Kc initial de FAO-56, cible avec réserve utile, contrôles, validation croisée sur 2015-2020, jours d'autonomie | `bilan_hydrique_*.csv` | 4.4 (Tableaux 28 et 29) |
+| `figure_projections.py` | Projections 2026-2030 de deux modèles CMIP6 comparées aux données 1983-2020 | figure 15 | 2.10, 4.3 |
+| `figures_memoire.py` | Figures 1 à 15 du mémoire, tracées à partir des sorties ci-dessus | `fig01_*.png` à `fig15_*.png` | chapitres 3 et 4 |
+
+`essai_final.py` a été figé avant le passage sur les années de test : son empreinte SHA-256 (`0584466040b48d8b4da167c71b0811af48eab5575538241c2dc63accc154f558`) est écrite dans `data/outputs/results/essai_final_protocole.txt`. La version publiée ne diffère du script figé que par les chemins des fichiers, quelques libellés affichés et la mise en forme (commentaires, formatage) ; une comparaison des arbres syntaxiques des deux fichiers confirme que sa logique est identique.
+
+## Scripts de la version précédente
 
 | Script | Contenu | Sorties | Mémoire |
 |---|---|---|---|
@@ -52,6 +83,45 @@ Chaque notebook commence par un en-tête qui donne son rôle, ses entrées, ses 
 Les scripts se trouvent dans `code/complements/`. Chacun commence par un en-tête qui donne son rôle, ses entrées, ses sorties et la section du mémoire concernée. Ils écrivent leurs tableaux dans `data/outputs/results/` et leurs figures dans `data/outputs/figures/`.
 
 ## Ordre d'exécution
+
+### Version finale
+
+Les scripts se lancent depuis la racine du dépôt. Les téléchargements prennent du temps ; leurs données restent dans `data/raw/` et ne sont pas publiées.
+
+```bash
+# 1. Données (le notebook 01 fournit data/raw/data_era5_complet.csv)
+python code/complements/telecharger_tamsat.py
+python code/complements/telecharger_chirps.py
+python code/complements/telecharger_era5_points.py
+python code/complements/telecharger_esacci_sm.py
+python code/complements/telecharger_gfs_gdex.py
+python code/complements/telecharger_gfs_dynamical.py
+python code/complements/controle_gfs_mai2021.py
+python code/complements/assembler_gfs.py
+python code/complements/telecharger_soilgrids.py
+
+# 2. Contrôles de la cible et analyse exploratoire (années jusqu'en 2020)
+python code/complements/controle_cible_mois_semis.py
+python code/complements/controle_cible_debuts_saison.py
+python code/complements/controle_cible_yamoussoukro.py
+python code/complements/controle_cible_lamto.py
+python code/complements/controle_cible_humidite_satellite.py
+python code/complements/controle_cible_arbitrage_sources.py
+python code/complements/controle_cible_modis.py
+python code/complements/controle_cible_tamsat.py
+python code/complements/analyse_exploratoire_1983_2020.py
+
+# 3. Essai final, puis interprétation, bilan hydrique et figures
+python code/complements/essai_final.py
+python code/complements/formes_aplr.py
+python code/complements/bilan_hydrique.py
+python code/complements/figure_projections.py
+python code/complements/figures_memoire.py
+```
+
+Une nouvelle exécution de `essai_final.py` en mode réel ajoute une ligne à `essai_final_protocole.txt` : le passage sur les années de test a été fait une seule fois, le 16 décembre 2026. Le mode de développement (`ESSAI_FINAL_MODE=dev python code/complements/essai_final.py`) travaille sur des prévisions simulées et sur les seules années d'apprentissage ; ses sorties vont dans `data/outputs/results/essai_final_dev/`, hors dépôt.
+
+### Version précédente
 
 Les notebooks s'exécutent de 01 à 09, chacun lisant les sorties des précédents. Le notebook 01 lit par défaut le fichier `data/raw/data_era5_complet.csv` fourni avec le dépôt ; un nouveau téléchargement (option `TELECHARGER = True`) prend du temps à cause des limites de l'API. Le notebook 06 (LSTM) est le plus long ; son entraînement n'est pas strictement déterministe, et ses scores varient légèrement d'une exécution à l'autre. Les notebooks 07 et 09 appellent les API Open-Meteo et demandent une connexion internet ; le notebook 09 relit les réponses déjà enregistrées dans `data/raw/cmip6_openmeteo/`.
 
@@ -106,15 +176,30 @@ Une différence de source demeure : le bulletin de prévision (notebook 07) donn
 
 ## Protocole d'évaluation
 
+### Version finale
+
+| Période | Pluie observée (TAMSAT) | État du sol (ERA5-Land) | Prévision GFS | Rôle |
+|---|---|---|---|---|
+| 1983-2014 | oui | oui | non | Historique : climatologie, cumuls des jours précédents, exploration |
+| 2015-2020 | oui | oui | oui | Apprentissage, réglages et choix des seuils |
+| 2021-2025 | oui | oui | oui | Test, utilisé une seule fois |
+
+- La cible (jour favorable au semis) suit les critères publiés : 20 mm en 3 jours pour le maïs (Sivakumar, 1988), 25 mm en 5 jours dont 3 jours de pluie pour le riz (Stern et al., 1981), sans période sèche trop longue dans les 30 jours qui suivent. La pluie vient de TAMSAT v3.1.
+- Les modèles ne reçoivent que des variables connues le matin du jour J (pluie et état du sol jusqu'à la veille) et la pluie prévue par le run GFS de 00 h UTC de la veille.
+- Les réglages et les seuils sont choisis par validation croisée dans le temps sur 2015-2020 seulement. Le protocole a été figé le 16 décembre 2026 à 14 h 07 UTC, avant un passage unique sur 2021-2025.
+- Les contrôles de la cible et l'analyse exploratoire s'arrêtent au 31 décembre 2020.
+
+### Version précédente
+
 - La cible (jour favorable au semis) est une règle agroclimatique : cumul de pluie sur 3 jours, humidité du sol et absence de poche sèche dans les 30 jours suivants, avec des seuils propres au maïs et au riz.
 - Le cumul de pluie sur 3 jours et l'humidité du sol entrent dans la cible : ils sont exclus des variables explicatives. Le classifieur utilise 9 variables du jour (pluie, températures de l'air et du sol, évapotranspiration, gradient air-sol, degrés-jours, mois, jour de l'année).
 - Découpage chronologique : apprentissage sur 1980-2014, test sur 2015-2025.
 - Hyperparamètres réglés par validation croisée temporelle (`TimeSeriesSplit`, 5 partitions) sur la période d'apprentissage seule, séparément pour chaque site et chaque culture.
 - Classes déséquilibrées (7 à 13 % de jours favorables dans la période de test) : classes pondérées, et évaluation par le F1, la précision, le rappel, le MCC et la PR-AUC plutôt que par l'exactitude.
 
-## Principaux résultats
+## Principaux résultats de la version précédente
 
-Classifieur sur la période de test 2015-2025, au seuil de décision de 0,5. Le score F1 combine la précision et le rappel sur une échelle de 0 à 1.
+Les résultats du mémoire final sont dans les fichiers `essai_final_*.csv` de `data/outputs/results/`. Ceux de cette section viennent de la version précédente (notebooks 04 et 08). Classifieur sur la période de test 2015-2025, au seuil de décision de 0,5. Le score F1 combine la précision et le rappel sur une échelle de 0 à 1.
 
 | Série | Score F1, forêts aléatoires | Score F1, régression logistique à 9 variables | Avance des forêts aléatoires | Précision | Rappel |
 |---|---|---|---|---|---|
@@ -140,4 +225,11 @@ Le détail et les limites figurent dans le mémoire (chapitres 3 et 4, section 2
 - Friedl, M., Gray, J., Sulla-Menashe, D. (2022). MODIS/Terra+Aqua Land Cover Dynamics Yearly L3 Global 500m SIN Grid V061 (MCD12Q2). https://doi.org/10.5067/MODIS/MCD12Q2.061
 - Friedl, M., Sulla-Menashe, D. (2022). MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid V061 (MCD12Q1). https://doi.org/10.5067/MODIS/MCD12Q1.061
 - ORNL DAAC (2018). MODIS and VIIRS Land Products Global Subsetting and Visualization Tool. https://doi.org/10.3334/ORNLDAAC/1379
+- Maidment, R.I. et al. (2017). A new, long-term daily satellite-based rainfall dataset for operational monitoring in Africa (TAMSAT v3.1). https://doi.org/10.1038/sdata.2017.63. Licence Creative Commons (politique de données TAMSAT). Script : `telecharger_tamsat.py`.
+- Funk, C. et al. (2015). The climate hazards infrared precipitation with stations (CHIRPS v2.0). https://doi.org/10.1038/sdata.2015.66. Domaine public. Script : `telecharger_chirps.py`.
+- Dorigo, W. et al. (2017) ; Gruber, A. et al. (2019). ESA CCI Soil Moisture. https://doi.org/10.1016/j.rse.2017.07.001. Conditions d'utilisation de l'ESA CCI (usage scientifique, pas de redistribution). Script : `telecharger_esacci_sm.py`.
+- NCEP (2015). NCEP GFS 0.25 Degree Global Forecast Grids Historical Archive, NSF NCAR GDEX, jeu d084001. https://doi.org/10.5065/D65D8PWK. Licence CC BY 4.0. Script : `telecharger_gfs_gdex.py`.
+- dynamical.org (s.d.). NOAA GFS forecast, jeu « noaa-gfs-forecast ». https://dynamical.org. Licence CC BY 4.0. Script : `telecharger_gfs_dynamical.py`.
+- Poggio, L. et al. (2021). SoilGrids 2.0. https://doi.org/10.5194/soil-7-217-2021. Licence CC BY 4.0. Script : `telecharger_soilgrids.py`.
+- Les données Open-Meteo (ERA5, ERA5-Land, CMIP6) sont sous licence CC BY 4.0. Scripts : notebook 01 et `telecharger_era5_points.py`.
 - Iizumi, T. (2019). Global dataset of historical yields v1.2 and v1.3 aligned version. https://doi.org/10.1594/PANGAEA.909132
