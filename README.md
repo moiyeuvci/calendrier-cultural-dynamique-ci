@@ -61,6 +61,9 @@ Ces scripts produisent les chiffres, tableaux et figures du mémoire final.
 | `controle_cible_*.py` | Contrôles de la cible avec des sources indépendantes, jusqu'en 2020 : mois de semis (M'bé, CNRA), débuts de saison publiés, station de Yamoussoukro, Lamto, humidité ESA CCI, arbitrage entre sources, reverdissement MODIS, jours manquants de TAMSAT | `controle_cible_*.csv` | 2.6, Annexe F.2 (Tableaux 4, 35 à 38) |
 | `analyse_exploratoire_1983_2020.py` | Analyse exploratoire sur l'historique et les années d'apprentissage : tendances, pluie mensuelle selon la source, jours favorables, risque de période sèche, humidité du sol, corrélations | `exploratoire_*.csv` | 3.1, 3.2, Annexes D et F |
 | `essai_final.py` | Essai final : cible, variables, approches conventionnelles et cinq familles de modèles, réglage par validation croisée sur 2015-2020, protocole figé, passage unique sur 2021-2025, bootstrap, décomposition de la cible, hypothèses, stratégies de semis | `essai_final_*.csv`, `essai_final_protocole.txt` | 2.3, 2.7 à 2.9, chapitres 3 et 4, Annexes B, C et F |
+| `marge_f1_validation_croisee.py` | Écart de F1 entre les cinq modèles avec prévision, en validation croisée sur 2015-2020 : repère pour la marge de 0,05 | `marge_f1_validation_croisee.csv` | 2.9.4 |
+| `verification_second_code.py` | Second code, écrit séparément de `essai_final.py` : recalcule la cible, les variables et les scores des principales approches, puis les compare à l'essai | `verification_second_code.csv` | 3.3 (note du Tableau 15) |
+| `delais_semis.py` | Délais de semis en jours du calendrier, à partir des dates de semis de l'essai | `delais_semis.csv` | 4.2.2 (Tableau 23) |
 | `formes_aplr.py` | Réentraînement de l'APLR sur 2015-2020 avec les réglages retenus : formes et importances des variables | `formes_aplr.csv`, `importances_aplr.csv` | 4.1.2, Annexe E (Figure 14) |
 | `bilan_hydrique.py` | Bilan hydrique du sol sur 1983-2020 : Kc initial de FAO-56, cible avec réserve utile, contrôles, validation croisée sur 2015-2020, jours d'autonomie | `bilan_hydrique_*.csv` | 4.4 (Tableaux 28 et 29) |
 | `resultats_complementaires.py` (partie 11) | Fin des pluies et dernière date de semis à Korhogo avec la pluie et l'ETP d'ERA5 sur 1980-2025, d'où les bornes du 9 et du 4 juillet | `resultats_complementaires_fin_saison.csv` | 4.2.1, Annexe F.9 |
@@ -115,6 +118,9 @@ python code/complements/analyse_exploratoire_1983_2020.py
 
 # 3. Essai final, puis interprétation, bilan hydrique et figures
 python code/complements/essai_final.py
+python code/complements/marge_f1_validation_croisee.py
+python code/complements/verification_second_code.py
+python code/complements/delais_semis.py
 python code/complements/formes_aplr.py
 python code/complements/bilan_hydrique.py
 python code/complements/controle_bornes_korhogo.py

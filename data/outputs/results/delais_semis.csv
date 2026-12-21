@@ -1,0 +1,17 @@
+Culture,Stratégie,cas,delai_median_jours
+mais,(a) Climatologie,10,60.0
+mais,(b) Règle sur prévision brute,10,3.5
+mais,(c) Règle sans prévision réglée,10,29.5
+mais,(d) Règle avec prévision réglée,10,22.5
+mais,(e) Forêt aléatoire sans prévision,10,16.0
+mais,(f) Forêt aléatoire avec prévision,10,16.0
+mais,Pratique paysanne,10,11.5
+mais,Calendrier fixe,10,5.5
+riz,(a) Climatologie,10,16.5
+riz,(b) Règle sur prévision brute,10,4.0
+riz,(c) Règle sans prévision réglée,10,6.5
+riz,(d) Règle avec prévision réglée,10,4.0
+riz,(e) Forêt aléatoire sans prévision,10,6.0
+riz,(f) Forêt aléatoire avec prévision,10,6.5
+riz,Pratique paysanne,10,1.0
+riz,Calendrier fixe,10,0.0

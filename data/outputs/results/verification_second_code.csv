@@ -1,0 +1,73 @@
+Contrôle,Culture,Ville,Élément,second code,essai final,écart
+cible,mais,Bouaké,part fav % 1983-2014,10.970391921957898,10.970391921957898,0.0
+cible,mais,Bouaké,jours sans cible 1983-2014,2.0,2.0,0.0
+cible,mais,Bouaké,part fav % 2015-2025,11.409227683049147,11.409227683049147,0.0
+cible,mais,Bouaké,jours sans cible 2015-2025,30.0,30.0,0.0
+cible,riz,Bouaké,part fav % 1983-2014,12.110578568983225,12.110578568983223,1.7763568394002505e-15
+cible,riz,Bouaké,jours sans cible 1983-2014,4.0,4.0,0.0
+cible,riz,Bouaké,part fav % 2015-2025,14.067201604814445,14.067201604814445,0.0
+cible,riz,Bouaké,jours sans cible 2015-2025,30.0,30.0,0.0
+cible,mais,Korhogo,part fav % 1983-2014,16.241656683210678,16.241656683210678,0.0
+cible,mais,Korhogo,jours sans cible 1983-2014,2.0,2.0,0.0
+cible,mais,Korhogo,part fav % 2015-2025,16.223671013039116,16.223671013039116,0.0
+cible,mais,Korhogo,jours sans cible 2015-2025,30.0,30.0,0.0
+cible,riz,Korhogo,part fav % 1983-2014,20.592262923656282,20.59226292365628,3.552713678800501e-15
+cible,riz,Korhogo,jours sans cible 1983-2014,4.0,4.0,0.0
+cible,riz,Korhogo,part fav % 2015-2025,19.709127382146438,19.70912738214644,-3.552713678800501e-15
+cible,riz,Korhogo,jours sans cible 2015-2025,30.0,30.0,0.0
+jeux,mais,Deux sites,lignes app,2892.0,2892.0,0.0
+jeux,mais,Deux sites,jours fav app,527.0,527.0,0.0
+jeux,mais,Deux sites,lignes test,2420.0,2420.0,0.0
+jeux,mais,Deux sites,jours fav test,496.0,496.0,0.0
+jeux,riz,Deux sites,lignes app,2892.0,2892.0,0.0
+jeux,riz,Deux sites,jours fav app,655.0,655.0,0.0
+jeux,riz,Deux sites,lignes test,2420.0,2420.0,0.0
+jeux,riz,Deux sites,jours fav test,583.0,583.0,0.0
+test,mais,Bouaké,"F1, (b) Règle sur prévision brute",0.4262295081967213,0.4262295081967213,0.0
+test,mais,Bouaké,"F1, (c) Règle sans prévision réglée",0.44155844155844154,0.4415584415584415,5.551115123125783e-17
+test,mais,Bouaké,jours fav en saison,55.0,55.0,0.0
+test,mais,Bouaké,"F1, (a) Climatologie",0.0,0.0,0.0
+test,mais,Bouaké,"F1, (e) Forêt aléatoire sans prévision",0.45,0.45,0.0
+test,mais,Bouaké,"F1, (f) Forêt aléatoire avec prévision",0.410958904109589,0.410958904109589,0.0
+test,mais,Bouaké,"F1, (f) EBM avec prévision",0.4878048780487805,0.5,-0.012195121951219523
+test,mais,Bouaké,"F1, (f) APLR avec prévision",0.46808510638297873,0.4680851063829787,5.551115123125783e-17
+test,mais,Korhogo,"F1, (b) Règle sur prévision brute",0.7152317880794702,0.7152317880794702,0.0
+test,mais,Korhogo,"F1, (c) Règle sans prévision réglée",0.6870229007633588,0.6870229007633588,0.0
+test,mais,Korhogo,jours fav en saison,80.0,80.0,0.0
+test,mais,Korhogo,"F1, (a) Climatologie",0.5257142857142857,0.5444444444444444,-0.018730158730158708
+test,mais,Korhogo,"F1, (e) Forêt aléatoire sans prévision",0.6571428571428571,0.6571428571428571,0.0
+test,mais,Korhogo,"F1, (f) Forêt aléatoire avec prévision",0.676923076923077,0.676923076923077,0.0
+test,mais,Korhogo,"F1, (f) EBM avec prévision",0.7092198581560284,0.706766917293233,0.0024529408627953497
+test,mais,Korhogo,"F1, (f) APLR avec prévision",0.6938775510204082,0.6938775510204082,0.0
+test,mais,Deux sites,"F1, (b) Règle sur prévision brute",0.5860805860805861,0.5860805860805861,0.0
+test,mais,Deux sites,"F1, (c) Règle sans prévision réglée",0.5961538461538461,0.5961538461538461,0.0
+test,mais,Deux sites,jours fav en saison,135.0,135.0,0.0
+test,mais,Deux sites,"F1, (a) Climatologie",0.4,0.4170212765957446,-0.017021276595744594
+test,mais,Deux sites,"F1, (e) Forêt aléatoire sans prévision",0.5818181818181818,0.5818181818181818,0.0
+test,mais,Deux sites,"F1, (f) Forêt aléatoire avec prévision",0.5812807881773399,0.5812807881773399,0.0
+test,mais,Deux sites,"F1, (f) EBM avec prévision",0.6278026905829597,0.631578947368421,-0.0037762567854613405
+test,mais,Deux sites,"F1, (f) APLR avec prévision",0.6058091286307054,0.6058091286307054,0.0
+test,riz,Bouaké,"F1, (b) Règle sur prévision brute",0.7419354838709677,0.7419354838709677,0.0
+test,riz,Bouaké,"F1, (c) Règle sans prévision réglée",0.7627118644067796,0.7627118644067796,0.0
+test,riz,Bouaké,jours fav en saison,60.0,60.0,0.0
+test,riz,Bouaké,"F1, (a) Climatologie",0.0,0.0,0.0
+test,riz,Bouaké,"F1, (e) Forêt aléatoire sans prévision",0.7874015748031497,0.7874015748031497,0.0
+test,riz,Bouaké,"F1, (f) Forêt aléatoire avec prévision",0.7543859649122807,0.7543859649122807,0.0
+test,riz,Bouaké,"F1, (f) EBM avec prévision",0.7777777777777778,0.7737226277372263,0.0040551500405514584
+test,riz,Bouaké,"F1, (f) APLR avec prévision",0.7703703703703704,0.7761194029850746,-0.005749032614704275
+test,riz,Korhogo,"F1, (b) Règle sur prévision brute",0.5343511450381679,0.5343511450381679,0.0
+test,riz,Korhogo,"F1, (c) Règle sans prévision réglée",0.46846846846846846,0.4684684684684684,5.551115123125783e-17
+test,riz,Korhogo,jours fav en saison,52.0,52.0,0.0
+test,riz,Korhogo,"F1, (a) Climatologie",0.46846846846846846,0.4684684684684684,5.551115123125783e-17
+test,riz,Korhogo,"F1, (e) Forêt aléatoire sans prévision",0.5538461538461539,0.5538461538461539,0.0
+test,riz,Korhogo,"F1, (f) Forêt aléatoire avec prévision",0.5217391304347826,0.5217391304347826,0.0
+test,riz,Korhogo,"F1, (f) EBM avec prévision",0.5255474452554745,0.6052631578947368,-0.07971571263926236
+test,riz,Korhogo,"F1, (f) APLR avec prévision",0.6040268456375839,0.5986394557823129,0.005387389855270985
+test,riz,Deux sites,"F1, (b) Règle sur prévision brute",0.6352941176470588,0.6352941176470588,0.0
+test,riz,Deux sites,"F1, (c) Règle sans prévision réglée",0.6200873362445415,0.6200873362445415,0.0
+test,riz,Deux sites,jours fav en saison,112.0,112.0,0.0
+test,riz,Deux sites,"F1, (a) Climatologie",0.36879432624113473,0.3687943262411347,5.551115123125783e-17
+test,riz,Deux sites,"F1, (e) Forêt aléatoire sans prévision",0.669260700389105,0.669260700389105,0.0
+test,riz,Deux sites,"F1, (f) Forêt aléatoire avec prévision",0.6375545851528385,0.6375545851528385,0.0
+test,riz,Deux sites,"F1, (f) EBM avec prévision",0.6463878326996197,0.6851211072664359,-0.03873327456681619
+test,riz,Deux sites,"F1, (f) APLR avec prévision",0.6830985915492958,0.6832740213523132,-0.00017542980301743505
