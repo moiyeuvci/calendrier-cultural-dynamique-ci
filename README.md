@@ -1,6 +1,6 @@
 # Calendrier cultural dynamique en Côte d'Ivoire
 
-Analyse prédictive du climat pour l'élaboration d'un calendrier cultural dynamique adapté aux cultures vivrières en Côte d'Ivoire. Cas du maïs (*Zea mays*) et du riz pluvial (*Oryza sativa*) à Bouaké (Centre) et Korhogo (Nord).
+Élaboration d'un calendrier cultural dynamique adapté aux cultures vivrières en Côte d'Ivoire. Cas du maïs (*Zea mays*) et du riz pluvial (*Oryza sativa*) à Bouaké (Centre) et Korhogo (Nord).
 
 Mémoire de master de Kouassi Moiyé Othniel Josué, Master Big Data Analytics, Université Virtuelle de Côte d'Ivoire (UVCI), année universitaire 2025-2026. Encadreur : Docteur AROUNA Traoré Gogbé Yves. Ce dépôt et son contenu (code, données traitées, modèles) sont la propriété de l'auteur.
 
